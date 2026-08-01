@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+
+# Local configuration and editor state
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+
+# Models, derived weights, optimizer states, and experiment outputs
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+outputs/
+runs/
+wandb/
+tensorboard/
+
+# Downloaded and processed data
+data/cache/
+data/processed/
+data/manifests/*.jsonl
+data/manifests/*.parquet
+hf_cache/
+
+# Logs and profiling artifacts
+*.log
+*.jsonl
+*.prof
+*.nsys-rep

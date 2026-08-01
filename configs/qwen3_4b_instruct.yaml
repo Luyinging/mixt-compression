@@ -1,0 +1,38 @@
+model:
+  name_or_path: Qwen/Qwen3-4B-Instruct
+  revision: PIN_MODEL_COMMIT_BEFORE_RELEASE
+  dtype: bfloat16
+  trust_remote_code: false
+
+compression:
+  # Qwen3-4B has 36 decoder layers. This replaces MLP projections in the
+  # final 11 layers; change only with a separately reported experiment.
+  layers: [35, 34, 33, 32, 31, 30, 29, 28, 27, 26, 25]
+  projections: [gate, up, down]
+  d: 2
+  n_t: 4
+  residual_rank: 64
+  als_sweeps: 60
+  als_tolerance: 1.0e-7
+
+data:
+  prepared_dir: data/processed/qwen3_4b_full_epoch
+  manifest: data/manifests/qwen3_4b_full_epoch.jsonl
+  block_size: 1024
+
+training:
+  seed: 42
+  num_epochs: 1
+  micro_batch_size: 1
+  gradient_accumulation_steps: 64
+  learning_rate: 8.0e-5
+  warmup_steps: 300
+  weight_decay: 0.0
+  gradient_checkpointing: true
+  kd_temperature: 1.0
+  kd_weight: 1.0
+  ce_weight: 0.2
+  save_every_steps: 3000
+  output_dir: outputs/qwen3_4b_instruct_mixt
+  teacher_device: cuda:1
+  student_device: cuda:0

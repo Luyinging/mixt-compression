@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use MixT Compression, please cite the associated preprint."
+title: "MixT Compression"
+authors:
+  - family-names: "Lu"
+    given-names: "Ying"
+    affiliation: "School of Physical Sciences, University of Chinese Academy of Sciences, Beijing 100049, China"
+identifiers:
+  - type: doi
+    value: "10.48550/arXiv.2605.25344"
+repository-code: "https://github.com/Luyinging/mixt-compression"
+license: "Apache-2.0"

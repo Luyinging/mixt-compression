@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mixt-compression"
+version = "0.1.0"
+description = "Code-only MixT compression and KD recovery for Qwen3-4B-Instruct."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [
+  {name = "Ying Lu"},
+]
+dependencies = [
+  "datasets>=3.0,<4.0",
+  "numpy>=1.26",
+  "pyyaml>=6.0",
+  "safetensors>=0.4",
+  "torch>=2.4",
+  "transformers>=4.50",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.scripts]
+mixt-prepare-data = "mixt_compression.data:main"
+mixt-init = "mixt_compression.initialization:main"
+mixt-train = "mixt_compression.train:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
