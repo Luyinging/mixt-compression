@@ -1,80 +1,40 @@
-# All sources are read in full: max_examples is intentionally absent.
-# Replace every revision placeholder with an audited immutable dataset commit.
+# Extension recipe: one complete epoch over these four pinned sources.
 output_dir: data/processed/qwen3_4b_full_epoch
 manifest_path: data/manifests/qwen3_4b_full_epoch.jsonl
-tokenizer: Qwen/Qwen3-4B-Instruct
-tokenizer_revision: PIN_MODEL_COMMIT_BEFORE_RELEASE
+tokenizer: Qwen/Qwen3-4B-Instruct-2507
+tokenizer_revision: cdbee75f17c01a7cc42f958dc650907174af0554
 block_size: 1024
 validation_fraction: 0.01
 seed: 42
 deduplicate_exact: true
-
 sources:
-  - name: openhermes_2_5
-    dataset: teknium/OpenHermes-2.5
-    revision: PIN_DATASET_COMMIT_BEFORE_RELEASE
-    split: train
-    adapter: conversations
-    field: conversations
-    channel: instruction
-
-  - name: ultrachat_200k
-    dataset: HuggingFaceH4/ultrachat_200k
-    revision: PIN_DATASET_COMMIT_BEFORE_RELEASE
-    config: default
-    split: train_sft
-    adapter: messages
-    field: messages
-    channel: instruction
-
-  - name: slimorca
-    dataset: Open-Orca/SlimOrca
-    revision: PIN_DATASET_COMMIT_BEFORE_RELEASE
-    split: train
-    adapter: conversations
-    field: conversations
-    channel: instruction
-
-  - name: fineweb_edu
-    dataset: HuggingFaceFW/fineweb-edu
-    revision: PIN_DATASET_COMMIT_BEFORE_RELEASE
-    split: train
-    adapter: text
-    field: text
-    channel: educational_web
-
-  - name: metamathqa
-    dataset: meta-math/MetaMathQA
-    revision: PIN_DATASET_COMMIT_BEFORE_RELEASE
-    split: train
-    adapter: instruction_output
-    instruction_field: query
-    output_field: response
-    channel: mathematics
-
-  - name: openmath_instruct_2
-    dataset: nvidia/OpenMathInstruct-2
-    revision: PIN_DATASET_COMMIT_BEFORE_RELEASE
-    split: train
-    adapter: instruction_output
-    instruction_field: problem
-    output_field: generated_solution
-    channel: mathematics
-
-  - name: glaive_code_v3
-    dataset: glaiveai/glaive-code-assistant-v3
-    revision: PIN_DATASET_COMMIT_BEFORE_RELEASE
-    split: train
-    adapter: conversations
-    field: conversations
-    channel: code
-
-  - name: xsum
-    dataset: EdinburghNLP/xsum
-    revision: PIN_DATASET_COMMIT_BEFORE_RELEASE
-    split: train
-    adapter: prompt_response
-    prompt_template: "Summarize the following document.\n\n{document}"
-    prompt_field: document
-    response_field: summary
-    channel: long_context
+- name: openhermes_2_5
+  dataset: teknium/OpenHermes-2.5
+  revision: b82037821055c377bed0d495e72e46de3bc72e84
+  split: train
+  adapter: conversations
+  field: conversations
+  channel: instruction
+- name: ultrachat_200k
+  dataset: HuggingFaceH4/ultrachat_200k
+  revision: 8049631c405ae6576f93f445c6b8166f76f5505a
+  config: default
+  split: train_sft
+  adapter: messages
+  field: messages
+  channel: instruction
+- name: slimorca
+  dataset: Open-Orca/SlimOrca
+  revision: ce9ed009ef3292bac33d3520afaf5ec804066120
+  split: train
+  adapter: conversations
+  field: conversations
+  channel: instruction
+- name: metamathqa
+  dataset: meta-math/MetaMathQA
+  revision: aa4f34d3d2d3231299b5b03d9b3e5a20da45aa18
+  split: train
+  adapter: instruction_output
+  instruction_field: query
+  output_field: response
+  channel: mathematics

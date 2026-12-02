@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mixt-compression"
-version = "0.1.0"
-description = "Code-only MixT compression and KD recovery for Qwen3-4B-Instruct."
+version = "0.2.0"
+description = "MixT compression, recovery, MPO comparisons, and paper reproduction."
 readme = "README.md"
 requires-python = ">=3.10"
 license = {file = "LICENSE"}
@@ -18,16 +18,22 @@ dependencies = [
   "pyyaml>=6.0",
   "safetensors>=0.4",
   "torch>=2.4",
-  "transformers>=4.50",
+  "transformers>=4.51,<5",
+  "pandas>=2.0",
 ]
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "ruff>=0.6"]
+eval = ["lm-eval==0.4.9.1", "accelerate>=1.0", "sentencepiece>=0.2", "protobuf>=4"]
+plots = ["matplotlib>=3.9,<4", "pillow>=10"]
 
 [project.scripts]
 mixt-prepare-data = "mixt_compression.data:main"
 mixt-init = "mixt_compression.initialization:main"
 mixt-train = "mixt_compression.train:main"
+mixt-paper = "mixt_compression.paper:main"
+mixt-evaluate = "mixt_compression.evaluation:main"
+mixt-fold = "mixt_compression.fold:main"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -35,3 +41,9 @@ testpaths = ["tests"]
 [tool.ruff]
 line-length = 100
 target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/test_paper_pipeline.py" = ["E402"]

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from pathlib import Path
 from typing import Any
 
@@ -18,7 +19,7 @@ def load_yaml(path: str | Path) -> dict[str, Any]:
 
 def require_pinned_revision(value: str | None, field: str) -> str:
     """Reject placeholder and floating revisions in reproducible commands."""
-    if not value or not isinstance(value, str) or value.startswith("PIN_"):
+    if not isinstance(value, str) or re.fullmatch(r"[0-9a-fA-F]{40}", value) is None:
         raise ValueError(
             f"{field} must be a pinned Hugging Face git revision, not {value!r}. "
             "Record the resolved commit hash in the YAML file before training."

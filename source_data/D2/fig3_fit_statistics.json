@@ -1,0 +1,28 @@
+{
+  "fits": {
+    "oe": {
+      "n": 18,
+      "intercept": 1.1514750195819152,
+      "slope": -1.239009349815382,
+      "residual_sd": 0.11017318787850713,
+      "full_band_width": 0.22034637575701427,
+      "r_squared": 0.7771374355504163
+    },
+    "transformed_pe": {
+      "n": 18,
+      "intercept": -0.832774971654133,
+      "slope": 4.761334095138596,
+      "residual_sd": 0.3048517722180124,
+      "full_band_width": 0.6097035444360248,
+      "r_squared": 0.8705633811079924
+    }
+  },
+  "band_definition": "OLS line +/- sqrt(SSE/(n-2)); empirical scatter band, not CI or PI",
+  "n_dense": 18,
+  "mixt_in_fit": false,
+  "source_sha256": {
+    "numerical_audit.json": "de7b60fb34359a6f9d629df04152e2e3780a8a49425eb2713ee8705e8ff19bca",
+    "mmlu_distribution_summary.json": "5f85720002b272fd4d39cb677a70ce83691e96162c2597d968a65bae39d97962",
+    "mmlu_distribution_summary_qwen.json": "de01bc015812ca68e0702b1ccde6f48d42ed349742cb6a2818a8817a203df9d7"
+  }
+}

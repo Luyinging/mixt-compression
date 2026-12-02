@@ -1,0 +1,37 @@
+{
+  "prompts": 456,
+  "layer_pairs": 496,
+  "conditional_uncertainty": "OLS t intervals conditional on the fixed split at 17 and independent homoscedastic residual assumptions; not training-seed or prompt-level uncertainty.",
+  "fixed_range_6_17": {
+    "n": 12,
+    "x_min": 6.0,
+    "x_max": 17.0,
+    "intercept": -0.01189193019572134,
+    "slope": 0.006211104501953618,
+    "intercept_se": 0.004619892831591163,
+    "slope_se": 0.0003847684667543165,
+    "sse": 0.0002117068854021086,
+    "rmse": 0.00420026671179054,
+    "r_squared": 0.9630421606620162,
+    "slope_conditional_ols_95ci": [
+      0.005353786932167345,
+      0.0070684220717398905
+    ]
+  },
+  "fixed_range_18_25": {
+    "n": 8,
+    "x_min": 18.0,
+    "x_max": 25.0,
+    "intercept": -0.21691694215973487,
+    "slope": 0.018319324506799,
+    "intercept_se": 0.03668007196275569,
+    "slope_se": 0.0016964433882085941,
+    "sse": 0.0007252358826879561,
+    "rmse": 0.009521264902101744,
+    "r_squared": 0.9510648190418363,
+    "slope_conditional_ols_95ci": [
+      0.014168277075394866,
+      0.022470371938203136
+    ]
+  }
+}

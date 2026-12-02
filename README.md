@@ -1,108 +1,96 @@
-# MixT Compression
+# MixT: local-operator compression
 
-Code-only implementation of MixT compression and knowledge-distillation (KD)
-recovery for **Qwen3-4B-Instruct**.
+Code and numerical evidence for **[A Hamiltonian-Inspired Local-Operator Ansatz for Slimming Large Language Models](https://arxiv.org/abs/2605.25344)**.
 
-This repository contains no base-model weights, expanded checkpoints,
-compressed checkpoints, optimizer states, dataset copies, or teacher-logit
-caches. Users download all third-party models and datasets under their own
-licenses.
+MixT represents a linear map as a sum of overlapping local operators. This repository provides native execution, Frobenius weight matching, recovery training, and comparisons with conventional MPOs and local-MPO optimization of MixT.
 
-The primary protocol is one complete epoch of KD recovery over a frozen,
-packed dataset manifest. It starts from an instruction-tuned Qwen3 model; it
-does not reproduce the pretraining or instruction-tuning of Qwen itself.
+## Start here
 
-## What is released
+| Purpose | Entry point |
+|---|---|
+| Small CPU correctness and training checks | `pytest -q` |
+| LLaMA2-7B / Qwen3-8B recovery | [`configs/paper`](configs/paper), [`docs/reproduction.md`](docs/reproduction.md) |
+| Download and prepare model/data | [`reproduction/data`](reproduction/data), [`docs/data_protocol.md`](docs/data_protocol.md) |
+| Fixed-question, fixed-prompt evaluation | `mixt-evaluate`, [`reproduction/protocols`](reproduction/protocols) |
+| Fold local-MPO weights back into MixT | `mixt-fold` |
+| Native projection and whole-model timing | [`reproduction/engineering`](reproduction/engineering), [`docs/engineering_protocol.md`](docs/engineering_protocol.md) |
+| Figure/table values and plotting | [`source_data`](source_data), [`reproduction/figures`](reproduction/figures) |
+| Reviewer request → implementation/evidence | [`docs/reviewer_coverage.md`](docs/reviewer_coverage.md) |
 
-- a local MixT linear operator for standard Hugging Face Qwen models;
-- closed-form alternating least-squares (ALS) initialization that minimizes
-  relative Frobenius reconstruction error;
-- deterministic full-epoch dataset preparation and a machine-readable data
-  manifest;
-- student-only MixT recovery with an online frozen Qwen teacher;
-- unit tests for the operator, ALS monotonicity, and serialization helpers.
+The fixed-step revision experiments and the optional one-epoch Qwen distillation recipe are separate protocols. Historical records identify stage changes and missing artifacts; a newly run recipe is not automatically an exact reconstruction of an earlier checkpoint.
 
-`N_T=5` configurations are retained only for engineering-resource profiling.
-They are not evidence that capability or a boundary-retention criterion has
-been met.
+## Install and check
 
-## Installation
+Use Python 3.10 or 3.11. Install the PyTorch build appropriate for your machine first, then:
 
 ```bash
-conda create -n mixt python=3.11 -y
-conda activate mixt
-pip install -e '.[dev]'
+git clone https://github.com/Luyinging/mixt-compression.git
+cd mixt-compression
+pip install -e '.[dev,eval,plots]' 'transformers==4.51.0'
+pytest -q
 ```
 
-Install a PyTorch build compatible with the target CUDA runtime before running
-GPU jobs. The supplied dependency bounds intentionally do not select a CUDA
-wheel for you.
+Tests use synthetic tensors and a tiny locally constructed LLaMA model. They check forward/gradient equivalence, ALS stationarity, MPO folding, CE/KL masks, and uninterrupted versus resumed training. No model download or GPU is needed. The H200 timing backend additionally requires CUDA, Triton and CUTLASS.
 
-## Reproducible protocol
+## Fixed-budget recovery
 
-1. Pin every dataset revision in `configs/data_full_epoch.yaml`.
-2. Build the complete packed dataset once. This writes a data manifest with
-   source revision, row count, token count, tokenizer revision, and content
-   hashes.
-3. Initialize the selected Qwen FFN projections with ALS.
-4. Run exactly one pass over the packed train split using online KD from the
-   unchanged Qwen3-4B-Instruct teacher.
+After preparing a local model and packed data using the data protocol:
 
 ```bash
-mixt-prepare-data --config configs/data_full_epoch.yaml
-mixt-init --config configs/qwen3_4b_instruct.yaml
-mixt-train --config configs/qwen3_4b_instruct.yaml \
-  --init-checkpoint outputs/qwen3_4b_instruct_mixt/init
+export MIXT_MODEL=/absolute/path/to/model
+export MIXT_DATA=/absolute/path/to/packed_data
+CFG=configs/paper/llama_nb17_mixt_hf.yaml
+mixt-paper init --config "$CFG" --out outputs/nb17_init
+mixt-paper train --config "$CFG" --init outputs/nb17_init --out outputs/nb17
 ```
 
-The data builder rejects unpinned source revisions by default. Resolve the
-dataset commit IDs before a public experimental release; using a moving
-`main` revision is deliberately opt-in and is not a reproducible protocol.
+The paper runner trains selected projections and their block RMSNorm weights in FP32, using BF16 CUDA computation and FP32 Adam states. It records configuration, base-model/data hashes, initialization identity, loss records, compact milestone weights and a rolling full resume state. It does not delete milestone checkpoints.
 
-## Initialization objective
+To stop at 5k while retaining the original 20k learning-rate schedule, add `--stop-step 5000`. Resume with:
 
-For a dense projection \(W\) and its MixT approximation \(\hat W\), the
-initializer performs alternating closed-form branch updates that monotonically
-reduce
+```bash
+mixt-paper train --config "$CFG" --init outputs/nb17_init --out outputs/nb17 \
+  --resume outputs/nb17/latest.pt
+```
 
-\[
-  \frac{\lVert W - \hat W\rVert_F}{\lVert W\rVert_F}.
-\]
+Each experiment needs a fresh output directory. Resume requires the same model, data, configuration and initialization. For CPU execution select `execution: reference` and `--device cpu`; the tests provide a complete example.
 
-The report records this relative Frobenius error. It may additionally record a
-spectral-norm diagnostic, but the spectral norm is not the optimized objective.
+## Evaluation
 
-## Full-epoch data
+The revision protocol uses MMLU 5-shot (1,140 questions), GSM8K 8-shot (512), BoolQ 0-shot (512), and HellaSwag 0-shot (512). Question indices, document hashes, prompt hashes and task-definition hashes are frozen. GSM8K uses greedy generation with at most 512 new tokens; its primary metric is strict exact match.
 
-The default data specification contains general instruction, educational web,
-mathematics, code, and long-context/summarization sources. No source has a
-sample cap. Evaluation datasets must not be added to the training manifest.
-Before using the configuration, pin each source revision and verify that its
-license permits the intended use.
+```bash
+mixt-evaluate --config "$CFG" \
+  --protocol reproduction/protocols/llama_historical_evaluation_protocol.json \
+  --prompt-audit reproduction/protocols/llama_prompt_audit.json \
+  --data-root /absolute/path/to/local_datasets \
+  --init outputs/nb17_init --checkpoint outputs/nb17/weights_step20000.pt \
+  --out outputs/nb17_eval
+```
 
-`docs/data_protocol.md` describes the required manifest fields and the
-deduplication policy.
+Add `--audit-only --device cpu` to verify all prompts without loading the model. Replace initialization/checkpoint arguments with `--dense` for the uncompressed reference. Qwen uses its own protocol files. Quality evaluation may materialize structured weights; timing uses native operators.
 
-## Model and data licenses
+## Rebuild reported analyses
 
-The code is Apache-2.0. Qwen weights, tokenizer files, datasets, and any
-derived checkpoints are not distributed by this repository and remain subject
-to their respective terms. Do not commit downloaded artifacts: `.gitignore`
-excludes model weights, trainable deltas, caches, checkpoints, and logs.
+```bash
+python source_data/X1_X3/analyze_results.py
+python source_data/X2_X4/analyze_results.py
+python reproduction/figures/fig3.py --out outputs/fig3
+python reproduction/figures/fig4.py --out outputs/fig4
+python reproduction/figures/fig_s2.py --out outputs/fig_s2
+```
 
-## Citation
+These commands use released numerical records. See the source-data index for figure/table coverage and remaining historical provenance gaps.
+
+## Licenses and citation
+
+Code is Apache-2.0. Base weights, datasets and derived checkpoints are not bundled; download them from their providers under their respective terms. Numerical records contain metrics and identities, not benchmark question text.
 
 ```bibtex
 @article{lu2026mixt,
-  title   = {MixT Compression},
-  author  = {Ying Lu},
+  title = {A Hamiltonian-Inspired Local-Operator Ansatz for Slimming Large Language Models},
+  author = {Lu, Ying and Zhou, Peng-Fei and Fang, Qi-Xuan and Zhang, Pan and Ran, Shi-Ju and Su, Gang},
   journal = {arXiv preprint arXiv:2605.25344},
-  year    = {2026}
+  year = {2026}
 }
 ```
-
-## Status
-
-This repository is being prepared for release. Public configurations are
-code-only recipes; numerical claims should be reported only after rerunning
-the pinned full-epoch protocol.

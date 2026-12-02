@@ -1,0 +1,61 @@
+comparison,a,b,metric,n,a_only_correct,b_only_correct,net_correct,difference_pp,ci95_lower_pp,ci95_upper_pp
+"layer00: MPO − MixT, step1000",mpo_layer00_step1000,mixt_layer00_step1000,mmlu,570,45,37,8,1.4035087719298245,-1.5789473684210527,4.385964912280701
+"layer00: MPO − MixT, step1000",mpo_layer00_step1000,mixt_layer00_step1000,gsm_flex,128,14,7,7,5.46875,-1.5625,12.5
+"layer00: MPO − MixT, step1000",mpo_layer00_step1000,mixt_layer00_step1000,gsm_strict,128,0,1,-1,-0.78125,-2.34375,0.0
+mixt_layer00: step1000 − step0,mixt_layer00_step1000,mixt_layer00_step0,mmlu,570,197,80,117,20.526315789473685,15.43859649122807,25.6140350877193
+mixt_layer00: step1000 − step0,mixt_layer00_step1000,mixt_layer00_step0,gsm_flex,128,33,0,33,25.78125,18.75,33.59375
+mixt_layer00: step1000 − step0,mixt_layer00_step1000,mixt_layer00_step0,gsm_strict,128,1,0,1,0.78125,0.0,2.34375
+mixt_layer00: step1000 − dense,mixt_layer00_step1000,dense,mmlu,570,52,64,-12,-2.1052631578947367,-5.614035087719298,1.4035087719298245
+mixt_layer00: step1000 − dense,mixt_layer00_step1000,dense,gsm_flex,128,10,16,-6,-4.6875,-12.5,3.125
+mixt_layer00: step1000 − dense,mixt_layer00_step1000,dense,gsm_strict,128,0,38,-38,-29.6875,-37.5,-21.875
+mpo_layer00: step1000 − step0,mpo_layer00_step1000,mpo_layer00_step0,mmlu,570,191,69,122,21.403508771929825,16.49122807017544,26.31578947368421
+mpo_layer00: step1000 − step0,mpo_layer00_step1000,mpo_layer00_step0,gsm_flex,128,40,0,40,31.25,23.4375,39.0625
+mpo_layer00: step1000 − step0,mpo_layer00_step1000,mpo_layer00_step0,gsm_strict,128,0,0,0,0.0,0.0,0.0
+mpo_layer00: step1000 − dense,mpo_layer00_step1000,dense,mmlu,570,40,44,-4,-0.7017543859649122,-3.684210526315789,2.280701754385965
+mpo_layer00: step1000 − dense,mpo_layer00_step1000,dense,gsm_flex,128,15,14,1,0.78125,-7.03125,9.375
+mpo_layer00: step1000 − dense,mpo_layer00_step1000,dense,gsm_strict,128,0,39,-39,-30.46875,-38.28125,-22.65625
+"layer14: MPO − MixT, step1000",mpo_layer14_step1000,mixt_layer14_step1000,mmlu,570,21,30,-9,-1.5789473684210527,-3.8596491228070176,0.7017543859649122
+"layer14: MPO − MixT, step1000",mpo_layer14_step1000,mixt_layer14_step1000,gsm_flex,128,24,6,18,14.0625,6.25,21.875
+"layer14: MPO − MixT, step1000",mpo_layer14_step1000,mixt_layer14_step1000,gsm_strict,128,24,6,18,14.0625,6.25,21.875
+mixt_layer14: step1000 − step0,mixt_layer14_step1000,mixt_layer14_step0,mmlu,570,46,45,1,0.17543859649122806,-2.982456140350877,3.162280701754003
+mixt_layer14: step1000 − step0,mixt_layer14_step1000,mixt_layer14_step0,gsm_flex,128,17,10,7,5.46875,-2.34375,13.28125
+mixt_layer14: step1000 − step0,mixt_layer14_step1000,mixt_layer14_step0,gsm_strict,128,17,10,7,5.46875,-2.34375,13.28125
+mixt_layer14: step1000 − dense,mixt_layer14_step1000,dense,mmlu,570,54,60,-6,-1.0526315789473684,-4.56140350877193,2.456140350877193
+mixt_layer14: step1000 − dense,mixt_layer14_step1000,dense,gsm_flex,128,5,20,-15,-11.71875,-19.53125,-4.6875
+mixt_layer14: step1000 − dense,mixt_layer14_step1000,dense,gsm_strict,128,5,20,-15,-11.71875,-18.769531249999982,-4.6875
+mpo_layer14: step1000 − step0,mpo_layer14_step1000,mpo_layer14_step0,mmlu,570,51,64,-13,-2.280701754385965,-5.7894736842105265,1.2280701754385965
+mpo_layer14: step1000 − step0,mpo_layer14_step1000,mpo_layer14_step0,gsm_flex,128,28,4,24,18.75,10.9375,26.5625
+mpo_layer14: step1000 − step0,mpo_layer14_step1000,mpo_layer14_step0,gsm_strict,128,28,4,24,18.75,10.9375,27.34375
+mpo_layer14: step1000 − dense,mpo_layer14_step1000,dense,mmlu,570,50,65,-15,-2.631578947368421,-6.140350877192982,0.8771929824561403
+mpo_layer14: step1000 − dense,mpo_layer14_step1000,dense,gsm_flex,128,17,14,3,2.34375,-6.25,10.9375
+mpo_layer14: step1000 − dense,mpo_layer14_step1000,dense,gsm_strict,128,17,14,3,2.34375,-6.25,10.9375
+"layer16: MPO − MixT, step1000",mpo_layer16_step1000,mixt_layer16_step1000,mmlu,570,24,35,-11,-1.9298245614035088,-4.385964912280701,0.5263157894736842
+"layer16: MPO − MixT, step1000",mpo_layer16_step1000,mixt_layer16_step1000,gsm_flex,128,12,13,-1,-0.78125,-8.59375,7.03125
+"layer16: MPO − MixT, step1000",mpo_layer16_step1000,mixt_layer16_step1000,gsm_strict,128,12,14,-2,-1.5625,-9.375,6.25
+mixt_layer16: step1000 − step0,mixt_layer16_step1000,mixt_layer16_step0,mmlu,570,18,10,8,1.4035087719298245,-0.3508771929824561,3.1578947368421053
+mixt_layer16: step1000 − step0,mixt_layer16_step1000,mixt_layer16_step0,gsm_flex,128,16,13,3,2.34375,-5.46875,10.9375
+mixt_layer16: step1000 − step0,mixt_layer16_step1000,mixt_layer16_step0,gsm_strict,128,16,12,4,3.125,-4.6875,10.9375
+mixt_layer16: step1000 − dense,mixt_layer16_step1000,dense,mmlu,570,24,13,11,1.9298245614035088,0.0,3.8596491228070176
+mixt_layer16: step1000 − dense,mixt_layer16_step1000,dense,gsm_flex,128,12,17,-5,-3.90625,-12.5,4.6875
+mixt_layer16: step1000 − dense,mixt_layer16_step1000,dense,gsm_strict,128,12,17,-5,-3.90625,-11.71875,3.90625
+mpo_layer16: step1000 − step0,mpo_layer16_step1000,mpo_layer16_step0,mmlu,570,30,37,-7,-1.2280701754385965,-3.8596491228070176,1.4035087719298245
+mpo_layer16: step1000 − step0,mpo_layer16_step1000,mpo_layer16_step0,gsm_flex,128,16,16,0,0.0,-8.59375,8.59375
+mpo_layer16: step1000 − step0,mpo_layer16_step1000,mpo_layer16_step0,gsm_strict,128,16,17,-1,-0.78125,-9.375,7.8125
+mpo_layer16: step1000 − dense,mpo_layer16_step1000,dense,mmlu,570,31,31,0,0.0,-2.631578947368421,2.456140350877193
+mpo_layer16: step1000 − dense,mpo_layer16_step1000,dense,gsm_flex,128,10,16,-6,-4.6875,-12.5,3.125
+mpo_layer16: step1000 − dense,mpo_layer16_step1000,dense,gsm_strict,128,10,17,-7,-5.46875,-13.28125,2.34375
+"layer31: MPO − MixT, step1000",mpo_layer31_step1000,mixt_layer31_step1000,mmlu,570,12,17,-5,-0.8771929824561403,-2.631578947368421,0.8771929824561403
+"layer31: MPO − MixT, step1000",mpo_layer31_step1000,mixt_layer31_step1000,gsm_flex,128,14,8,6,4.6875,-2.34375,11.71875
+"layer31: MPO − MixT, step1000",mpo_layer31_step1000,mixt_layer31_step1000,gsm_strict,128,15,8,7,5.46875,-1.5625,12.5
+mixt_layer31: step1000 − step0,mixt_layer31_step1000,mixt_layer31_step0,mmlu,570,8,12,-4,-0.7017543859649122,-2.1052631578947367,0.7017543859649122
+mixt_layer31: step1000 − step0,mixt_layer31_step1000,mixt_layer31_step0,gsm_flex,128,9,10,-1,-0.78125,-7.8125,6.25
+mixt_layer31: step1000 − step0,mixt_layer31_step1000,mixt_layer31_step0,gsm_strict,128,9,11,-2,-1.5625,-8.59375,5.46875
+mixt_layer31: step1000 − dense,mixt_layer31_step1000,dense,mmlu,570,24,20,4,0.7017543859649122,-1.4035087719298245,2.982456140350877
+mixt_layer31: step1000 − dense,mixt_layer31_step1000,dense,gsm_flex,128,5,15,-10,-7.8125,-14.84375,-0.78125
+mixt_layer31: step1000 − dense,mixt_layer31_step1000,dense,gsm_strict,128,5,16,-11,-8.59375,-15.625,-1.5625
+mpo_layer31: step1000 − step0,mpo_layer31_step1000,mpo_layer31_step0,mmlu,570,20,28,-8,-1.4035087719298245,-3.684210526315789,0.8771929824561403
+mpo_layer31: step1000 − step0,mpo_layer31_step1000,mpo_layer31_step0,gsm_flex,128,13,8,5,3.90625,-3.125,10.9375
+mpo_layer31: step1000 − step0,mpo_layer31_step1000,mpo_layer31_step0,gsm_strict,128,13,8,5,3.90625,-3.125,10.9375
+mpo_layer31: step1000 − dense,mpo_layer31_step1000,dense,mmlu,570,28,29,-1,-0.17543859649122806,-2.631578947368421,2.280701754385965
+mpo_layer31: step1000 − dense,mpo_layer31_step1000,dense,gsm_flex,128,8,12,-4,-3.125,-10.15625,3.90625
+mpo_layer31: step1000 − dense,mpo_layer31_step1000,dense,gsm_strict,128,8,12,-4,-3.125,-10.15625,3.90625

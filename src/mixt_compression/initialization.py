@@ -20,9 +20,13 @@ def branch_layout(n_t: int) -> list[tuple[int, int]]:
 def _kron3(d: int, left: int, local: torch.Tensor, right: int) -> torch.Tensor:
     result = local.contiguous()
     if left:
-        result = torch.kron(torch.eye(d ** left, dtype=local.dtype, device=local.device), result.contiguous())
+        result = torch.kron(
+            torch.eye(d**left, dtype=local.dtype, device=local.device), result.contiguous()
+        )
     if right:
-        result = torch.kron(result.contiguous(), torch.eye(d ** right, dtype=local.dtype, device=local.device))
+        result = torch.kron(
+            result.contiguous(), torch.eye(d**right, dtype=local.dtype, device=local.device)
+        )
     return result
 
 
@@ -30,8 +34,8 @@ def _partial_trace(
     residual: torch.Tensor, d: int, left: int, k_out: int, k_in: int, right: int
 ) -> torch.Tensor:
     """Partial trace over the passthrough legs for one branch."""
-    dl, dr = d ** left, d ** right
-    out_local, in_local = d ** k_out, d ** k_in
+    dl, dr = d**left, d**right
+    out_local, in_local = d**k_out, d**k_in
     shaped = residual.reshape(dl, out_local, dr, dl, in_local, dr)
     return torch.einsum("aobaib->oi", shaped)
 
@@ -53,6 +57,8 @@ def als_fit(
     the brick entries. Each coordinate update is the exact least-squares
     minimizer with the other branches fixed.
     """
+    if sweeps < 1 or tolerance < 0:
+        raise ValueError("sweeps must be positive and tolerance nonnegative")
     if weight.ndim != 2:
         raise ValueError("weight must be a matrix with shape (out_features, in_features)")
     layout = branch_layout(n_t)
@@ -61,8 +67,7 @@ def als_fit(
         raise ValueError(f"expected weight shape {expected}, got {tuple(weight.shape)}")
 
     matrices = [
-        torch.zeros(d ** k_out, d ** k_in, device=weight.device, dtype=weight.dtype)
-        for _ in layout
+        torch.zeros(d**k_out, d**k_in, device=weight.device, dtype=weight.dtype) for _ in layout
     ]
     estimate = torch.zeros_like(weight)
     scale = 1.0 / n_t
@@ -86,7 +91,9 @@ def als_fit(
 
 
 @torch.no_grad()
-def initialize_mixt_linear(module: MixTLinear, dense_weight: torch.Tensor, *, sweeps=60, tolerance=1e-7) -> dict:
+def initialize_mixt_linear(
+    module: MixTLinear, dense_weight: torch.Tensor, *, sweeps=60, tolerance=1e-7
+) -> dict:
     """Fit a power-of-d MixT layer and verify the brick-to-forward layout."""
     target = dense_weight.detach().to(module.bricks.device, torch.float32).contiguous()
     matrices, result = als_fit(
@@ -99,7 +106,9 @@ def initialize_mixt_linear(module: MixTLinear, dense_weight: torch.Tensor, *, sw
         tolerance=tolerance,
     )
     # MixTLinear stores forward matrices as (input_local, output_local).
-    module.bricks.copy_(torch.stack([matrix.transpose(0, 1) for matrix in matrices]).to(module.bricks.dtype))
+    module.bricks.copy_(
+        torch.stack([matrix.transpose(0, 1) for matrix in matrices]).to(module.bricks.dtype)
+    )
     if module.bias is not None:
         module.bias.zero_()
     materialized = module.materialize_weight().float()
@@ -110,16 +119,13 @@ def initialize_mixt_linear(module: MixTLinear, dense_weight: torch.Tensor, *, sw
             f"forward differ ({result['rel_fro_error']:.3e} vs {rel_layout:.3e})"
         )
     result["materialized_rel_fro_error"] = rel_layout
-    result["spectral_rel_error"] = float(
-        torch.linalg.matrix_norm(target - materialized, ord=2)
-        .div(torch.linalg.matrix_norm(target, ord=2).clamp_min(1e-30))
-        .item()
-    )
     return result
 
 
 @torch.no_grad()
-def initialize_hybrid_mixt(module: HybridMixTLinear, dense: torch.nn.Linear, *, sweeps=60, tolerance=1e-7) -> dict:
+def initialize_hybrid_mixt(
+    module: HybridMixTLinear, dense: torch.nn.Linear, *, sweeps=60, tolerance=1e-7
+) -> dict:
     """Initialize each disjoint hybrid block with its Frobenius-optimal rule."""
     weight = dense.weight.detach().to(module.main.bricks.device, torch.float32)
     main_weight = weight[: module.main_out, : module.main_in]
@@ -140,11 +146,6 @@ def initialize_hybrid_mixt(module: HybridMixTLinear, dense: torch.nn.Linear, *, 
     complete = module.materialize_weight().float()
     result["full_rel_fro_error"] = float(
         ((weight - complete).norm() / weight.norm().clamp_min(1e-30)).item()
-    )
-    result["full_spectral_rel_error"] = float(
-        torch.linalg.matrix_norm(weight - complete, ord=2)
-        .div(torch.linalg.matrix_norm(weight, ord=2).clamp_min(1e-30))
-        .item()
     )
     return result
 
@@ -187,7 +188,9 @@ def main(argv: Iterable[str] | None = None) -> None:
     from .runtime import load_compressed_model
 
     config = load_yaml(args.config)
-    model, specs, reports, trainable = load_compressed_model(config, device=args.device, initialize=True)
+    model, specs, reports, trainable = load_compressed_model(
+        config, device=args.device, initialize=True
+    )
     output_dir = args.output_dir or Path(config["training"]["output_dir"]) / "init"
     manifest = compression_manifest(config, specs)
     manifest["trainable_parameters"] = trainable

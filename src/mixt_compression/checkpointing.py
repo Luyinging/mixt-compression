@@ -53,7 +53,8 @@ def save_incremental_checkpoint(
     model_config = getattr(model, "config", None)
     if model_config is not None:
         (output / "base_model_config.json").write_text(
-            json.dumps(sanitize_config(model_config), indent=2, sort_keys=True) + "\n", encoding="utf-8"
+            json.dumps(sanitize_config(model_config), indent=2, sort_keys=True) + "\n",
+            encoding="utf-8",
         )
     return output
 
@@ -64,7 +65,9 @@ def load_incremental_checkpoint(model: torch.nn.Module, checkpoint: str | Path) 
     state_path = checkpoint / "trainable_state.pt" if checkpoint.is_dir() else checkpoint
     manifest_path = state_path.parent / "manifest.json"
     state = torch.load(state_path, map_location="cpu", weights_only=True)
-    expected = dict(model.named_parameters())
+    expected = {
+        name: parameter for name, parameter in model.named_parameters() if parameter.requires_grad
+    }
     missing, unexpected, mismatched = [], [], []
     for name, value in state.items():
         parameter = expected.get(name)
@@ -72,9 +75,12 @@ def load_incremental_checkpoint(model: torch.nn.Module, checkpoint: str | Path) 
             unexpected.append(name)
             continue
         if tuple(parameter.shape) != tuple(value.shape):
-            mismatched.append(f"{name}: checkpoint={tuple(value.shape)}, model={tuple(parameter.shape)}")
+            mismatched.append(
+                f"{name}: checkpoint={tuple(value.shape)}, model={tuple(parameter.shape)}"
+            )
             continue
-        parameter.copy_(value.to(device=parameter.device, dtype=parameter.dtype))
+        if not torch.isfinite(value).all():
+            mismatched.append(f"{name}: nonfinite tensor")
     for name, parameter in expected.items():
         if parameter.requires_grad and name not in state:
             missing.append(name)
@@ -83,4 +89,6 @@ def load_incremental_checkpoint(model: torch.nn.Module, checkpoint: str | Path) 
             "incremental checkpoint/model mismatch:\n"
             f"missing={missing[:4]} unexpected={unexpected[:4]} mismatched={mismatched[:4]}"
         )
+    for name, value in state.items():
+        expected[name].copy_(value.to(device=expected[name].device, dtype=expected[name].dtype))
     return json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {}

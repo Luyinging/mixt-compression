@@ -1,0 +1,50 @@
+{
+  "dense_mmlu": 0.4789473684210526,
+  "scope": "Point estimates on the observed NB16-19 grid; null means no scanned depth passes, not a boundary estimate at NB15.",
+  "rows": [
+    {
+      "step": 5000,
+      "maximum_adjacent_drop_interval": "17->18",
+      "maximum_adjacent_drop_pp": 20.0,
+      "boundaries": {
+        "0.01": null,
+        "0.02": 17,
+        "0.03": 17,
+        "0.05": 17
+      }
+    },
+    {
+      "step": 10000,
+      "maximum_adjacent_drop_interval": "17->18",
+      "maximum_adjacent_drop_pp": 17.71929824561404,
+      "boundaries": {
+        "0.01": 17,
+        "0.02": 17,
+        "0.03": 17,
+        "0.05": 17
+      }
+    },
+    {
+      "step": 15000,
+      "maximum_adjacent_drop_interval": "17->18",
+      "maximum_adjacent_drop_pp": 11.842105263157892,
+      "boundaries": {
+        "0.01": 16,
+        "0.02": 17,
+        "0.03": 17,
+        "0.05": 17
+      }
+    },
+    {
+      "step": 20000,
+      "maximum_adjacent_drop_interval": "17->18",
+      "maximum_adjacent_drop_pp": 10.87719298245614,
+      "boundaries": {
+        "0.01": 16,
+        "0.02": 17,
+        "0.03": 17,
+        "0.05": 17
+      }
+    }
+  ]
+}

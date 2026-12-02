@@ -1,0 +1,1692 @@
+[
+  {
+    "log": "/ssd/home/ransj/score/test1.log",
+    "log_sha256": "a783267778372a73027dd15a5b73a550d0b3752b9c227f2d11fa11ec069473d2",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_lr=e-5/checkpoint-8000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.27,
+    "inferred_correct": 54,
+    "n": 200,
+    "wilson_95": [
+      0.21323449814685846,
+      0.33543435198668425
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test11.log",
+    "log_sha256": "0fdd5e00656c46fe6bf03eb656f269bcbbe9ee57bcff7d44a01fce79ff267085",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_lr=e-5/checkpoint-18000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.47,
+    "inferred_correct": 94,
+    "n": 200,
+    "wilson_95": [
+      0.40204754873265425,
+      0.5390831708499817
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test12.log",
+    "log_sha256": "d74ab1d577c20842a120e4f2f861af3973700f86d5fc75fac67526e5a26ee4b1",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_stage2_kd_fixed/checkpoint-10000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.44,
+    "inferred_correct": 88,
+    "n": 200,
+    "wilson_95": [
+      0.37297819251185865,
+      0.5092832466534134
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test13.log",
+    "log_sha256": "cae895ea45d31b38835eb3e5aebd4dee69aa13a2b91b1696f41c1f6b69391c78",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_lr=e-5/checkpoint-28000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.515,
+    "inferred_correct": 103,
+    "n": 200,
+    "wilson_95": [
+      0.44610849192745716,
+      0.5833261482812249
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test15.log",
+    "log_sha256": "1509d7bda4c7cd6a42d7624e0494521d8c79a857f08cc72a5d30e8beffe11305",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_lr=7e-5/checkpoint-32000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.515,
+    "inferred_correct": 103,
+    "n": 200,
+    "wilson_95": [
+      0.44610849192745716,
+      0.5833261482812249
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test16.log",
+    "log_sha256": "d9549493a6f24c797efbdc0053c4ef14ec76888d9b2f6b624a4b752003ceaf4e",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_lr=5e-5/checkpoint-30000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.51,
+    "inferred_correct": 102,
+    "n": 200,
+    "wilson_95": [
+      0.44118587678458643,
+      0.5784372166878682
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test17.log",
+    "log_sha256": "a15bc36da8661f18b1d8437a7b790493b0fa56ca2ac4ed4b956fc132c70b7e40",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_stage2_kd_fixed/checkpoint-15000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.425,
+    "inferred_correct": 85,
+    "n": 200,
+    "wilson_95": [
+      0.3585361254351385,
+      0.49429067352145145
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test18.log",
+    "log_sha256": "8c91aeb219656521a84d7d60468f5ed87970d580fce1d9424c4128102da7b1bf",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_lr=5e-5_full_eakld_kd_5k/checkpoint-5000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.61,
+    "inferred_correct": 122,
+    "n": 200,
+    "wilson_95": [
+      0.5409374595716976,
+      0.6749165686253038
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test19.log",
+    "log_sha256": "2c690c06e5851bc811873616bf9b6d7f53e159c6eda8f6818d943beb77d90505",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_lr=5e-5_full_eakld_kd_20k/checkpoint-4000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.535,
+    "inferred_correct": 107,
+    "n": 200,
+    "wilson_95": [
+      0.4658664687236316,
+      0.6028143584299599
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test2.log",
+    "log_sha256": "a9914fd943428668732afe6146cbeb0836894ec391b344a948369bc77ccb1496",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_lr=5e-5/checkpoint-8000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.235,
+    "inferred_correct": 47,
+    "n": 200,
+    "wilson_95": [
+      0.18157433415232588,
+      0.29841368882762537
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test20.log",
+    "log_sha256": "8ba7ed2a57cdbc925452ba7b326019780e3554ab5d937dd8978b631942ea7d7b",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_lr=5e-5_full_eakld_kd_20k/checkpoint-6000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.635,
+    "inferred_correct": 127,
+    "n": 200,
+    "wilson_95": [
+      0.566317026527406,
+      0.698594735350732
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test21.log",
+    "log_sha256": "7e7f6d95e1174aaee7b09560ea8418a390b190e21190e45cb11510d4ed9df407",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt_35_10/sft_full_eakld_kd/checkpoint-10000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.195,
+    "inferred_correct": 39,
+    "n": 200,
+    "wilson_95": [
+      0.1460552053440051,
+      0.25544044374612745
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test22.log",
+    "log_sha256": "cf30ed42694885ed115aab6bf83242dc902d98a5133a7cfde68dcdb29b441d88",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt_35_10FINAL_OUTPUT_DIR=/ssd/home/ransj/qwen3_4b_hybrid_mixt_35_10/sft_paper_v2/sft/checkpoint-15000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.14,
+    "inferred_correct": 28,
+    "n": 200,
+    "wilson_95": [
+      0.09866982633455634,
+      0.1948988086570756
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test23.log",
+    "log_sha256": "f51a82a289a142bc25967fb334845563676671d7e874e85b5dc2ad0b1acaf2be",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_lr=5e-5_full_eakld_kd_20k/checkpoint-8000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.615,
+    "inferred_correct": 123,
+    "n": 200,
+    "wilson_95": [
+      0.5459986722024608,
+      0.6796669027307678
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test24.log",
+    "log_sha256": "88e19a4275d5a8b852a624894a255bcb2e448d8defbe3203e54d5ecd415ed41d",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_lr=5e-5_full_eakld_kd_20k/checkpoint-20000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.66,
+    "inferred_correct": 132,
+    "n": 200,
+    "wilson_95": [
+      0.5918849552683626,
+      0.7220845402909121
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test25.log",
+    "log_sha256": "e68b8ebb575631aa16658c85e091906d0342a1c67d1e23e80d79d8c2628eafd7",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_lr=5e-5_full_eakld_kd_20k/checkpoint-18000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.665,
+    "inferred_correct": 133,
+    "n": 200,
+    "wilson_95": [
+      0.5970219120796653,
+      0.7267591302158368
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test26.log",
+    "log_sha256": "22a4a701ffa7cc3fd79fce6cd3df22507ebd142a35545b034fe5ddd12d5acaf8",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_lr=5e-5_full_eakld_kd_20k/checkpoint-16000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.675,
+    "inferred_correct": 135,
+    "n": 200,
+    "wilson_95": [
+      0.6073198511602996,
+      0.7360842846076571
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test27.log",
+    "log_sha256": "d54e345ad7537cf5731a81c0bff180ed6a5bd5c28f7ce5212d4b5cc4fa48efa7",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_lr=5e-5_full_eakld_kd_20k/checkpoint-14000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.685,
+    "inferred_correct": 137,
+    "n": 200,
+    "wilson_95": [
+      0.6176504391426966,
+      0.745376790097715
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test28.log",
+    "log_sha256": "e9b0cd7f1c1177245650888cf38e5c1312b85f6ee9700f0649f94b9ece6f18d5",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_lr=5e-5_full_eakld_kd_20k/checkpoint-12000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.67,
+    "inferred_correct": 134,
+    "n": 200,
+    "wilson_95": [
+      0.602166847737769,
+      0.7314257412939605
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test29.log",
+    "log_sha256": "97bb5f7b040b5fa41f5df89f774a45e7ececf05621283273f078fa2d32c98e0e",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt_35_10FINAL_OUTPUT_DIR=/ssd/home/ransj/qwen3_4b_hybrid_mixt_35_10/sft_paper_v2/sft/checkpoint-30000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.245,
+    "inferred_correct": 49,
+    "n": 200,
+    "wilson_95": [
+      0.1905686808903718,
+      0.30904243556203415
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test3.log",
+    "log_sha256": "26bdbf88d77ff590f06fbecafa98ef8ed652a332e95bd1b5f5e27feb754c2133",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_stage2_kd_fixed/checkpoint-5000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.4,
+    "inferred_correct": 80,
+    "n": 200,
+    "wilson_95": [
+      0.33460578566807336,
+      0.46916327960737997
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test30.log",
+    "log_sha256": "7b1f053b8795119ce09d0491bbffe1c5c006361858d4fd6087282c6bcea6271b",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt_35_10/sft_full_eakld_kd/checkpoint-20000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.245,
+    "inferred_correct": 49,
+    "n": 200,
+    "wilson_95": [
+      0.1905686808903718,
+      0.30904243556203415
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test31.log",
+    "log_sha256": "252a784bc901c9555629dfb49a38dff4c6a96d43d1777c3489f8ec7bc83b826a",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt_35_10/sft_full_eakld_kd/checkpoint-25000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.32,
+    "inferred_correct": 64,
+    "n": 200,
+    "wilson_95": [
+      0.25926533315468053,
+      0.38751898434113546
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test32.log",
+    "log_sha256": "cce209a11389ce826787107f03b29faead4ddfac618f926bab558c0f3a483106",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_ckpt14000_paper_kd_seed43_5k/checkpoint-5000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.68,
+    "inferred_correct": 136,
+    "n": 200,
+    "wilson_95": [
+      0.6124810156588646,
+      0.7407346668453195
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test33.log",
+    "log_sha256": "7ae1b9bf8b2a6528579d7c0ab1cd2fd53f68ea12ba76f51ad90153b75bdb5628",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt_35_10/sft_full_eakld_kd_ckpt25000_lr3e-5_continue_30k/checkpoint-5000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.37,
+    "inferred_correct": 74,
+    "n": 200,
+    "wilson_95": [
+      0.30612608409859116,
+      0.4387737007594981
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test34.log",
+    "log_sha256": "6cca327ab0a2ea5de9d1d65b4e9161b03e85eba915fdc7f1343749376392a5e7",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_ckpt14000_paper_kd_seed43_5k/checkpoint-10000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.7,
+    "inferred_correct": 140,
+    "n": 200,
+    "wilson_95": [
+      0.6332093162728074,
+      0.7592525531762859
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test35.log",
+    "log_sha256": "75edeb42b8a3efa66e2670159f6569ecf5f85320e285eae7bb00e67fb0a96954",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_ckpt14000_paper_kd_seed43_5k/checkpoint-15000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.73,
+    "inferred_correct": 146,
+    "n": 200,
+    "wilson_95": [
+      0.6645656480133157,
+      0.7867655018531416
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test36.log",
+    "log_sha256": "3c4104e9c09b51eb1312e11fda9f7e69cb96e1f8d9fc9c004839d8c40ea9c39a",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt_35_10/sft_full_eakld_kd_ckpt25000_lr3e-5_continue_30k/checkpoint-10000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.37,
+    "inferred_correct": 74,
+    "n": 200,
+    "wilson_95": [
+      0.30612608409859116,
+      0.4387737007594981
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test37.log",
+    "log_sha256": "3ae89e5339f86d0134edcb4e3b63d6154f4d6e8841be14a7ebc1a36b7ee60dbf",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_ckpt14000_paper_kd_seed43_5k/checkpoint-15000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": null,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.7096,
+    "inferred_correct": 936,
+    "n": 1319,
+    "wilson_95": [
+      0.6845504792707393,
+      0.7334890343176816
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test38.log",
+    "log_sha256": "2dd7596f6852e7789f1ad124c0e77b2db485e43a8ce9f9ca65e132eeff076aa0",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_ckpt14000_paper_kd_seed43_5k/checkpoint-20000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.695,
+    "inferred_correct": 139,
+    "n": 200,
+    "wilson_95": [
+      0.6280144790202163,
+      0.7546358436926496
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test39.log",
+    "log_sha256": "950a1a563d991c5c8f82cf2449e72820f958a6e2adc5e9d7472e4ee05dbf3568",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt_35_10/sft_full_eakld_kd_ckpt25000_lr3e-5_continue_30k/checkpoint-15000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.415,
+    "inferred_correct": 83,
+    "n": 200,
+    "wilson_95": [
+      0.34894285449757567,
+      0.4842608509865596
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test4.log",
+    "log_sha256": "ea338413952b4f0a445b25bf519de1114ddf04207d2cdaa5ea6a35355de9d7b0",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft/checkpoint-30000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.43,
+    "inferred_correct": 86,
+    "n": 200,
+    "wilson_95": [
+      0.36334322333434416,
+      0.4992951223584731
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test40.log",
+    "log_sha256": "e177545a95ea914a427c8f83b7ada57eeca787759952c4063f2d84edc0718765",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_ckpt14000_paper_kd_seed43_5k/checkpoint-25000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.715,
+    "inferred_correct": 143,
+    "n": 200,
+    "wilson_95": [
+      0.6488465397039482,
+      0.7730499699538271
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test41.log",
+    "log_sha256": "8d9a5c1074a8dede2de9be26a97e516a08807070d100f6c4c1fd31f1f00333e8",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt_35_10/sft_full_eakld_kd_ckpt25000_lr3e-5_continue_30k/checkpoint-20000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.405,
+    "inferred_correct": 81,
+    "n": 200,
+    "wilson_95": [
+      0.3393777128250677,
+      0.47420289918661307
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test42.log",
+    "log_sha256": "6c58f21790fa59e31dcf6f36b95f39a0e5fdbb710d25f610142a1bb7ebfebacb",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_ckpt14000_paper_kd_seed43_5k/checkpoint-35000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.725,
+    "inferred_correct": 145,
+    "n": 200,
+    "wilson_95": [
+      0.6593166064233035,
+      0.7822029967069265
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test43.log",
+    "log_sha256": "21931aebd4cbea93d1ce5133f0289c2b7ae529546abc577f44b3245e0911adae",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt_35_10/sft_full_eakld_kd_ckpt25000_lr3e-5_continue_30k/checkpoint-25000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.47,
+    "inferred_correct": 94,
+    "n": 200,
+    "wilson_95": [
+      0.40204754873265425,
+      0.5390831708499817
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test45.log",
+    "log_sha256": "9a6f660ced1b587e158e33e97629a484a31fb162b8fc3c866b4d8e0ced4a745c",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt_35_10/sft_full_eakld_kd_ckpt25000_lr3e-5_continue_30k/checkpoint-30000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.42,
+    "inferred_correct": 84,
+    "n": 200,
+    "wilson_95": [
+      0.35373599161616726,
+      0.4892792606041954
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test46.log",
+    "log_sha256": "1b96bdec039ace9820fa35e05a154a613ad0fb1a556685bd02bf453c4667fabb",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_ckpt14000_paper_kd_seed43_5k/checkpoint-40000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.73,
+    "inferred_correct": 146,
+    "n": 200,
+    "wilson_95": [
+      0.6645656480133157,
+      0.7867655018531416
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test47.log",
+    "log_sha256": "dc4ff99b15f38c03a7f1be97f5a5f207be4a75ad5d71076eca6eacd4978a1a50",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_ckpt40000_paper_kd_seed41_lr1e-5/checkpoint-2000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.63,
+    "inferred_correct": 126,
+    "n": 200,
+    "wilson_95": [
+      0.5612262992405018,
+      0.6938739159014088
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test48.log",
+    "log_sha256": "180d4d2e3ad9440de897668fab459525d788594ad467c3570e317c5a1d3dfd37",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_ckpt40000_paper_kd_seed41_lr1e-5/checkpoint-12000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.67,
+    "inferred_correct": 134,
+    "n": 200,
+    "wilson_95": [
+      0.602166847737769,
+      0.7314257412939605
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test49.log",
+    "log_sha256": "bb3dcbc12bf6408290056430466d4f36c9c96fd1d554398f0457d2050ffefce6",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_ckpt40000_online_kd_seed41_lr1e-5/checkpoint-6000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.775,
+    "inferred_correct": 155,
+    "n": 200,
+    "wilson_95": [
+      0.7122587676433947,
+      0.8273763028491088
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test50.log",
+    "log_sha256": "8c4c227b5faaca6fa2b8f3ea2b6fec580354d050db94e727e53f2d52bfab9448",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt_mixed_complexity_20_35/sft_full_eakld_kd/checkpoint-5000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.275,
+    "inferred_correct": 55,
+    "n": 200,
+    "wilson_95": [
+      0.21779700329307355,
+      0.34068339357669647
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test51.log",
+    "log_sha256": "f2469ee8d30689d0bb8a28ba6bd6c4a2c37e8da13918655432d2c8c2bea03c5f",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt_35_10/sft_full_eakld_kd_ckpt25000_lr3e-5_continue_30k/checkpoint-35000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.415,
+    "inferred_correct": 83,
+    "n": 200,
+    "wilson_95": [
+      0.34894285449757567,
+      0.4842608509865596
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test52.log",
+    "log_sha256": "16c6df73c691b0cc83685d3c6844f440d741e23629af65d80aabb53fb293fbf5",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_ckpt40000_online_kd_seed41_lr1e-5/checkpoint-4000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.76,
+    "inferred_correct": 152,
+    "n": 200,
+    "wilson_95": [
+      0.6962665902079583,
+      0.8139338400758631
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test53.log",
+    "log_sha256": "28e171552be0df8f1ebd7a074e1d5936e7a80e5ff264b37f36eeb76fc3d2d38f",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_ckpt40000_online_kd_seed41_lr1e-5_from6000_continue/checkpoint-2000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.79,
+    "inferred_correct": 158,
+    "n": 200,
+    "wilson_95": [
+      0.7283538314009754,
+      0.8407158793002101
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test54.log",
+    "log_sha256": "0e169b1a744265c834b84e6f0c3c727ced38330c4251da61c104f209443a8968",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/targeted_downstream_from_ckpt2000_seed41_lr1e-5/checkpoint-2000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.755,
+    "inferred_correct": 151,
+    "n": 200,
+    "wilson_95": [
+      0.6909575644379659,
+      0.8094313191096282
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test55.log",
+    "log_sha256": "e49fd14827a12ef8cc159807887dae811929512735c35f86beda6d2b0db85b8a",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_ckpt40000_online_kd_seed41_lr1e-5_from6000_continue/checkpoint-4000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.76,
+    "inferred_correct": 152,
+    "n": 200,
+    "wilson_95": [
+      0.6962665902079583,
+      0.8139338400758631
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test56.log",
+    "log_sha256": "955c232a113fd7329b03fd32c0cae9b94394f1958da2975b9e748ff9ad2c14fe",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_ckpt40000_online_kd_seed41_lr1e-5_from6000_continue/checkpoint-12000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.75,
+    "inferred_correct": 150,
+    "n": 200,
+    "wilson_95": [
+      0.6856590168795417,
+      0.8049183199318249
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test57.log",
+    "log_sha256": "5b0b70249caa11bb9cb19e387c75decad0d4244896a3baaf7f62c19835c91d57",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt_35_10/sft_full_eakld_kd_ckpt25000_lr3e-5_continue_30k/checkpoint-45000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.49,
+    "inferred_correct": 98,
+    "n": 200,
+    "wilson_95": [
+      0.42156278331213176,
+      0.5588141232154135
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test58.log",
+    "log_sha256": "591c967f5b3714544d886081606a4fc401274f394999059cc17083c78973911c",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt_mixed_complexity_20_35/sft_full_eakld_kd/checkpoint-10000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.58,
+    "inferred_correct": 116,
+    "n": 200,
+    "wilson_95": [
+      0.5107207393958046,
+      0.6462640083838327
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test59.log",
+    "log_sha256": "faa7d0980364c769e8e3ccea67cada90bb5c5da59e8b11a70d539f6be551148d",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt_mixed_complexity_20_35/sft_full_eakld_kd/checkpoint-15000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.665,
+    "inferred_correct": 133,
+    "n": 200,
+    "wilson_95": [
+      0.5970219120796653,
+      0.7267591302158368
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test6.log",
+    "log_sha256": "bf0e69deda9f4009851331efa627592f6a54c8d87f433bce2ace1743c0997592",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_lr=5e-5/checkpoint-10000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.27,
+    "inferred_correct": 54,
+    "n": 200,
+    "wilson_95": [
+      0.21323449814685846,
+      0.33543435198668425
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test60.log",
+    "log_sha256": "41f8e0a515c8818c97c90f11d51ae185a7a8147bc4c35ff6643d88bf80095a35",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt_mixed_complexity_20_35/sft_full_eakld_kd/checkpoint-20000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.675,
+    "inferred_correct": 135,
+    "n": 200,
+    "wilson_95": [
+      0.6073198511602996,
+      0.7360842846076571
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test61.log",
+    "log_sha256": "a628e46960eb3839ca20acdfe10278bcb8512c0a747d5a0999d3369cf295428d",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_ckpt40000_online_kd_seed41_lr1e-5_from6000_continue/checkpoint-20000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.765,
+    "inferred_correct": 153,
+    "n": 200,
+    "wilson_95": [
+      0.7015863111723746,
+      0.8184256658476741
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test62.log",
+    "log_sha256": "1b4bea7f7658bdf1e18af068522c3074cd0d52180a1bc1aa0a813f91a1c97996",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt_mixed_complexity_20_35/sft_full_eakld_kd/checkpoint-25000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.71,
+    "inferred_correct": 142,
+    "n": 200,
+    "wilson_95": [
+      0.6436252189922268,
+      0.7684597439293211
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test63.log",
+    "log_sha256": "a9de8f3031aef979e1994ec6cb31d8d7a0b9f672581aaecbff2d4d35d9e5ba43",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt_35_10/sft_full_eakld_kd_ckpt25000_lr3e-5_continue_30k/checkpoint-55000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.465,
+    "inferred_correct": 93,
+    "n": 200,
+    "wilson_95": [
+      0.3971856415700402,
+      0.5341335312763685
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test64.log",
+    "log_sha256": "8ef19a078307f30eeeaed779bab6ed43711e25f92d7c67258eaa67e8236e4d48",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/paper_targeted_mix_from_ckpt2000_seed41_lr5e-6_ratio03/checkpoint-6000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.79,
+    "inferred_correct": 158,
+    "n": 200,
+    "wilson_95": [
+      0.7283538314009754,
+      0.8407158793002101
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test65.log",
+    "log_sha256": "049244e92cf3446298d0dde131122e420d55d38d9741bf34b6d0a434831708a4",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/paper_targeted_mix_from_ckpt2000_seed41_lr5e-6_ratio03/checkpoint-5000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.755,
+    "inferred_correct": 151,
+    "n": 200,
+    "wilson_95": [
+      0.6909575644379659,
+      0.8094313191096282
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test66.log",
+    "log_sha256": "ab4739b833668490c0e46a5d98ee7b0f86b98bbbce4d77797cc8fc810debb364",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/paper_targeted_mix_from_weakkd_a5230_continue_nofeat_epoch2/checkpoint-10460",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.765,
+    "inferred_correct": 153,
+    "n": 200,
+    "wilson_95": [
+      0.7015863111723746,
+      0.8184256658476741
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test67.log",
+    "log_sha256": "0235074b33d2effa8fab4b150ee3b77dc02ebaab5cc5355121f3c6524c33785d",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt_mixed_complexity_20_35/sft_full_eakld_kd/checkpoint-60000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.76,
+    "inferred_correct": 152,
+    "n": 200,
+    "wilson_95": [
+      0.6962665902079583,
+      0.8139338400758631
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test68.log",
+    "log_sha256": "06c9899ec8637ec54a273dd1f8963353ac4221706d66e87343ec16319f676938",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/stage2_targeted/checkpoint-1000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.76,
+    "inferred_correct": 152,
+    "n": 200,
+    "wilson_95": [
+      0.6962665902079583,
+      0.8139338400758631
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test69.log",
+    "log_sha256": "7a91995ebae91ceb43698dc4e4ba81ea51142be0d6ce318114d0957c6b167e83",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/stage2_3_revised_choicekd_if_constraints_from_ckpt6000/checkpoint-1000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.735,
+    "inferred_correct": 147,
+    "n": 200,
+    "wilson_95": [
+      0.6698242380737758,
+      0.7913184585289088
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test7.log",
+    "log_sha256": "2e3fd17843e1b6a2c027f0b50a16c90dcc40c54c1ee2311da63f2b779f516b0d",
+    "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_lr=e-5/checkpoint-10000",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.35,
+    "inferred_correct": 70,
+    "n": 200,
+    "wilson_95": [
+      0.28728824127358077,
+      0.4183653566395992
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test8.log",
+    "log_sha256": "18663d4c1a47e7b4aae43886e9abfa8ab5b5f4c9ecdd09272cdc7c9e239f31de",
+    "model": "/ssd/home/ransj/model/qwen/Qwen3-4B-Instruct",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.94,
+    "inferred_correct": 188,
+    "n": 200,
+    "wilson_95": [
+      0.8980683070423372,
+      0.9653478057456681
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  },
+  {
+    "log": "/ssd/home/ransj/score/test9.log",
+    "log_sha256": "2d812f7de0dee6e83c8ec934c1f178674299ec889fc5c96fe4d77478a0256e93",
+    "model": "/ssd/home/ransj/model/qwen/Qwen3-8B-expand",
+    "protocol": {
+      "logical_task": "gsm8k",
+      "resolved_task": "gsm8k_cot",
+      "fewshot_requested": 8,
+      "fewshot_effective": 8,
+      "batch_size": 16,
+      "limit": 200,
+      "use_chat_template": true,
+      "task_seems_generative": false,
+      "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+      "supports_chat_template_api": true,
+      "supports_multiturn_api": true
+    },
+    "reported_score": 0.86,
+    "inferred_correct": 172,
+    "n": 200,
+    "wilson_95": [
+      0.8051011913429243,
+      0.9013301736654437
+    ],
+    "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+  }
+]

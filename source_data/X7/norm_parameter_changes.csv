@@ -1,0 +1,17 @@
+layer,arm,norm,relative_change,excluded_from_operator_error
+0,mixt,input_layernorm,0.29705171277343295,True
+0,mixt,post_attention_layernorm,0.7249967129224114,True
+0,mpo,input_layernorm,0.09075523632865239,True
+0,mpo,post_attention_layernorm,0.11725063196293752,True
+14,mixt,input_layernorm,0.030129656172335303,True
+14,mixt,post_attention_layernorm,0.29459854028345395,True
+14,mpo,input_layernorm,0.013452699534150573,True
+14,mpo,post_attention_layernorm,0.13372792169068298,True
+16,mixt,input_layernorm,0.02920060109984783,True
+16,mixt,post_attention_layernorm,0.26315265486835293,True
+16,mpo,input_layernorm,0.016250483796109116,True
+16,mpo,post_attention_layernorm,0.1171235609214435,True
+31,mixt,input_layernorm,0.09901141113289862,True
+31,mixt,post_attention_layernorm,0.1729149594581786,True
+31,mpo,input_layernorm,0.03673072488624186,True
+31,mpo,post_attention_layernorm,0.03178338839331498,True

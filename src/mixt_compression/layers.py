@@ -71,12 +71,16 @@ class MixTLinear(nn.Module):
             raise ValueError(
                 f"n_t={self.n_t} is too large for {self.in_features}->{self.out_features}"
             )
-        self.local_in = self.d ** self.k_in
-        self.local_out = self.d ** self.k_out
+        self.local_in = self.d**self.k_in
+        self.local_out = self.d**self.k_out
         self.bricks = nn.Parameter(
             torch.empty(self.n_t, self.local_in, self.local_out, device=device, dtype=dtype)
         )
-        self.bias = nn.Parameter(torch.zeros(self.out_features, device=device, dtype=dtype)) if bias else None
+        self.bias = (
+            nn.Parameter(torch.zeros(self.out_features, device=device, dtype=dtype))
+            if bias
+            else None
+        )
         self.reset_parameters()
 
     def reset_parameters(self) -> None:
@@ -122,11 +126,15 @@ class MixTLinear(nn.Module):
 
     @torch.no_grad()
     def materialize_weight(self) -> torch.Tensor:
-        identity = torch.eye(self.in_features, device=self.bricks.device, dtype=self.bricks.dtype)
-        result = self(identity)
-        if self.bias is not None:
-            result = result - self.bias
-        return result.transpose(0, 1).contiguous()
+        from .initialization import _kron3
+
+        return (
+            sum(
+                _kron3(self.d, j, brick.t(), self.n_t - 1 - j)
+                for j, brick in enumerate(self.bricks)
+            )
+            / self.n_t
+        )
 
     def extra_repr(self) -> str:
         return (
@@ -143,8 +151,12 @@ class FactorizedResidual(nn.Module):
         self.in_features = int(in_features)
         self.out_features = int(out_features)
         self.rank = min(max(1, int(rank)), self.in_features, self.out_features)
-        self.right = nn.Parameter(torch.empty(self.rank, self.in_features, device=device, dtype=dtype))
-        self.left = nn.Parameter(torch.empty(self.out_features, self.rank, device=device, dtype=dtype))
+        self.right = nn.Parameter(
+            torch.empty(self.rank, self.in_features, device=device, dtype=dtype)
+        )
+        self.left = nn.Parameter(
+            torch.empty(self.out_features, self.rank, device=device, dtype=dtype)
+        )
         self.reset_parameters()
 
     def reset_parameters(self) -> None:
@@ -197,18 +209,29 @@ class HybridMixTLinear(nn.Module):
             self.main_in, self.main_out, d=d, n_t=n_t, bias=False, device=device, dtype=dtype
         )
         self.tail_to_main = (
-            FactorizedResidual(self.tail_in, self.main_out, residual_rank, device=device, dtype=dtype)
-            if self.tail_in else None
+            FactorizedResidual(
+                self.tail_in, self.main_out, residual_rank, device=device, dtype=dtype
+            )
+            if self.tail_in
+            else None
         )
         self.main_to_tail = (
-            FactorizedResidual(self.main_in, self.tail_out, residual_rank, device=device, dtype=dtype)
-            if self.tail_out else None
+            FactorizedResidual(
+                self.main_in, self.tail_out, residual_rank, device=device, dtype=dtype
+            )
+            if self.tail_out
+            else None
         )
         self.tail_to_tail = (
             nn.Linear(self.tail_in, self.tail_out, bias=False, device=device, dtype=dtype)
-            if self.tail_in and self.tail_out else None
+            if self.tail_in and self.tail_out
+            else None
         )
-        self.bias = nn.Parameter(torch.zeros(self.out_features, device=device, dtype=dtype)) if bias else None
+        self.bias = (
+            nn.Parameter(torch.zeros(self.out_features, device=device, dtype=dtype))
+            if bias
+            else None
+        )
 
     def forward(self, x: torch.Tensor) -> torch.Tensor:
         if x.shape[-1] != self.in_features:
@@ -229,8 +252,21 @@ class HybridMixTLinear(nn.Module):
 
     @torch.no_grad()
     def materialize_weight(self) -> torch.Tensor:
-        identity = torch.eye(self.in_features, device=self.main.bricks.device, dtype=self.main.bricks.dtype)
-        result = self(identity)
-        if self.bias is not None:
-            result = result - self.bias
-        return result.transpose(0, 1).contiguous()
+        weight = torch.empty(
+            self.out_features,
+            self.in_features,
+            device=self.main.bricks.device,
+            dtype=self.main.bricks.dtype,
+        )
+        weight[: self.main_out, : self.main_in] = self.main.materialize_weight()
+        if self.tail_to_main is not None:
+            weight[: self.main_out, self.main_in :] = (
+                self.tail_to_main.left @ self.tail_to_main.right
+            )
+        if self.main_to_tail is not None:
+            weight[self.main_out :, : self.main_in] = (
+                self.main_to_tail.left @ self.main_to_tail.right
+            )
+        if self.tail_to_tail is not None:
+            weight[self.main_out :, self.main_in :] = self.tail_to_tail.weight
+        return weight

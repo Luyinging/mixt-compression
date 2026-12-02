@@ -31,17 +31,25 @@ def _messages(source: dict[str, Any], example: dict[str, Any]) -> list[dict[str,
         return result or None
     if adapter == "instruction_output":
         prompt, response = example[source["instruction_field"]], example[source["output_field"]]
-        return [{"role": "user", "content": str(prompt)}, {"role": "assistant", "content": str(response)}]
+        return [
+            {"role": "user", "content": str(prompt)},
+            {"role": "assistant", "content": str(response)},
+        ]
     if adapter == "prompt_response":
         prompt = source["prompt_template"].format(**example)
-        return [{"role": "user", "content": prompt}, {"role": "assistant", "content": str(example[source["response_field"]])}]
+        return [
+            {"role": "user", "content": prompt},
+            {"role": "assistant", "content": str(example[source["response_field"]])},
+        ]
     return None
 
 
-def _encode_example(tokenizer, source: dict[str, Any], example: dict[str, Any]) -> tuple[list[int], list[int]] | None:
+def _encode_example(
+    tokenizer, source: dict[str, Any], example: dict[str, Any]
+) -> tuple[list[int], list[int]] | None:
     if source["adapter"] == "text":
         ids = tokenizer(str(example[source["field"]]), add_special_tokens=False)["input_ids"]
-        return ids, [-100] * len(ids)
+        return ids, ids.copy()
     messages = _messages(source, example)
     if not messages or not any(item["role"] == "assistant" for item in messages):
         return None
@@ -51,7 +59,9 @@ def _encode_example(tokenizer, source: dict[str, Any], example: dict[str, Any]) 
     ids: list[int] = []
     labels: list[int] = []
     for position, message in enumerate(messages):
-        current = tokenizer.apply_chat_template(messages[: position + 1], tokenize=True, add_generation_prompt=False)
+        current = tokenizer.apply_chat_template(
+            messages[: position + 1], tokenize=True, add_generation_prompt=False
+        )
         common = 0
         while common < min(len(previous), len(current)) and previous[common] == current[common]:
             common += 1
@@ -84,8 +94,12 @@ def _pack(records: Iterable[tuple[list[int], list[int]]], block_size: int, eos_i
 
 def build(config_path: Path) -> Path:
     config = load_yaml(config_path)
-    tokenizer_revision = require_pinned_revision(config.get("tokenizer_revision"), "tokenizer_revision")
-    tokenizer = AutoTokenizer.from_pretrained(config["tokenizer"], revision=tokenizer_revision, trust_remote_code=False)
+    tokenizer_revision = require_pinned_revision(
+        config.get("tokenizer_revision"), "tokenizer_revision"
+    )
+    tokenizer = AutoTokenizer.from_pretrained(
+        config["tokenizer"], revision=tokenizer_revision, trust_remote_code=False
+    )
     if tokenizer.eos_token_id is None:
         raise ValueError("the tokenizer must define eos_token_id")
     output_dir = Path(config["output_dir"])
@@ -99,7 +113,9 @@ def build(config_path: Path) -> Path:
     by_split: dict[str, list[dict[str, list[int]]]] = {"train": [], "validation": []}
 
     for source in config["sources"]:
-        revision = require_pinned_revision(source.get("revision"), f"source {source['name']}.revision")
+        revision = require_pinned_revision(
+            source.get("revision"), f"source {source['name']}.revision"
+        )
         dataset = load_dataset(
             source["dataset"], source.get("config"), split=source["split"], revision=revision
         )
@@ -116,7 +132,9 @@ def build(config_path: Path) -> Path:
                 duplicate += 1
                 continue
             seen.add(digest)
-            target = validation_records if split_rng.random() < validation_fraction else train_records
+            target = (
+                validation_records if split_rng.random() < validation_fraction else train_records
+            )
             target.append((ids, labels))
             accepted += 1
             token_count += len(ids)
@@ -124,15 +142,53 @@ def build(config_path: Path) -> Path:
         packed_validation.extend(_pack(validation_records, block_size, tokenizer.eos_token_id))
         by_split["train"].extend(packed_train)
         by_split["validation"].extend(packed_validation)
-        manifest_rows.append({
-            "name": source["name"], "dataset": source["dataset"], "config": source.get("config"),
-            "revision": revision, "split": source["split"], "channel": source["channel"],
-            "accepted_examples": accepted, "duplicate_examples": duplicate, "tokens_before_packing": token_count,
-            "train_blocks": len(packed_train), "validation_blocks": len(packed_validation),
-        })
+        manifest_rows.append(
+            {
+                "name": source["name"],
+                "dataset": source["dataset"],
+                "config": source.get("config"),
+                "revision": revision,
+                "split": source["split"],
+                "channel": source["channel"],
+                "accepted_examples": accepted,
+                "duplicate_examples": duplicate,
+                "tokens_before_packing": token_count,
+                "train_blocks": len(packed_train),
+                "validation_blocks": len(packed_validation),
+            }
+        )
 
-    DatasetDict({name: Dataset.from_list(values) for name, values in by_split.items()}).save_to_disk(output_dir)
-    manifest_path.write_text("".join(json.dumps(item, sort_keys=True) + "\n" for item in manifest_rows), encoding="utf-8")
+    if output_dir.exists():
+        raise FileExistsError("Use a fresh prepared-data directory")
+    DatasetDict(
+        {name: Dataset.from_list(values) for name, values in by_split.items()}
+    ).save_to_disk(output_dir)
+    manifest_path.write_text(
+        "".join(json.dumps(item, sort_keys=True) + "\n" for item in manifest_rows), encoding="utf-8"
+    )
+    from .recovery import atomic_json, file_sha
+
+    atomic_json(
+        output_dir / "manifest.json",
+        dict(
+            config=config,
+            tokenizer_revision=tokenizer_revision,
+            sources=manifest_rows,
+            files={
+                str(p.relative_to(output_dir)): file_sha(p)
+                for p in sorted(output_dir.rglob("*"))
+                if p.is_file()
+            },
+            tokens={
+                split: sum(len(row["input_ids"]) for row in rows)
+                for split, rows in by_split.items()
+            },
+            supervised_tokens={
+                split: sum(sum(t != -100 for t in row["labels"][1:]) for row in rows)
+                for split, rows in by_split.items()
+            },
+        ),
+    )
     print(json.dumps({"output_dir": str(output_dir), "sources": manifest_rows}, indent=2))
     return output_dir
 

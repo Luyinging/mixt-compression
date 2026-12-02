@@ -1,0 +1,52 @@
+model:
+  name_or_path: ${MIXT_MODEL}
+data:
+  prepared_dir: ${MIXT_DATA}
+compression:
+  method: mixt
+  n_b: 17
+  n_t: 4
+  execution: cuda
+  coordinate: identity
+  als_sweeps: 120
+  als_tolerance: 1.0e-08
+training:
+  seed: 43
+  max_steps: 20000
+  learning_rate: 0.0001
+  min_learning_rate: 5.0e-05
+  warmup_steps: 200
+  hold_steps: 200
+  effective_batch: 64
+  micro_batch: 8
+  gradient_checkpointing: true
+  betas:
+  - 0.9
+  - 0.999
+  eps: 1.0e-08
+  weight_decay: 0.0
+  clip_gradient_norm: 1.0
+  validation_every: 1000
+  validation_examples: 64
+  milestones:
+  - 1000
+  - 2000
+  - 3000
+  - 4000
+  - 5000
+  - 6000
+  - 7000
+  - 8000
+  - 9000
+  - 10000
+  - 11000
+  - 12000
+  - 13000
+  - 14000
+  - 15000
+  - 16000
+  - 17000
+  - 18000
+  - 19000
+  - 20000
+  schedule: llama_revision_replay

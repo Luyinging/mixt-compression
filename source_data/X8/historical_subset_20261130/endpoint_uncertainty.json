@@ -1,0 +1,66 @@
+{
+  "score": 0.79,
+  "correct_inferred_from_logged_score": 158,
+  "n": 200,
+  "method": "Wilson score interval",
+  "confidence_level": 0.95,
+  "interval_percent": [
+    72.83538314009755,
+    84.07158793002101
+  ],
+  "scope": "Conditional on this historical checkpoint and subset evaluation; does not include training-seed or stage-selection variability. No paired-stage inference without per-question outputs.",
+  "sources": [
+    {
+      "log": "/ssd/home/ransj/score/test53.log",
+      "log_sha256": "28e171552be0df8f1ebd7a074e1d5936e7a80e5ff264b37f36eeb76fc3d2d38f",
+      "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/sft_paper_v2_ckpt40000_online_kd_seed41_lr1e-5_from6000_continue/checkpoint-2000",
+      "protocol": {
+        "logical_task": "gsm8k",
+        "resolved_task": "gsm8k_cot",
+        "fewshot_requested": 8,
+        "fewshot_effective": 8,
+        "batch_size": 16,
+        "limit": 200,
+        "use_chat_template": true,
+        "task_seems_generative": false,
+        "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+        "supports_chat_template_api": true,
+        "supports_multiturn_api": true
+      },
+      "reported_score": 0.79,
+      "inferred_correct": 158,
+      "n": 200,
+      "wilson_95": [
+        0.7283538314009754,
+        0.8407158793002101
+      ],
+      "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+    },
+    {
+      "log": "/ssd/home/ransj/score/test64.log",
+      "log_sha256": "8ef19a078307f30eeeaed779bab6ed43711e25f92d7c67258eaa67e8236e4d48",
+      "model": "/ssd/home/ransj/qwen3_4b_hybrid_mixt/paper_targeted_mix_from_ckpt2000_seed41_lr5e-6_ratio03/checkpoint-6000",
+      "protocol": {
+        "logical_task": "gsm8k",
+        "resolved_task": "gsm8k_cot",
+        "fewshot_requested": 8,
+        "fewshot_effective": 8,
+        "batch_size": 16,
+        "limit": 200,
+        "use_chat_template": true,
+        "task_seems_generative": false,
+        "gen_kwargs": "temperature=0,do_sample=False,max_gen_toks=512",
+        "supports_chat_template_api": true,
+        "supports_multiturn_api": true
+      },
+      "reported_score": 0.79,
+      "inferred_correct": 158,
+      "n": 200,
+      "wilson_95": [
+        0.7283538314009754,
+        0.8407158793002101
+      ],
+      "note": "Count inferred from logged rounded score; no per-question outputs recovered"
+    }
+  ]
+}

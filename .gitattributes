@@ -1,0 +1,4 @@
+# Evidence hashes cover exact file bytes across platforms.
+source_data/** -text
+reproduction/protocols/** -text
+*.csv whitespace=cr-at-eol

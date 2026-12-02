@@ -1,0 +1,365 @@
+{
+  "version": "hf_sources_v2_20261118",
+  "verified_date": "2026-11-18",
+  "verification": "Public Hugging Face Hub metadata and source pages; large payloads not downloaded here",
+  "sources": [
+    {
+      "key": "base_model",
+      "repo_id": "meta-llama/Llama-2-7b-hf",
+      "repo_type": "model",
+      "revision": "01c7f73d771dfac7d292323805ebc428287df4f9",
+      "gated": "manual",
+      "url": "https://huggingface.co/meta-llama/Llama-2-7b-hf",
+      "files": [
+        "LICENSE.txt",
+        "README.md",
+        "USE_POLICY.md",
+        "config.json",
+        "generation_config.json",
+        "model-00001-of-00002.safetensors",
+        "model-00002-of-00002.safetensors",
+        "model.safetensors.index.json",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer.model",
+        "tokenizer_config.json"
+      ],
+      "format": null,
+      "local_sets": [],
+      "notes": "Official base model, gated manual access; authenticate on receiving host. Do not substitute Chat or quantized weights."
+    },
+    {
+      "key": "openhermes",
+      "repo_id": "teknium/OpenHermes-2.5",
+      "repo_type": "dataset",
+      "revision": "b82037821055c377bed0d495e72e46de3bc72e84",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/teknium/OpenHermes-2.5",
+      "files": [
+        "README.md",
+        "openhermes2_5.json"
+      ],
+      "format": "json",
+      "local_sets": [
+        {
+          "output": "openhermes_2_5",
+          "split": "train",
+          "config": "default",
+          "files_pattern": "openhermes2_5.json",
+          "required_columns": [
+            "conversations"
+          ],
+          "take_first": null,
+          "rename_columns": {},
+          "dataset_dict": false
+        }
+      ],
+      "notes": null
+    },
+    {
+      "key": "ultrachat",
+      "repo_id": "HuggingFaceH4/ultrachat_200k",
+      "repo_type": "dataset",
+      "revision": "8049631c405ae6576f93f445c6b8166f76f5505a",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/HuggingFaceH4/ultrachat_200k",
+      "files": [
+        "README.md",
+        "data/train_sft-00000-of-00003-a3ecf92756993583.parquet",
+        "data/train_sft-00001-of-00003-0a1804bcb6ae68c6.parquet",
+        "data/train_sft-00002-of-00003-ee46ed25cfae92c6.parquet"
+      ],
+      "format": "parquet",
+      "local_sets": [
+        {
+          "output": "ultrachat_200k",
+          "split": "train_sft",
+          "config": "default",
+          "files_pattern": "data/train_sft-*.parquet",
+          "required_columns": [
+            "messages"
+          ],
+          "take_first": null,
+          "rename_columns": {},
+          "dataset_dict": false
+        }
+      ],
+      "notes": "Only train_sft; not train_gen or either test split."
+    },
+    {
+      "key": "metamath",
+      "repo_id": "meta-math/MetaMathQA",
+      "repo_type": "dataset",
+      "revision": "aa4f34d3d2d3231299b5b03d9b3e5a20da45aa18",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/meta-math/MetaMathQA",
+      "files": [
+        "MetaMathQA-395K.json",
+        "README.md"
+      ],
+      "format": "json",
+      "local_sets": [
+        {
+          "output": "MetaMathQA",
+          "split": "train",
+          "config": "default",
+          "files_pattern": "MetaMathQA-395K.json",
+          "required_columns": [
+            "query",
+            "response"
+          ],
+          "take_first": null,
+          "rename_columns": {},
+          "dataset_dict": false
+        }
+      ],
+      "notes": null
+    },
+    {
+      "key": "slimorca",
+      "repo_id": "Open-Orca/SlimOrca",
+      "repo_type": "dataset",
+      "revision": "ce9ed009ef3292bac33d3520afaf5ec804066120",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/Open-Orca/SlimOrca",
+      "files": [
+        "README.md",
+        "oo-labeled_correct.gpt4.sharegpt.jsonl"
+      ],
+      "format": "json",
+      "local_sets": [
+        {
+          "output": "SlimOrca",
+          "split": "train",
+          "config": "default",
+          "files_pattern": "oo-labeled_correct.gpt4.sharegpt.jsonl",
+          "required_columns": [
+            "conversations"
+          ],
+          "take_first": null,
+          "rename_columns": {},
+          "dataset_dict": false
+        }
+      ],
+      "notes": null
+    },
+    {
+      "key": "gsm8k",
+      "repo_id": "openai/gsm8k",
+      "repo_type": "dataset",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/openai/gsm8k",
+      "files": [
+        "README.md",
+        "main/test-00000-of-00001.parquet",
+        "main/train-00000-of-00001.parquet"
+      ],
+      "format": "parquet",
+      "local_sets": [
+        {
+          "output": "eval_gsm8k_train",
+          "split": "train",
+          "config": "main",
+          "files_pattern": "main/train-*.parquet",
+          "required_columns": [
+            "question",
+            "answer"
+          ],
+          "take_first": null,
+          "rename_columns": {},
+          "dataset_dict": false
+        },
+        {
+          "output": "eval_gsm8k_test",
+          "split": "test",
+          "config": "main",
+          "files_pattern": "main/test-*.parquet",
+          "required_columns": [
+            "question",
+            "answer"
+          ],
+          "take_first": null,
+          "rename_columns": {},
+          "dataset_dict": false
+        }
+      ],
+      "notes": "Only train enters recovery; test is evaluation-only."
+    },
+    {
+      "key": "xsum",
+      "repo_id": "EdinburghNLP/xsum",
+      "repo_type": "dataset",
+      "revision": "7d4d486c2f8ef850b1a11aead99b894ff3dd7da9",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/EdinburghNLP/xsum",
+      "files": [
+        "README.md",
+        "data/train-00000-of-00001.parquet"
+      ],
+      "format": "parquet",
+      "local_sets": [
+        {
+          "output": "xsum",
+          "split": "train",
+          "config": "default",
+          "files_pattern": "data/train-*.parquet",
+          "required_columns": [
+            "document",
+            "summary"
+          ],
+          "take_first": null,
+          "rename_columns": {},
+          "dataset_dict": false
+        }
+      ],
+      "notes": null
+    },
+    {
+      "key": "gigaword",
+      "repo_id": "walzen/gigaword",
+      "repo_type": "dataset",
+      "revision": "e038b4f0ef7315fef1d4eab772a487ec2cdb3a2c",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/walzen/gigaword",
+      "files": [
+        "README.md",
+        "data/train-00000-of-00002.parquet",
+        "data/train-00001-of-00002.parquet"
+      ],
+      "format": "parquet",
+      "local_sets": [
+        {
+          "output": "gigaword",
+          "split": "train",
+          "config": "default",
+          "files_pattern": "data/train-*.parquet",
+          "required_columns": [
+            "document",
+            "summary"
+          ],
+          "take_first": 100000,
+          "rename_columns": {
+            "article": "document"
+          },
+          "dataset_dict": false
+        }
+      ],
+      "notes": "Explicit accessible HF repackaged source, not asserted byte-identical to historical cache. Preserve row order and take first 100000 before mixture sampling. Harvard/gigaword returned HTTP401 at metadata check."
+    },
+    {
+      "key": "mmlu",
+      "repo_id": "cais/mmlu",
+      "repo_type": "dataset",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/cais/mmlu",
+      "files": [
+        "README.md",
+        "all/dev-00000-of-00001.parquet",
+        "all/test-00000-of-00001.parquet"
+      ],
+      "format": "parquet",
+      "local_sets": [
+        {
+          "output": "mmlu_data",
+          "split": "dev",
+          "config": "all",
+          "files_pattern": "all/dev-*.parquet",
+          "required_columns": [
+            "question",
+            "subject",
+            "choices",
+            "answer"
+          ],
+          "take_first": null,
+          "rename_columns": {},
+          "dataset_dict": true
+        },
+        {
+          "output": "mmlu_data",
+          "split": "test",
+          "config": "all",
+          "files_pattern": "all/test-*.parquet",
+          "required_columns": [
+            "question",
+            "subject",
+            "choices",
+            "answer"
+          ],
+          "take_first": null,
+          "rename_columns": {},
+          "dataset_dict": true
+        }
+      ],
+      "notes": null
+    },
+    {
+      "key": "boolq",
+      "repo_id": "google/boolq",
+      "repo_type": "dataset",
+      "revision": "35b264d03638db9f4ce671b711558bf7ff0f80d5",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/google/boolq",
+      "files": [
+        "README.md",
+        "data/validation-00000-of-00001.parquet"
+      ],
+      "format": "parquet",
+      "local_sets": [
+        {
+          "output": "eval_boolq_val",
+          "split": "validation",
+          "config": "default",
+          "files_pattern": "data/validation-*.parquet",
+          "required_columns": [
+            "question",
+            "answer",
+            "passage"
+          ],
+          "take_first": null,
+          "rename_columns": {},
+          "dataset_dict": false
+        }
+      ],
+      "notes": null
+    },
+    {
+      "key": "hellaswag",
+      "repo_id": "Rowan/hellaswag",
+      "repo_type": "dataset",
+      "revision": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+      "gated": false,
+      "url": "https://huggingface.co/datasets/Rowan/hellaswag",
+      "files": [
+        "README.md",
+        "data/validation-00000-of-00001.parquet"
+      ],
+      "format": "parquet",
+      "local_sets": [
+        {
+          "output": "eval_hellaswag_val",
+          "split": "validation",
+          "config": "default",
+          "files_pattern": "data/validation-*.parquet",
+          "required_columns": [
+            "ind",
+            "activity_label",
+            "ctx_a",
+            "ctx_b",
+            "ctx",
+            "endings",
+            "source_id",
+            "split",
+            "split_type",
+            "label"
+          ],
+          "take_first": null,
+          "rename_columns": {},
+          "dataset_dict": false
+        }
+      ],
+      "notes": null
+    }
+  ]
+}

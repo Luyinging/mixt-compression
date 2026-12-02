@@ -1,0 +1,820 @@
+{
+  "status": "completed",
+  "scope": "Whole LLaMA2-7B, native MPO execution only; fixed step-3000 snapshots; final quality pending.",
+  "summary": [
+    {
+      "input_length": 128,
+      "mode": "eager",
+      "method": "mixt_optimized",
+      "rounds": 1,
+      "metrics": {
+        "host_ttft_ms": {
+          "median": 33.34619104862213,
+          "round_min": 33.34619104862213,
+          "round_max": 33.34619104862213
+        },
+        "host_tpot_ms": {
+          "median": 23.606887027140587,
+          "round_min": 23.606887027140587,
+          "round_max": 23.606887027140587
+        },
+        "host_wall_seconds": {
+          "median": 0.7651596888899803,
+          "round_min": 0.7651596888899803,
+          "round_max": 0.7651596888899803
+        },
+        "output_tokens_per_second_host_e2e": {
+          "median": 41.821335421397464,
+          "round_min": 41.821335421397464,
+          "round_max": 41.821335421397464
+        }
+      },
+      "peak_allocated_gib": 6.8445892333984375,
+      "peak_reserved_gib": 6.892578125,
+      "nvml_resident_gib": 7.623046875,
+      "kv_gib": 0.07763671875,
+      "weight_gib": 6.674324035644531,
+      "checkpoint_sha256": "3a63aa92d9cf0f16923011103b6427786c3abeceeb159549c92eb2c3b267a0a7",
+      "prompt_sha256": "348319e4834aac8e6996e7d356a411fb47d28d50b578ed9c6d29cf12ebc88267",
+      "max_projection_bf16_error": 0.0016954148886725307
+    },
+    {
+      "input_length": 128,
+      "mode": "eager",
+      "method": "mpo_budget",
+      "rounds": 1,
+      "metrics": {
+        "host_ttft_ms": {
+          "median": 73.83367046713829,
+          "round_min": 73.83367046713829,
+          "round_max": 73.83367046713829
+        },
+        "host_tpot_ms": {
+          "median": 22.509183854826034,
+          "round_min": 22.509183854826034,
+          "round_max": 22.509183854826034
+        },
+        "host_wall_seconds": {
+          "median": 0.7716183699667454,
+          "round_min": 0.7716183699667454,
+          "round_max": 0.7716183699667454
+        },
+        "output_tokens_per_second_host_e2e": {
+          "median": 41.47127808968456,
+          "round_min": 41.47127808968456,
+          "round_max": 41.47127808968456
+        }
+      },
+      "peak_allocated_gib": 7.182714939117432,
+      "peak_reserved_gib": 7.60546875,
+      "nvml_resident_gib": 8.3359375,
+      "kv_gib": 0.07763671875,
+      "weight_gib": 6.6726638078689575,
+      "checkpoint_sha256": "e677b8c67e0f4aa59a2a45d2033837b92480b80b55d6c63e1868172ec92a0c21",
+      "prompt_sha256": "348319e4834aac8e6996e7d356a411fb47d28d50b578ed9c6d29cf12ebc88267",
+      "max_projection_bf16_error": 0.004451016429811716
+    },
+    {
+      "input_length": 128,
+      "mode": "eager",
+      "method": "mpo_same_block",
+      "rounds": 1,
+      "metrics": {
+        "host_ttft_ms": {
+          "median": 1307.2849214076996,
+          "round_min": 1307.2849214076996,
+          "round_max": 1307.2849214076996
+        },
+        "host_tpot_ms": {
+          "median": 142.11693874770594,
+          "round_min": 142.11693874770594,
+          "round_max": 142.11693874770594
+        },
+        "host_wall_seconds": {
+          "median": 5.712910022586584,
+          "round_min": 5.712910022586584,
+          "round_max": 5.712910022586584
+        },
+        "output_tokens_per_second_host_e2e": {
+          "median": 5.601348502511797,
+          "round_min": 5.601348502511797,
+          "round_max": 5.601348502511797
+        }
+      },
+      "peak_allocated_gib": 9.360154151916504,
+      "peak_reserved_gib": 10.03125,
+      "nvml_resident_gib": 10.76171875,
+      "kv_gib": 0.07763671875,
+      "weight_gib": 7.19837810844183,
+      "checkpoint_sha256": "3a63aa92d9cf0f16923011103b6427786c3abeceeb159549c92eb2c3b267a0a7",
+      "prompt_sha256": "348319e4834aac8e6996e7d356a411fb47d28d50b578ed9c6d29cf12ebc88267",
+      "max_projection_bf16_error": 0.008317631669342518
+    },
+    {
+      "input_length": 128,
+      "mode": "eager",
+      "method": "mpo_same_coarse",
+      "rounds": 1,
+      "metrics": {
+        "host_ttft_ms": {
+          "median": 595.903504639864,
+          "round_min": 595.903504639864,
+          "round_max": 595.903504639864
+        },
+        "host_tpot_ms": {
+          "median": 24.867044942032905,
+          "round_min": 24.867044942032905,
+          "round_max": 24.867044942032905
+        },
+        "host_wall_seconds": {
+          "median": 1.366781897842884,
+          "round_min": 1.366781897842884,
+          "round_max": 1.366781897842884
+        },
+        "output_tokens_per_second_host_e2e": {
+          "median": 23.412660096321016,
+          "round_min": 23.412660096321016,
+          "round_max": 23.412660096321016
+        }
+      },
+      "peak_allocated_gib": 16.85113525390625,
+      "peak_reserved_gib": 17.404296875,
+      "nvml_resident_gib": 18.134765625,
+      "kv_gib": 0.07763671875,
+      "weight_gib": 14.690803527832031,
+      "checkpoint_sha256": "3a63aa92d9cf0f16923011103b6427786c3abeceeb159549c92eb2c3b267a0a7",
+      "prompt_sha256": "348319e4834aac8e6996e7d356a411fb47d28d50b578ed9c6d29cf12ebc88267",
+      "max_projection_bf16_error": 0.004251743666827679
+    },
+    {
+      "input_length": 128,
+      "mode": "graph",
+      "method": "mixt_optimized",
+      "rounds": 3,
+      "metrics": {
+        "host_ttft_ms": {
+          "median": 10.965399444103241,
+          "round_min": 10.896686464548111,
+          "round_max": 10.988730937242508
+        },
+        "host_tpot_ms": {
+          "median": 5.842468671260342,
+          "round_min": 5.834454610463111,
+          "round_max": 5.844028366188849
+        },
+        "host_wall_seconds": {
+          "median": 0.19208518043160439,
+          "round_min": 0.19177234917879105,
+          "round_max": 0.19215361028909683
+        },
+        "output_tokens_per_second_host_e2e": {
+          "median": 166.59275810917757,
+          "round_min": 166.53343099750097,
+          "round_max": 166.86451481160154
+        }
+      },
+      "peak_allocated_gib": 6.844709396362305,
+      "peak_reserved_gib": 6.90234375,
+      "nvml_resident_gib": 7.640625,
+      "kv_gib": 0.07763671875,
+      "weight_gib": 6.674324035644531,
+      "checkpoint_sha256": "3a63aa92d9cf0f16923011103b6427786c3abeceeb159549c92eb2c3b267a0a7",
+      "prompt_sha256": "348319e4834aac8e6996e7d356a411fb47d28d50b578ed9c6d29cf12ebc88267",
+      "max_projection_bf16_error": 0.0016954148886725307
+    },
+    {
+      "input_length": 128,
+      "mode": "graph",
+      "method": "mpo_budget",
+      "rounds": 3,
+      "metrics": {
+        "host_ttft_ms": {
+          "median": 68.23623925447464,
+          "round_min": 68.1879073381424,
+          "round_max": 68.5550794005394
+        },
+        "host_tpot_ms": {
+          "median": 7.171924556455305,
+          "round_min": 7.169049233198166,
+          "round_max": 7.186013604364088
+        },
+        "host_wall_seconds": {
+          "median": 0.29075825959444046,
+          "round_min": 0.2905659005045891,
+          "round_max": 0.29127557948231697
+        },
+        "output_tokens_per_second_host_e2e": {
+          "median": 110.05706267685979,
+          "round_min": 109.8615958703901,
+          "round_max": 110.12992214306512
+        }
+      },
+      "peak_allocated_gib": 7.182835102081299,
+      "peak_reserved_gib": 7.65234375,
+      "nvml_resident_gib": 8.396484375,
+      "kv_gib": 0.07763671875,
+      "weight_gib": 6.6726638078689575,
+      "checkpoint_sha256": "e677b8c67e0f4aa59a2a45d2033837b92480b80b55d6c63e1868172ec92a0c21",
+      "prompt_sha256": "348319e4834aac8e6996e7d356a411fb47d28d50b578ed9c6d29cf12ebc88267",
+      "max_projection_bf16_error": 0.004451016429811716
+    },
+    {
+      "input_length": 128,
+      "mode": "graph",
+      "method": "mpo_same_block",
+      "rounds": 3,
+      "metrics": {
+        "host_ttft_ms": {
+          "median": 1294.990986585617,
+          "round_min": 1294.3939603865147,
+          "round_max": 1295.7839369773865
+        },
+        "host_tpot_ms": {
+          "median": 41.008201217459096,
+          "round_min": 40.95768423811082,
+          "round_max": 41.05498930138926
+        },
+        "host_wall_seconds": {
+          "median": 2.5656481981277466,
+          "round_min": 2.565472148358822,
+          "round_max": 2.567103035748005
+        },
+        "output_tokens_per_second_host_e2e": {
+          "median": 12.472481622130285,
+          "round_min": 12.465413173677234,
+          "round_max": 12.473337518191718
+        }
+      },
+      "peak_allocated_gib": 9.360274314880371,
+      "peak_reserved_gib": 10.060546875,
+      "nvml_resident_gib": 10.85546875,
+      "kv_gib": 0.07763671875,
+      "weight_gib": 7.19837810844183,
+      "checkpoint_sha256": "3a63aa92d9cf0f16923011103b6427786c3abeceeb159549c92eb2c3b267a0a7",
+      "prompt_sha256": "348319e4834aac8e6996e7d356a411fb47d28d50b578ed9c6d29cf12ebc88267",
+      "max_projection_bf16_error": 0.008317631669342518
+    },
+    {
+      "input_length": 128,
+      "mode": "graph",
+      "method": "mpo_same_coarse",
+      "rounds": 3,
+      "metrics": {
+        "host_ttft_ms": {
+          "median": 590.7660499215126,
+          "round_min": 590.6203985214233,
+          "round_max": 592.828169465065
+        },
+        "host_tpot_ms": {
+          "median": 11.375765045804362,
+          "round_min": 10.692657121727544,
+          "round_max": 11.392216528615643
+        },
+        "host_wall_seconds": {
+          "median": 0.9432691149413586,
+          "round_min": 0.9218050204217434,
+          "round_max": 0.9457114785909653
+        },
+        "output_tokens_per_second_host_e2e": {
+          "median": 33.924570934339755,
+          "round_min": 33.83695844284078,
+          "round_max": 34.71449958621335
+        }
+      },
+      "peak_allocated_gib": 16.851255416870117,
+      "peak_reserved_gib": 17.44921875,
+      "nvml_resident_gib": 18.19140625,
+      "kv_gib": 0.07763671875,
+      "weight_gib": 14.690803527832031,
+      "checkpoint_sha256": "3a63aa92d9cf0f16923011103b6427786c3abeceeb159549c92eb2c3b267a0a7",
+      "prompt_sha256": "348319e4834aac8e6996e7d356a411fb47d28d50b578ed9c6d29cf12ebc88267",
+      "max_projection_bf16_error": 0.004251743666827679
+    },
+    {
+      "input_length": 2048,
+      "mode": "eager",
+      "method": "mixt_optimized",
+      "rounds": 1,
+      "metrics": {
+        "host_ttft_ms": {
+          "median": 87.08023279905319,
+          "round_min": 87.08023279905319,
+          "round_max": 87.08023279905319
+        },
+        "host_tpot_ms": {
+          "median": 22.04365139046023,
+          "round_min": 22.04365139046023,
+          "round_max": 22.04365139046023
+        },
+        "host_wall_seconds": {
+          "median": 0.7704334259033203,
+          "round_min": 0.7704334259033203,
+          "round_max": 0.7704334259033203
+        },
+        "output_tokens_per_second_host_e2e": {
+          "median": 41.53506185492995,
+          "round_min": 41.53506185492995,
+          "round_max": 41.53506185492995
+        }
+      },
+      "peak_allocated_gib": 8.241661071777344,
+      "peak_reserved_gib": 8.474609375,
+      "nvml_resident_gib": 9.205078125,
+      "kv_gib": 1.01513671875,
+      "weight_gib": 6.674324035644531,
+      "checkpoint_sha256": "3a63aa92d9cf0f16923011103b6427786c3abeceeb159549c92eb2c3b267a0a7",
+      "prompt_sha256": "2f8313eaa96adf0fb458e347778ae1db04c2ab2bb33ffdfdcafca04f7dbcb759",
+      "max_projection_bf16_error": 0.0016954148886725307
+    },
+    {
+      "input_length": 2048,
+      "mode": "eager",
+      "method": "mpo_budget",
+      "rounds": 1,
+      "metrics": {
+        "host_ttft_ms": {
+          "median": 1040.96008092165,
+          "round_min": 1040.96008092165,
+          "round_max": 1040.96008092165
+        },
+        "host_tpot_ms": {
+          "median": 23.30141154027754,
+          "round_min": 23.30141154027754,
+          "round_max": 23.30141154027754
+        },
+        "host_wall_seconds": {
+          "median": 1.7633038386702538,
+          "round_min": 1.7633038386702538,
+          "round_max": 1.7633038386702538
+        },
+        "output_tokens_per_second_host_e2e": {
+          "median": 18.14775156624845,
+          "round_min": 18.14775156624845,
+          "round_max": 18.14775156624845
+        }
+      },
+      "peak_allocated_gib": 13.432020664215088,
+      "peak_reserved_gib": 19.654296875,
+      "nvml_resident_gib": 20.384765625,
+      "kv_gib": 1.01513671875,
+      "weight_gib": 6.6726638078689575,
+      "checkpoint_sha256": "e677b8c67e0f4aa59a2a45d2033837b92480b80b55d6c63e1868172ec92a0c21",
+      "prompt_sha256": "2f8313eaa96adf0fb458e347778ae1db04c2ab2bb33ffdfdcafca04f7dbcb759",
+      "max_projection_bf16_error": 0.004451016429811716
+    },
+    {
+      "input_length": 2048,
+      "mode": "eager",
+      "method": "mpo_same_block",
+      "rounds": 1,
+      "metrics": {
+        "host_ttft_ms": {
+          "median": 20481.711708009243,
+          "round_min": 20481.711708009243,
+          "round_max": 20481.711708009243
+        },
+        "host_tpot_ms": {
+          "median": 144.03736338980735,
+          "round_min": 144.03736338980735,
+          "round_max": 144.03736338980735
+        },
+        "host_wall_seconds": {
+          "median": 24.94686997309327,
+          "round_min": 24.94686997309327,
+          "round_max": 24.94686997309327
+        },
+        "output_tokens_per_second_host_e2e": {
+          "median": 1.282726050783684,
+          "round_min": 1.282726050783684,
+          "round_max": 1.282726050783684
+        }
+      },
+      "peak_allocated_gib": 40.62154483795166,
+      "peak_reserved_gib": 51.212890625,
+      "nvml_resident_gib": 51.943359375,
+      "kv_gib": 1.01513671875,
+      "weight_gib": 7.19837810844183,
+      "checkpoint_sha256": "3a63aa92d9cf0f16923011103b6427786c3abeceeb159549c92eb2c3b267a0a7",
+      "prompt_sha256": "2f8313eaa96adf0fb458e347778ae1db04c2ab2bb33ffdfdcafca04f7dbcb759",
+      "max_projection_bf16_error": 0.008317631669342518
+    },
+    {
+      "input_length": 2048,
+      "mode": "eager",
+      "method": "mpo_same_coarse",
+      "rounds": 1,
+      "metrics": {
+        "host_ttft_ms": {
+          "median": 9913.020867854357,
+          "round_min": 9913.020867854357,
+          "round_max": 9913.020867854357
+        },
+        "host_tpot_ms": {
+          "median": 23.88910071984414,
+          "round_min": 23.88910071984414,
+          "round_max": 23.88910071984414
+        },
+        "host_wall_seconds": {
+          "median": 10.653582990169525,
+          "round_min": 10.653582990169525,
+          "round_max": 10.653582990169525
+        },
+        "output_tokens_per_second_host_e2e": {
+          "median": 3.0036843031614473,
+          "round_min": 3.0036843031614473,
+          "round_max": 3.0036843031614473
+        }
+      },
+      "peak_allocated_gib": 48.097877502441406,
+      "peak_reserved_gib": 59.9453125,
+      "nvml_resident_gib": 60.67578125,
+      "kv_gib": 1.01513671875,
+      "weight_gib": 14.690803527832031,
+      "checkpoint_sha256": "3a63aa92d9cf0f16923011103b6427786c3abeceeb159549c92eb2c3b267a0a7",
+      "prompt_sha256": "2f8313eaa96adf0fb458e347778ae1db04c2ab2bb33ffdfdcafca04f7dbcb759",
+      "max_projection_bf16_error": 0.004251743666827679
+    },
+    {
+      "input_length": 2048,
+      "mode": "graph",
+      "method": "mixt_optimized",
+      "rounds": 3,
+      "metrics": {
+        "host_ttft_ms": {
+          "median": 83.53917300701141,
+          "round_min": 83.45239982008934,
+          "round_max": 83.64007622003555
+        },
+        "host_tpot_ms": {
+          "median": 8.498592121947196,
+          "round_min": 8.492042701090536,
+          "round_max": 8.500747262470183
+        },
+        "host_wall_seconds": {
+          "median": 0.34703684225678444,
+          "round_min": 0.34670572355389595,
+          "round_max": 0.34716324135661125
+        },
+        "output_tokens_per_second_host_e2e": {
+          "median": 92.20922998233745,
+          "round_min": 92.17565740817912,
+          "round_max": 92.29729371636851
+        }
+      },
+      "peak_allocated_gib": 8.241781234741211,
+      "peak_reserved_gib": 8.53125,
+      "nvml_resident_gib": 9.26953125,
+      "kv_gib": 1.01513671875,
+      "weight_gib": 6.674324035644531,
+      "checkpoint_sha256": "3a63aa92d9cf0f16923011103b6427786c3abeceeb159549c92eb2c3b267a0a7",
+      "prompt_sha256": "2f8313eaa96adf0fb458e347778ae1db04c2ab2bb33ffdfdcafca04f7dbcb759",
+      "max_projection_bf16_error": 0.0016954148886725307
+    },
+    {
+      "input_length": 2048,
+      "mode": "graph",
+      "method": "mpo_budget",
+      "rounds": 3,
+      "metrics": {
+        "host_ttft_ms": {
+          "median": 1039.3229834735394,
+          "round_min": 1038.0303151905537,
+          "round_max": 1040.6489297747612
+        },
+        "host_tpot_ms": {
+          "median": 9.943695318314337,
+          "round_min": 9.94040925175913,
+          "round_max": 9.986554903368797
+        },
+        "host_wall_seconds": {
+          "median": 1.3474236875772476,
+          "round_min": 1.3473943173885345,
+          "round_max": 1.3488759696483612
+        },
+        "output_tokens_per_second_host_e2e": {
+          "median": 23.749025859518625,
+          "round_min": 23.723456210982903,
+          "round_max": 23.749543535274153
+        }
+      },
+      "peak_allocated_gib": 13.432140827178955,
+      "peak_reserved_gib": 19.697265625,
+      "nvml_resident_gib": 20.44140625,
+      "kv_gib": 1.01513671875,
+      "weight_gib": 6.6726638078689575,
+      "checkpoint_sha256": "e677b8c67e0f4aa59a2a45d2033837b92480b80b55d6c63e1868172ec92a0c21",
+      "prompt_sha256": "2f8313eaa96adf0fb458e347778ae1db04c2ab2bb33ffdfdcafca04f7dbcb759",
+      "max_projection_bf16_error": 0.004451016429811716
+    },
+    {
+      "input_length": 2048,
+      "mode": "graph",
+      "method": "mpo_same_block",
+      "rounds": 3,
+      "metrics": {
+        "host_ttft_ms": {
+          "median": 20462.56074681878,
+          "round_min": 20441.07633829117,
+          "round_max": 20464.879743754864
+        },
+        "host_tpot_ms": {
+          "median": 39.77470652711007,
+          "round_min": 39.75450175423776,
+          "round_max": 43.67953598979981
+        },
+        "host_wall_seconds": {
+          "median": 21.69757830351591,
+          "round_min": 21.696613490581512,
+          "round_max": 21.795141953974962
+        },
+        "output_tokens_per_second_host_e2e": {
+          "median": 1.474818966078563,
+          "round_min": 1.4682170947807887,
+          "round_max": 1.4748845488670932
+        }
+      },
+      "peak_allocated_gib": 40.62166500091553,
+      "peak_reserved_gib": 51.607421875,
+      "nvml_resident_gib": 52.478515625,
+      "kv_gib": 1.01513671875,
+      "weight_gib": 7.19837810844183,
+      "checkpoint_sha256": "3a63aa92d9cf0f16923011103b6427786c3abeceeb159549c92eb2c3b267a0a7",
+      "prompt_sha256": "2f8313eaa96adf0fb458e347778ae1db04c2ab2bb33ffdfdcafca04f7dbcb759",
+      "max_projection_bf16_error": 0.008317631669342518
+    },
+    {
+      "input_length": 2048,
+      "mode": "graph",
+      "method": "mpo_same_coarse",
+      "rounds": 3,
+      "metrics": {
+        "host_ttft_ms": {
+          "median": 9872.589502483606,
+          "round_min": 9866.433013230562,
+          "round_max": 9885.43326407671
+        },
+        "host_tpot_ms": {
+          "median": 14.194853603839874,
+          "round_min": 14.145947391948392,
+          "round_max": 14.353000108272798
+        },
+        "host_wall_seconds": {
+          "median": 10.314962960779667,
+          "round_min": 10.31079014018178,
+          "round_max": 10.325473725795746
+        },
+        "output_tokens_per_second_host_e2e": {
+          "median": 3.102289375315532,
+          "round_min": 3.099131415157795,
+          "round_max": 3.1035448850126475
+        }
+      },
+      "peak_allocated_gib": 48.09799766540527,
+      "peak_reserved_gib": 60.2578125,
+      "nvml_resident_gib": 61.001953125,
+      "kv_gib": 1.01513671875,
+      "weight_gib": 14.690803527832031,
+      "checkpoint_sha256": "3a63aa92d9cf0f16923011103b6427786c3abeceeb159549c92eb2c3b267a0a7",
+      "prompt_sha256": "2f8313eaa96adf0fb458e347778ae1db04c2ab2bb33ffdfdcafca04f7dbcb759",
+      "max_projection_bf16_error": 0.004251743666827679
+    }
+  ],
+  "comparisons": [
+    {
+      "input_length": 128,
+      "mpo": "mpo_budget",
+      "ttft_speedup": 6.222868542300973,
+      "tpot_speedup": 1.227550366120863,
+      "total_latency_speedup": 1.51369438777694,
+      "graph_peak_allocated_ratio": 1.0493995706959736
+    },
+    {
+      "input_length": 128,
+      "mpo": "mpo_same_block",
+      "ttft_speedup": 118.09793096794226,
+      "tpot_speedup": 7.018985214106895,
+      "total_latency_speedup": 13.356825301998219,
+      "graph_peak_allocated_ratio": 1.3675196086272108
+    },
+    {
+      "input_length": 128,
+      "mpo": "mpo_same_coarse",
+      "ttft_speedup": 53.875470103298724,
+      "tpot_speedup": 1.947081907646819,
+      "total_latency_speedup": 4.910681359290118,
+      "graph_peak_allocated_ratio": 2.461938767747525
+    },
+    {
+      "input_length": 2048,
+      "mpo": "mpo_budget",
+      "ttft_speedup": 12.441145226399469,
+      "tpot_speedup": 1.1700403049859556,
+      "total_latency_speedup": 3.8826531466081136,
+      "graph_peak_allocated_ratio": 1.6297618736298234
+    },
+    {
+      "input_length": 2048,
+      "mpo": "mpo_same_block",
+      "ttft_speedup": 244.94569446002734,
+      "tpot_speedup": 4.680152424822677,
+      "total_latency_speedup": 62.52240587027106,
+      "graph_peak_allocated_ratio": 4.928748269813914
+    },
+    {
+      "input_length": 2048,
+      "mpo": "mpo_same_coarse",
+      "ttft_speedup": 118.17916250685177,
+      "tpot_speedup": 1.6702594265210544,
+      "total_latency_speedup": 29.72296224718202,
+      "graph_peak_allocated_ratio": 5.8358741023918395
+    }
+  ],
+  "same_operator_logit_comparisons": [
+    {
+      "input_length": 128,
+      "method": "mpo_same_coarse",
+      "checks": [
+        {
+          "step": 0,
+          "relative_l2": 0.0095658665522933,
+          "cosine": 0.9999591112136841,
+          "top1_agreement": 1.0
+        },
+        {
+          "step": 1,
+          "relative_l2": 0.010334188118577003,
+          "cosine": 0.9999688863754272,
+          "top1_agreement": 1.0
+        },
+        {
+          "step": 2,
+          "relative_l2": 0.008894060738384724,
+          "cosine": 0.9999678134918213,
+          "top1_agreement": 1.0
+        },
+        {
+          "step": 15,
+          "relative_l2": 0.00897547323256731,
+          "cosine": 0.9999642968177795,
+          "top1_agreement": 1.0
+        },
+        {
+          "step": 16,
+          "relative_l2": 0.008375361561775208,
+          "cosine": 0.9999681115150452,
+          "top1_agreement": 1.0
+        },
+        {
+          "step": 31,
+          "relative_l2": 0.009954043664038181,
+          "cosine": 0.999954879283905,
+          "top1_agreement": 1.0
+        }
+      ],
+      "max_relative_l2": 0.010334188118577003,
+      "min_cosine": 0.999954879283905,
+      "within_logit_review_budget": true,
+      "interpretation": "Same FP32 operator up to conversion tolerance; BF16 contraction/quantization errors are reported, not assumed zero."
+    },
+    {
+      "input_length": 128,
+      "method": "mpo_same_block",
+      "checks": [
+        {
+          "step": 0,
+          "relative_l2": 0.014333470724523067,
+          "cosine": 0.99990314245224,
+          "top1_agreement": 1.0
+        },
+        {
+          "step": 1,
+          "relative_l2": 0.010558309964835644,
+          "cosine": 0.9999499917030334,
+          "top1_agreement": 1.0
+        },
+        {
+          "step": 2,
+          "relative_l2": 0.011160879395902157,
+          "cosine": 0.9999430179595947,
+          "top1_agreement": 1.0
+        },
+        {
+          "step": 15,
+          "relative_l2": 0.014325736090540886,
+          "cosine": 0.9999024271965027,
+          "top1_agreement": 1.0
+        },
+        {
+          "step": 16,
+          "relative_l2": 0.011515186168253422,
+          "cosine": 0.9999402165412903,
+          "top1_agreement": 1.0
+        },
+        {
+          "step": 31,
+          "relative_l2": 0.016340263187885284,
+          "cosine": 0.9998711943626404,
+          "top1_agreement": 1.0
+        }
+      ],
+      "max_relative_l2": 0.016340263187885284,
+      "min_cosine": 0.9998711943626404,
+      "within_logit_review_budget": true,
+      "interpretation": "Same FP32 operator up to conversion tolerance; BF16 contraction/quantization errors are reported, not assumed zero."
+    },
+    {
+      "input_length": 2048,
+      "method": "mpo_same_coarse",
+      "checks": [
+        {
+          "step": 0,
+          "relative_l2": 0.009828812442719936,
+          "cosine": 0.9999547600746155,
+          "top1_agreement": 1.0
+        },
+        {
+          "step": 1,
+          "relative_l2": 0.00821576826274395,
+          "cosine": 0.9999718070030212,
+          "top1_agreement": 1.0
+        },
+        {
+          "step": 2,
+          "relative_l2": 0.010325306095182896,
+          "cosine": 0.9999507069587708,
+          "top1_agreement": 1.0
+        },
+        {
+          "step": 15,
+          "relative_l2": 0.0064553492702543736,
+          "cosine": 0.9999871850013733,
+          "top1_agreement": 1.0
+        },
+        {
+          "step": 16,
+          "relative_l2": 0.011685303412377834,
+          "cosine": 0.9999364614486694,
+          "top1_agreement": 1.0
+        },
+        {
+          "step": 31,
+          "relative_l2": 0.00816045980900526,
+          "cosine": 0.9999762773513794,
+          "top1_agreement": 1.0
+        }
+      ],
+      "max_relative_l2": 0.011685303412377834,
+      "min_cosine": 0.9999364614486694,
+      "within_logit_review_budget": true,
+      "interpretation": "Same FP32 operator up to conversion tolerance; BF16 contraction/quantization errors are reported, not assumed zero."
+    },
+    {
+      "input_length": 2048,
+      "method": "mpo_same_block",
+      "checks": [
+        {
+          "step": 0,
+          "relative_l2": 0.01402050256729126,
+          "cosine": 0.9999049305915833,
+          "top1_agreement": 1.0
+        },
+        {
+          "step": 1,
+          "relative_l2": 0.013383414596319199,
+          "cosine": 0.9999338388442993,
+          "top1_agreement": 1.0
+        },
+        {
+          "step": 2,
+          "relative_l2": 0.01622503250837326,
+          "cosine": 0.9998750686645508,
+          "top1_agreement": 1.0
+        },
+        {
+          "step": 15,
+          "relative_l2": 0.008900217711925507,
+          "cosine": 0.9999680519104004,
+          "top1_agreement": 1.0
+        },
+        {
+          "step": 16,
+          "relative_l2": 0.015164193697273731,
+          "cosine": 0.9998962879180908,
+          "top1_agreement": 1.0
+        },
+        {
+          "step": 31,
+          "relative_l2": 0.009870493784546852,
+          "cosine": 0.9999568462371826,
+          "top1_agreement": 1.0
+        }
+      ],
+      "max_relative_l2": 0.01622503250837326,
+      "min_cosine": 0.9998750686645508,
+      "within_logit_review_budget": true,
+      "interpretation": "Same FP32 operator up to conversion tolerance; BF16 contraction/quantization errors are reported, not assumed zero."
+    }
+  ],
+  "cases": 32,
+  "cuda_initialized": false
+}

@@ -1,0 +1,463 @@
+{
+  "status": "completed",
+  "updated_on": "2026-11-24",
+  "scope": "Latest MixT-only optimization versus preserved native two-core MPO baseline; original results retained in summary.json and history.",
+  "rows": [
+    {
+      "length": 128,
+      "mode": "graph",
+      "method": "mixt_k64_dispatch",
+      "label": "MixT 最终配置",
+      "processes": 3,
+      "samples_per_process": [
+        3,
+        3,
+        3
+      ],
+      "tps": 215.56285828187515,
+      "decode_tps": 221.1698119746768,
+      "ttft_ms": 8.284784853458405,
+      "tpot_ms": 4.521412714835136,
+      "tps_min": 215.4694548776937,
+      "tps_max": 215.6149915258145,
+      "peak_bytes": 7344125952,
+      "reserved_bytes": 7405043712,
+      "weights_bytes": 7166500864,
+      "kv_bytes": 83361792,
+      "workspace_bytes": 13697024,
+      "checkpoint_sha256": "3a63aa92d9cf0f16923011103b6427786c3abeceeb159549c92eb2c3b267a0a7",
+      "sources": [
+        {
+          "path": "mixt_k64_dispatch_20261124/results_representative_v1/mixt_k64_dispatch_B1_S128_N32_graph_r0.json",
+          "sha256": "f3a8ad652fb054a2ed213e863439bc873defa784c36952de35c461ee3de7613f"
+        },
+        {
+          "path": "mixt_k64_dispatch_20261124/results_representative_v1/mixt_k64_dispatch_B1_S128_N32_graph_r1.json",
+          "sha256": "64f55c460f14ecefbfd66735556718408571283b4431fd3acf76f0d80384d0b2"
+        },
+        {
+          "path": "mixt_k64_dispatch_20261124/results_representative_v1/mixt_k64_dispatch_B1_S128_N32_graph_r2.json",
+          "sha256": "f036ff8cd2ca3677bba2b803bd72cbce8f26bddd48961ea6095483fdecb4b2dc"
+        }
+      ]
+    },
+    {
+      "length": 128,
+      "mode": "graph",
+      "method": "two_core_auto",
+      "label": "两核 MPO 自动方向",
+      "processes": 3,
+      "samples_per_process": [
+        3,
+        3,
+        3
+      ],
+      "tps": 163.82526070108935,
+      "decode_tps": 166.74955824838304,
+      "ttft_ms": 9.436823427677155,
+      "tpot_ms": 5.997017386459535,
+      "tps_min": 163.70161074082841,
+      "tps_max": 163.83950312650686,
+      "peak_bytes": 7349674496,
+      "reserved_bytes": 7428112384,
+      "weights_bytes": 7169917184,
+      "kv_bytes": 83361792,
+      "workspace_bytes": 2840064,
+      "checkpoint_sha256": "1691bdd00691284de2c93383465614b2c69a4bac909c25b1832e766fbc53df97",
+      "sources": [
+        {
+          "path": "two_core_full_model_20261124/results_representative_v1/two_core_auto_B1_S128_N32_graph_r0.json",
+          "sha256": "c801197930d7af1f4d35cdaf1584ebc7632453b3526f1983be38530bf5836d82"
+        },
+        {
+          "path": "two_core_full_model_20261124/results_representative_v1/two_core_auto_B1_S128_N32_graph_r1.json",
+          "sha256": "df07ebab32d9ef16250733f421ed3fe60abaa33f9e8efb990a74b9119c8e51a0"
+        },
+        {
+          "path": "two_core_full_model_20261124/results_representative_v1/two_core_auto_B1_S128_N32_graph_r2.json",
+          "sha256": "e70dd558d7bb8a0347e01980d6043cc0998db3e753ceab7904abf5e809341c7b"
+        }
+      ]
+    },
+    {
+      "length": 128,
+      "mode": "graph",
+      "method": "two_core_left",
+      "label": "两核 MPO 全 left",
+      "processes": 3,
+      "samples_per_process": [
+        3,
+        3,
+        3
+      ],
+      "tps": 168.32841967373275,
+      "decode_tps": 172.44103938430243,
+      "ttft_ms": 10.33090054988861,
+      "tpot_ms": 5.79908357993249,
+      "tps_min": 168.1859598740487,
+      "tps_max": 168.34847733816258,
+      "peak_bytes": 7369925120,
+      "reserved_bytes": 7501512704,
+      "weights_bytes": 7169917184,
+      "kv_bytes": 83361792,
+      "workspace_bytes": 2840064,
+      "checkpoint_sha256": "1691bdd00691284de2c93383465614b2c69a4bac909c25b1832e766fbc53df97",
+      "sources": [
+        {
+          "path": "two_core_full_model_20261124/results_representative_v1/two_core_left_B1_S128_N32_graph_r0.json",
+          "sha256": "fd24ea36402b7043e4064823feaaa9b418d4870d0f299d6a9c296d1dfc823aa3"
+        },
+        {
+          "path": "two_core_full_model_20261124/results_representative_v1/two_core_left_B1_S128_N32_graph_r1.json",
+          "sha256": "5a83717f74821766128efb74d982cdb4014dc7223d9ab51373b650e39268f386"
+        },
+        {
+          "path": "two_core_full_model_20261124/results_representative_v1/two_core_left_B1_S128_N32_graph_r2.json",
+          "sha256": "624f955e8101772b30b2cfcdb533d94e7fb69b2348f608cd4eae396ddefaba3f"
+        }
+      ]
+    },
+    {
+      "length": 128,
+      "mode": "eager",
+      "method": "mixt_layout_fused",
+      "label": "MixT 最终配置",
+      "processes": 3,
+      "samples_per_process": [
+        3,
+        3,
+        3
+      ],
+      "tps": 63.81678822829681,
+      "decode_tps": 63.680944925990325,
+      "ttft_ms": 14.167293906211853,
+      "tpot_ms": 15.703284572209082,
+      "tps_min": 63.231771381853804,
+      "tps_max": 63.86816059917743,
+      "peak_bytes": 7343996928,
+      "reserved_bytes": 7379877888,
+      "weights_bytes": 7166500864,
+      "kv_bytes": 83361792,
+      "workspace_bytes": 13697024,
+      "checkpoint_sha256": "3a63aa92d9cf0f16923011103b6427786c3abeceeb159549c92eb2c3b267a0a7",
+      "sources": [
+        {
+          "path": "mixt_k64_dispatch_20261124/results_eager_confirmation_v1/mixt_layout_fused_B1_S128_N32_eager_r0.json",
+          "sha256": "3dfa3cd160bb889a1659d888d4eb93e23dbe371be44f282c3a45c04880f08328"
+        },
+        {
+          "path": "mixt_k64_dispatch_20261124/results_eager_confirmation_v1/mixt_layout_fused_B1_S128_N32_eager_r1.json",
+          "sha256": "2531832daacf3c9945f916c051b065d4c26c13953b6c568881e4b7220d5d906c"
+        },
+        {
+          "path": "mixt_k64_dispatch_20261124/results_eager_confirmation_v1/mixt_layout_fused_B1_S128_N32_eager_r2.json",
+          "sha256": "b9ba9b2ec2901f72c446fa28c04dc39390e47746a528e46167cc0126cf865b97"
+        }
+      ]
+    },
+    {
+      "length": 128,
+      "mode": "eager",
+      "method": "two_core_auto",
+      "label": "两核 MPO 自动方向",
+      "processes": 1,
+      "samples_per_process": [
+        1
+      ],
+      "tps": 50.930254961169325,
+      "decode_tps": 51.09741832654184,
+      "ttft_ms": 21.625954657793045,
+      "tpot_ms": 19.57046036278048,
+      "tps_min": 50.930254961169325,
+      "tps_max": 50.930254961169325,
+      "peak_bytes": 7349545472,
+      "reserved_bytes": 7421820928,
+      "weights_bytes": 7169917184,
+      "kv_bytes": 83361792,
+      "workspace_bytes": 2840064,
+      "checkpoint_sha256": "1691bdd00691284de2c93383465614b2c69a4bac909c25b1832e766fbc53df97",
+      "sources": [
+        {
+          "path": "two_core_full_model_20261124/results_representative_v1/two_core_auto_B1_S128_N32_eager_r0.json",
+          "sha256": "23a76f5c1bd913e7664f2dedeeba70ec4ec25d2347958e276a56b0868c89d60b"
+        }
+      ]
+    },
+    {
+      "length": 128,
+      "mode": "eager",
+      "method": "two_core_left",
+      "label": "两核 MPO 全 left",
+      "processes": 1,
+      "samples_per_process": [
+        1
+      ],
+      "tps": 53.80391968610842,
+      "decode_tps": 54.11797467372171,
+      "ttft_ms": 21.929588168859482,
+      "tpot_ms": 18.478149007405005,
+      "tps_min": 53.80391968610842,
+      "tps_max": 53.80391968610842,
+      "peak_bytes": 7369796096,
+      "reserved_bytes": 7474249728,
+      "weights_bytes": 7169917184,
+      "kv_bytes": 83361792,
+      "workspace_bytes": 2840064,
+      "checkpoint_sha256": "1691bdd00691284de2c93383465614b2c69a4bac909c25b1832e766fbc53df97",
+      "sources": [
+        {
+          "path": "two_core_full_model_20261124/results_representative_v1/two_core_left_B1_S128_N32_eager_r0.json",
+          "sha256": "0a0d9cc96daf0571115a7bd2f4e583b7c23d45bbd6804fcc4a9ebc192926228b"
+        }
+      ]
+    },
+    {
+      "length": 2048,
+      "mode": "graph",
+      "method": "mixt_k64_dispatch",
+      "label": "MixT 最终配置",
+      "processes": 3,
+      "samples_per_process": [
+        3,
+        3,
+        3
+      ],
+      "tps": 107.44805293639376,
+      "decode_tps": 138.96288001588167,
+      "ttft_ms": 74.7857466340065,
+      "tpot_ms": 7.196166342304599,
+      "tps_min": 107.43053240000711,
+      "tps_max": 107.46008195976556,
+      "peak_bytes": 8749848576,
+      "reserved_bytes": 9019850752,
+      "weights_bytes": 7166500864,
+      "kv_bytes": 1089994752,
+      "workspace_bytes": 202440704,
+      "checkpoint_sha256": "3a63aa92d9cf0f16923011103b6427786c3abeceeb159549c92eb2c3b267a0a7",
+      "sources": [
+        {
+          "path": "mixt_k64_dispatch_20261124/results_representative_v1/mixt_k64_dispatch_B1_S2048_N32_graph_r0.json",
+          "sha256": "51d8f33042dcc8c6c2849ff010659a67b7f4d625747324ca16181ff8493b1ebb"
+        },
+        {
+          "path": "mixt_k64_dispatch_20261124/results_representative_v1/mixt_k64_dispatch_B1_S2048_N32_graph_r1.json",
+          "sha256": "d5871d4d88af99013ed4f243d1adc94c32f4a5b0e9913b1ff276acf39bc66120"
+        },
+        {
+          "path": "mixt_k64_dispatch_20261124/results_representative_v1/mixt_k64_dispatch_B1_S2048_N32_graph_r2.json",
+          "sha256": "a15289c07ea1e70cdc6231bda70601e78a55265cde7465f52f700bbe2aea55d3"
+        }
+      ]
+    },
+    {
+      "length": 2048,
+      "mode": "graph",
+      "method": "two_core_auto",
+      "label": "两核 MPO 自动方向",
+      "processes": 3,
+      "samples_per_process": [
+        3,
+        3,
+        3
+      ],
+      "tps": 89.76963913134975,
+      "decode_tps": 116.12364666886974,
+      "ttft_ms": 89.43450450897217,
+      "tpot_ms": 8.611510477719769,
+      "tps_min": 89.76691109403843,
+      "tps_max": 89.82715411051089,
+      "peak_bytes": 8771125760,
+      "reserved_bytes": 9214885888,
+      "weights_bytes": 7169917184,
+      "kv_bytes": 1089994752,
+      "workspace_bytes": 45110784,
+      "checkpoint_sha256": "1691bdd00691284de2c93383465614b2c69a4bac909c25b1832e766fbc53df97",
+      "sources": [
+        {
+          "path": "two_core_full_model_20261124/results_representative_v1/two_core_auto_B1_S2048_N32_graph_r0.json",
+          "sha256": "f02a96c44d433d305848cce14be371f3c1b421dc32900be60d2c0b8b86555602"
+        },
+        {
+          "path": "two_core_full_model_20261124/results_representative_v1/two_core_auto_B1_S2048_N32_graph_r1.json",
+          "sha256": "41b50fd6fec1cc52feb1efd01985a76be64758f85e6cecbf2639144e032e814a"
+        },
+        {
+          "path": "two_core_full_model_20261124/results_representative_v1/two_core_auto_B1_S2048_N32_graph_r2.json",
+          "sha256": "cb04b0330ca3d0ea146acda6d1ba89fba1b46c768b73e8c999a70c8496b2e1ff"
+        }
+      ]
+    },
+    {
+      "length": 2048,
+      "mode": "graph",
+      "method": "two_core_left",
+      "label": "两核 MPO 全 left",
+      "processes": 3,
+      "samples_per_process": [
+        3,
+        3,
+        3
+      ],
+      "tps": 88.1838173742969,
+      "decode_tps": 118.1446546179125,
+      "ttft_ms": 100.47856718301773,
+      "tpot_ms": 8.464200121741142,
+      "tps_min": 88.13295492030694,
+      "tps_max": 88.20479884994032,
+      "peak_bytes": 9094152704,
+      "reserved_bytes": 9588178944,
+      "weights_bytes": 7169917184,
+      "kv_bytes": 1089994752,
+      "workspace_bytes": 45110784,
+      "checkpoint_sha256": "1691bdd00691284de2c93383465614b2c69a4bac909c25b1832e766fbc53df97",
+      "sources": [
+        {
+          "path": "two_core_full_model_20261124/results_representative_v1/two_core_left_B1_S2048_N32_graph_r0.json",
+          "sha256": "18ec1b471a43ec34fbe07680b461fd7fe7e3c9504c71e11f0081dbaf33958475"
+        },
+        {
+          "path": "two_core_full_model_20261124/results_representative_v1/two_core_left_B1_S2048_N32_graph_r1.json",
+          "sha256": "88b4de2b9311c8380cfd426c4579c1e6c9f2655caaaae7bc9ebada5116bdacd1"
+        },
+        {
+          "path": "two_core_full_model_20261124/results_representative_v1/two_core_left_B1_S2048_N32_graph_r2.json",
+          "sha256": "9090e27dfcaf26b1632dbfb556177971a610ad110ba36670e781d1e2b9cbc490"
+        }
+      ]
+    },
+    {
+      "length": 2048,
+      "mode": "eager",
+      "method": "mixt_k64_dispatch",
+      "label": "MixT 最终配置",
+      "processes": 3,
+      "samples_per_process": [
+        3,
+        3,
+        3
+      ],
+      "tps": 58.15191451032107,
+      "decode_tps": 65.4418551789171,
+      "ttft_ms": 76.58863812685013,
+      "tpot_ms": 15.280740395669014,
+      "tps_min": 57.14960541356587,
+      "tps_max": 58.55059530084067,
+      "peak_bytes": 8749719552,
+      "reserved_bytes": 9019850752,
+      "weights_bytes": 7166500864,
+      "kv_bytes": 1089994752,
+      "workspace_bytes": 202440704,
+      "checkpoint_sha256": "3a63aa92d9cf0f16923011103b6427786c3abeceeb159549c92eb2c3b267a0a7",
+      "sources": [
+        {
+          "path": "mixt_k64_dispatch_20261124/results_eager_confirmation_v1/mixt_k64_dispatch_B1_S2048_N32_eager_r0.json",
+          "sha256": "f8a7c95baef81d563bc08aa25fbff18e5812be5b72b7e7f102c93cacd19b8c85"
+        },
+        {
+          "path": "mixt_k64_dispatch_20261124/results_eager_confirmation_v1/mixt_k64_dispatch_B1_S2048_N32_eager_r1.json",
+          "sha256": "e0b844b18aa4c0a0d4a53e10eef231c95673d36ddd98f4f41d8868ec52c5eaa8"
+        },
+        {
+          "path": "mixt_k64_dispatch_20261124/results_eager_confirmation_v1/mixt_k64_dispatch_B1_S2048_N32_eager_r2.json",
+          "sha256": "1a613b155d558636cec1a7d87cee677ba540d6cab330962c4a1b8877ed323f22"
+        }
+      ]
+    },
+    {
+      "length": 2048,
+      "mode": "eager",
+      "method": "two_core_auto",
+      "label": "两核 MPO 自动方向",
+      "processes": 1,
+      "samples_per_process": [
+        1
+      ],
+      "tps": 47.10319165596194,
+      "decode_tps": 52.88443445475885,
+      "ttft_ms": 93.17566081881523,
+      "tpot_ms": 18.909155601455318,
+      "tps_min": 47.10319165596194,
+      "tps_max": 47.10319165596194,
+      "peak_bytes": 8770996736,
+      "reserved_bytes": 9193914368,
+      "weights_bytes": 7169917184,
+      "kv_bytes": 1089994752,
+      "workspace_bytes": 45110784,
+      "checkpoint_sha256": "1691bdd00691284de2c93383465614b2c69a4bac909c25b1832e766fbc53df97",
+      "sources": [
+        {
+          "path": "two_core_full_model_20261124/results_representative_v1/two_core_auto_B1_S2048_N32_eager_r0.json",
+          "sha256": "e6e686e8fb28126a7a9c91f9c78d58c890c48409c230fef6ed949262f7512330"
+        }
+      ]
+    },
+    {
+      "length": 2048,
+      "mode": "eager",
+      "method": "two_core_left",
+      "label": "两核 MPO 全 left",
+      "processes": 1,
+      "samples_per_process": [
+        1
+      ],
+      "tps": 44.81788545060219,
+      "decode_tps": 50.84486023267964,
+      "ttft_ms": 104.30285334587097,
+      "tpot_ms": 19.667671332436225,
+      "tps_min": 44.81788545060219,
+      "tps_max": 44.81788545060219,
+      "peak_bytes": 9094023680,
+      "reserved_bytes": 9567207424,
+      "weights_bytes": 7169917184,
+      "kv_bytes": 1089994752,
+      "workspace_bytes": 45110784,
+      "checkpoint_sha256": "1691bdd00691284de2c93383465614b2c69a4bac909c25b1832e766fbc53df97",
+      "sources": [
+        {
+          "path": "two_core_full_model_20261124/results_representative_v1/two_core_left_B1_S2048_N32_eager_r0.json",
+          "sha256": "e29fc4fd55cd1d0e818fc9e0abd2be90c06a65ce81e3d544bbf14fcd93c28bfc"
+        }
+      ]
+    }
+  ],
+  "selection_source": "mixt_k64_dispatch_20261124/analysis/final_selection.json",
+  "selection_sha256": "d35fca54a942712dc632445caa26a72fe68373c784fc6a03fe1debe645747060",
+  "comparisons": [
+    {
+      "method": "mixt_k64_dispatch",
+      "length": 128,
+      "mode": "graph",
+      "best_mpo_tps": 168.32841967373275,
+      "lowest_mpo_peak_bytes": 7349674496,
+      "gain_vs_best_mpo_percent": 28.060881638225954,
+      "saved_vs_ceiling_mib": 1.75
+    },
+    {
+      "method": "mixt_layout_fused",
+      "length": 128,
+      "mode": "eager",
+      "best_mpo_tps": 53.80391968610842,
+      "lowest_mpo_peak_bytes": 7349545472,
+      "gain_vs_best_mpo_percent": 18.609923962052143,
+      "saved_vs_ceiling_mib": 1.75
+    },
+    {
+      "method": "mixt_k64_dispatch",
+      "length": 2048,
+      "mode": "graph",
+      "best_mpo_tps": 89.76963913134975,
+      "lowest_mpo_peak_bytes": 8771125760,
+      "gain_vs_best_mpo_percent": 19.69308774782663,
+      "saved_vs_ceiling_mib": 1.75
+    },
+    {
+      "method": "mixt_k64_dispatch",
+      "length": 2048,
+      "mode": "eager",
+      "best_mpo_tps": 47.10319165596194,
+      "lowest_mpo_peak_bytes": 8770996736,
+      "gain_vs_best_mpo_percent": 23.45642081975705,
+      "saved_vs_ceiling_mib": 1.75
+    }
+  ]
+}

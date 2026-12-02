@@ -29,8 +29,13 @@ def default_target_specs(config: dict) -> list[TargetSpec]:
     compression = config["compression"]
     layers = [int(layer) for layer in compression["layers"]]
     aliases = {
-        "q": "q_proj", "k": "k_proj", "v": "v_proj", "o": "o_proj",
-        "gate": "gate_proj", "up": "up_proj", "down": "down_proj",
+        "q": "q_proj",
+        "k": "k_proj",
+        "v": "v_proj",
+        "o": "o_proj",
+        "gate": "gate_proj",
+        "up": "up_proj",
+        "down": "down_proj",
     }
     projections = [aliases.get(str(item), str(item)) for item in compression["projections"]]
     allowed = {"q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"}
@@ -114,10 +119,12 @@ def set_recovery_trainable(model: nn.Module, specs: Iterable[TargetSpec]) -> int
         for norm_name in ("input_layernorm", "post_attention_layernorm"):
             norm = getattr(block, norm_name, None)
             if norm is not None:
+                norm.float()
                 for parameter in norm.parameters():
                     parameter.requires_grad_(True)
     for spec in specs:
         module = dict(model.named_modules())[spec.module_name]
+        module.float()
         for parameter in module.parameters():
             parameter.requires_grad_(True)
     return sum(parameter.numel() for parameter in model.parameters() if parameter.requires_grad)

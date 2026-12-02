@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "matched_fields": {
+    "direct": {
+      "selection": true,
+      "task_yaml_sha256": true,
+      "tasks": true,
+      "max_length": true,
+      "add_bos_token": true,
+      "chat_template": true,
+      "gsm8k": true,
+      "precision": true,
+      "tf32": true,
+      "seeds": true
+    },
+    "dense": {
+      "selection": true,
+      "task_yaml_sha256": true,
+      "tasks": true,
+      "max_length": true,
+      "add_bos_token": true,
+      "chat_template": true,
+      "gsm8k": true,
+      "precision": true,
+      "tf32": true,
+      "seeds": true
+    },
+    "two_core": {
+      "selection": true,
+      "task_yaml_sha256": true,
+      "tasks": true,
+      "max_length": true,
+      "add_bos_token": true,
+      "chat_template": true,
+      "gsm8k": true,
+      "precision": true,
+      "tf32": true,
+      "seeds": true
+    }
+  },
+  "scope": "Sample selection, task scoring, generation, precision and evaluation seeds; descriptive provenance fields may differ."
+}

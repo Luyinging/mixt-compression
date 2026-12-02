@@ -1,0 +1,24 @@
+# Reviewer requests and released evidence
+
+| Request | Implementation | Numerical evidence | Remaining scope |
+|---|---|---|---|
+| A1: feature ordering / locality (X1) | Coordinate operators and intervention YAMLs | `source_data/X1_X3` | One recovery seed for coordinate interventions |
+| A2: tasks and compression depth (X2) | Frozen LLaMA/Qwen evaluation protocols | `source_data/X2_X4`, common-budget CSV | Add ongoing Qwen endpoints after evaluation completes |
+| A3: seeds, budgets, boundary criterion (X3/X4) | Fixed-step training, resume and seed configs | `source_data/X1_X3`, `X2_X4` | Original Fig. 2 sweep checkpoint/budget lineage incomplete |
+| A4: hybrid recovery / evaluation (X8/R1) | Hybrid layers, ALS, CE/KL and pinned Qwen extension | `source_data/X8` | Historical checkpoints and per-question outputs unavailable |
+| A5: code, configurations and source data | Package CLIs, data preparation, tests, this index | `source_data/manifest.json` | Cite an immutable commit after publishing; retain listed historical gaps |
+| A6: bands, fits, FLOPs and runtime (D2) | Fig. 3/4 scripts; native timing | `source_data/D2`, engineering records | Fig. 3 band is ± residual SD, not a confidence interval |
+| B1: MPO and exact representation | Two/three-core MPO, local MPO, folding, native timing | `source_data/X6` | Fresh reruns do not replace historical branch provenance |
+| B2: compression / optimization / degradation | Depth and single-block selection; paired analysis | `source_data/X2_X4`, `X6`, `X7` | Fitting error alone does not measure network function |
+
+## Changes from the original repository
+
+The previous repository primarily described a Qwen full-epoch extension. This revision adds fixed-budget LLaMA/Qwen recovery, conventional and local MPO, protocol-checked evaluation, native timing sources, and numerical evidence.
+
+The audit also corrected floating revision acceptance, unnormalized/unmasked KL, partial accumulation scaling, BF16 trainable tensors, partial checkpoint application and unnecessary default spectral-norm diagnostics. Existing manuscript scores are not silently replaced by results from the portable runner.
+
+## Verification and limits
+
+CPU tests cover independent dense/operator forward and gradient agreement, ALS normal-equation residuals, two/three-core contraction, local-MPO folding, masked losses, learning rates, optimizer/RNG/data restoration and tiny-HF training. Fig. 3, Fig. 4, Fig. S2 and X2/X4 statistics rebuild from packaged data. Exact revision prompts can be checked without a 7B model.
+
+This verifies the portable mechanisms and archived analyses. It does not claim that all expensive training runs were repeated or that unavailable historical checkpoints were recreated.

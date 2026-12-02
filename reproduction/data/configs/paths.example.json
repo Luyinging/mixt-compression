@@ -1,0 +1,10 @@
+{
+  "hf_root": "/REPLACE/work/assets/hf",
+  "base_model": "/REPLACE/work/assets/hf/base_model",
+  "raw_data": "/REPLACE/work/assets/local_datasets",
+  "packed_data": "/REPLACE/work/assets/data_hf_ce_v2",
+  "als_cache": "/REPLACE/work/assets/als_hf_v2",
+  "eval_data": "/REPLACE/work/assets/local_datasets",
+  "lm_eval_tasks": "/REPLACE/python_site_packages/lm_eval/tasks",
+  "output_root": "/REPLACE/work/runs"
+}

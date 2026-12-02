@@ -1,0 +1,79 @@
+{
+  "source": "Latest optimized MixT and two-core data, plus preserved three-core measurements with the same reported workload/timing definitions. Measurements were collected in separate batches; no new benchmark was run for this revision.",
+  "metrics": [
+    "ttft_ms",
+    "tpot_ms_per_token",
+    "request_seconds",
+    "peak_allocated_gib"
+  ],
+  "source_files": [
+    "reply_PRX/experiments_2026-11-11/two_core_full_model_20261124/analysis/latest_summary.json",
+    "reply_PRX/experiments_2026-11-11/full_model_native_v1/analysis/final_report/summary.json"
+  ],
+  "prompt128": {
+    "MixT": [
+      8.284784853458405,
+      4.521412714835136,
+      0.14844857901334763,
+      6.839750289916992
+    ],
+    "MPO_three_core": [
+      68.23623925447464,
+      7.171924556455305,
+      0.29075825959444046,
+      7.182835102081299
+    ],
+    "MPO_two_core": [
+      10.33090054988861,
+      5.79908357993249,
+      0.19010455906391144,
+      6.8637776374816895
+    ],
+    "two_core_selected_path": "two_core_left",
+    "three_core_over_mixt": [
+      8.236332078797444,
+      1.5862132056477871,
+      1.9586462971012824,
+      1.0501604294925906
+    ],
+    "two_core_over_mixt": [
+      1.2469727014789134,
+      1.2825822249991046,
+      1.2806088163822595,
+      1.0035128983583097
+    ]
+  },
+  "prompt2048": {
+    "MixT": [
+      74.7857466340065,
+      7.196166342304599,
+      0.2978183329105377,
+      8.148931503295898
+    ],
+    "MPO_three_core": [
+      1039.3229834735394,
+      9.943695318314337,
+      1.3474236875772476,
+      13.432140827178955
+    ],
+    "MPO_two_core": [
+      89.43450450897217,
+      8.611510477719769,
+      0.35646795853972435,
+      8.168747425079346
+    ],
+    "two_core_selected_path": "two_core_auto",
+    "three_core_over_mixt": [
+      13.897340472642142,
+      1.3818045394333995,
+      4.524314115954719,
+      1.6483315415948976
+    ],
+    "two_core_over_mixt": [
+      1.1958763338508223,
+      1.19668029727088,
+      1.1969308774782663,
+      1.0024317202538067
+    ]
+  }
+}

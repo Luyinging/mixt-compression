@@ -26,7 +26,9 @@ def torch_dtype(name: str) -> torch.dtype:
 def load_tokenizer(config: dict):
     model = config["model"]
     revision = require_pinned_revision(model.get("revision"), "model.revision")
-    return AutoTokenizer.from_pretrained(model["name_or_path"], revision=revision, trust_remote_code=False)
+    return AutoTokenizer.from_pretrained(
+        model["name_or_path"], revision=revision, trust_remote_code=False
+    )
 
 
 def load_compressed_model(config: dict, *, device: str, initialize: bool):

@@ -1,31 +1,41 @@
+# Extension recipe; not the historical Fig. 1(c) training trajectory.
 model:
-  name_or_path: Qwen/Qwen3-4B-Instruct
-  revision: PIN_MODEL_COMMIT_BEFORE_RELEASE
+  name_or_path: Qwen/Qwen3-4B-Instruct-2507
+  revision: cdbee75f17c01a7cc42f958dc650907174af0554
   dtype: bfloat16
   trust_remote_code: false
-
 compression:
-  # Qwen3-4B has 36 decoder layers. This replaces MLP projections in the
-  # final 11 layers; change only with a separately reported experiment.
-  layers: [35, 34, 33, 32, 31, 30, 29, 28, 27, 26, 25]
-  projections: [gate, up, down]
+  layers:
+  - 35
+  - 34
+  - 33
+  - 32
+  - 31
+  - 30
+  - 29
+  - 28
+  - 27
+  - 26
+  - 25
+  projections:
+  - gate
+  - up
+  - down
   d: 2
   n_t: 4
   residual_rank: 64
   als_sweeps: 60
-  als_tolerance: 1.0e-7
-
+  als_tolerance: 1.0e-07
 data:
   prepared_dir: data/processed/qwen3_4b_full_epoch
   manifest: data/manifests/qwen3_4b_full_epoch.jsonl
   block_size: 1024
-
 training:
   seed: 42
   num_epochs: 1
   micro_batch_size: 1
   gradient_accumulation_steps: 64
-  learning_rate: 8.0e-5
+  learning_rate: 8.0e-05
   warmup_steps: 300
   weight_decay: 0.0
   gradient_checkpointing: true
