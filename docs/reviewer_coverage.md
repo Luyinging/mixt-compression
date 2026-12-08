@@ -3,10 +3,10 @@
 | Request | Implementation | Numerical evidence | Remaining scope |
 |---|---|---|---|
 | A1: feature ordering / locality (X1) | Coordinate operators and intervention YAMLs | `source_data/X1_X3` | One recovery seed for coordinate interventions |
-| A2: tasks and compression depth (X2) | Frozen LLaMA/Qwen evaluation protocols | `source_data/X2_X4`, common-budget CSV | Add ongoing Qwen endpoints after evaluation completes |
-| A3: seeds, budgets, boundary criterion (X3/X4) | Fixed-step training, resume and seed configs | `source_data/X1_X3`, `X2_X4` | Original Fig. 2 sweep checkpoint/budget lineage incomplete |
+| A2: tasks and compression depth (X2) | Frozen LLaMA/Qwen evaluation protocols | `source_data/X2_X4`, `source_data/Qwen_X2_X3`, common-budget CSV | Seven Qwen runs and all 28 fixed-budget evaluations are complete |
+| A3: seeds, budgets, boundary criterion (X3/X4) | Fixed-step training, resume and seed configs | `source_data/X1_X3`, `X2_X4`, `Qwen_X2_X3` | Original scans used 3,000 recovery updates; historical checkpoint lineage remains incomplete |
 | A4: hybrid recovery / evaluation (X8/R1) | Hybrid layers, ALS, CE/KL and pinned Qwen extension | `source_data/X8` | Historical checkpoints and per-question outputs unavailable |
-| A5: code, configurations and source data | Package CLIs, data preparation, tests, this index | `source_data/manifest.json` | Cite an immutable commit after publishing; retain listed historical gaps |
+| A5: code, configurations and source data | Package CLIs, data preparation, tests, this index | `source_data/manifest.json` | The manuscript cites a fixed commit; the release is tagged `prx-revision-2026-12-08` |
 | A6: bands, fits, FLOPs and runtime (D2) | Fig. 3/4 scripts; native timing | `source_data/D2`, engineering records | Fig. 3 band is ± residual SD, not a confidence interval |
 | B1: MPO and exact representation | Two/three-core MPO, local MPO, folding, native timing | `source_data/X6` | Fresh reruns do not replace historical branch provenance |
 | B2: compression / optimization / degradation | Depth and single-block selection; paired analysis | `source_data/X2_X4`, `X6`, `X7` | Fitting error alone does not measure network function |

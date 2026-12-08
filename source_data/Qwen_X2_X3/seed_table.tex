@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering\small
+\caption{Qwen3-8B recovery at $N_T=4$ after 20,000 updates. Scores are percentages under the common protocol in Sec.~\ref{sec:task_budget}. Dense is the uncompressed reference. SD is the sample standard deviation across recovery seeds. The $N_B=10$ point uses seed 42; the two depths surrounding the boundary each have three independent runs.}
+\label{tab:qwen_recovery_seeds}
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}rlrrrr@{}}
+\toprule
+$N_B$ & Recovery seed & MMLU & GSM8K & BoolQ & HellaSwag \\
+\midrule
+Dense & --- & 79.12 & 84.18 & 78.52 & 75.00 \\
+10 & 42 & 77.54 & 77.34 & 76.95 & 62.70 \\
+\midrule
+11 & 42 & 77.72 & 74.61 & 79.30 & 59.96 \\
+11 & 43 & 78.42 & 75.39 & 79.10 & 59.77 \\
+11 & 44 & 77.46 & 75.78 & 77.54 & 59.77 \\
+11 & Mean $\pm$ SD & $77.87\pm0.50$ & $75.26\pm0.60$ & $78.65\pm0.96$ & $59.83\pm0.11$ \\
+\midrule
+12 & 42 & 69.12 & 60.16 & 80.86 & 58.20 \\
+12 & 43 & 69.30 & 59.77 & 77.93 & 59.57 \\
+12 & 44 & 70.18 & 60.74 & 76.95 & 58.40 \\
+12 & Mean $\pm$ SD & $69.53\pm0.56$ & $60.22\pm0.49$ & $78.58\pm2.03$ & $58.72\pm0.74$ \\
+\bottomrule
+\end{tabular}
+\end{table}

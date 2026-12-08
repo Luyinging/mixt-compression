@@ -1,5 +1,5 @@
 {
-  "captured_utc": "2026-11-30T06:56:58.136527+00:00",
+  "captured_utc": "2026-12-03T13:06:38.859615+00:00",
   "matching": {
     "identity": {
       "17": {
@@ -199,38 +199,100 @@
       "run_id": "x1_interleaved_nb18_seed42",
       "nb": 18,
       "coordinate": "interleaved",
-      "endpoint_complete": false,
+      "endpoint_complete": true,
       "progress": {
-        "phase": "training",
+        "phase": "awaiting_evaluation",
         "variant": "direct",
-        "step": 14094,
-        "stage_stop": 15000,
+        "step": 20000,
         "hard_cap": 20000,
-        "seen_input": 1847328768,
-        "seen_supervised": 1069413211,
-        "epoch": 1,
-        "position": 304049,
-        "mean_recent_step_seconds": 13.248248943127692,
-        "elapsed_seconds": 54277.93390005827
+        "seen_input": 2621440000,
+        "seen_supervised": 1517375990,
+        "fixed_validation": {
+          "nll": 1.0142900607611265,
+          "supervised_tokens": 81574,
+          "blocks": 64
+        },
+        "time": 1796100996.2155762
+      },
+      "scores": {
+        "mmlu": {
+          "percent": 35.26315789473684,
+          "correct": 402.0,
+          "n": 1140
+        },
+        "gsm8k": {
+          "percent": 17.1875,
+          "correct": 88.0,
+          "n": 512
+        },
+        "boolq": {
+          "percent": 74.0234375,
+          "correct": 379.0,
+          "n": 512
+        },
+        "hellaswag": {
+          "percent": 46.09375,
+          "correct": 236.0,
+          "n": 512
+        }
+      },
+      "validation": {
+        "type": "validation",
+        "step": 20000,
+        "nll": 1.0142900607611265,
+        "supervised_tokens": 81574,
+        "blocks": 64,
+        "time": 1796100989.8050072
       }
     },
     {
       "run_id": "x1_random_nb17_seed42",
       "nb": 17,
       "coordinate": "random",
-      "endpoint_complete": false,
+      "endpoint_complete": true,
       "progress": {
-        "phase": "training",
+        "phase": "awaiting_evaluation",
         "variant": "direct",
-        "step": 19080,
-        "stage_stop": 20000,
+        "step": 20000,
         "hard_cap": 20000,
-        "seen_input": 2500853760,
-        "seen_supervised": 1447605243,
-        "epoch": 2,
-        "position": 25186,
-        "mean_recent_step_seconds": 15.231632771156729,
-        "elapsed_seconds": 62300.68360980973
+        "seen_input": 2621440000,
+        "seen_supervised": 1517375990,
+        "fixed_validation": {
+          "nll": 0.9935165109674525,
+          "supervised_tokens": 81574,
+          "blocks": 64
+        },
+        "time": 1796036045.8210783
+      },
+      "scores": {
+        "mmlu": {
+          "percent": 46.14035087719298,
+          "correct": 526.0,
+          "n": 1140
+        },
+        "gsm8k": {
+          "percent": 14.6484375,
+          "correct": 75.0,
+          "n": 512
+        },
+        "boolq": {
+          "percent": 68.5546875,
+          "correct": 351.0,
+          "n": 512
+        },
+        "hellaswag": {
+          "percent": 48.6328125,
+          "correct": 249.0,
+          "n": 512
+        }
+      },
+      "validation": {
+        "type": "validation",
+        "step": 20000,
+        "nll": 0.9935165109674525,
+        "supervised_tokens": 81574,
+        "blocks": 64,
+        "time": 1796036039.875925
       }
     },
     {

@@ -25,6 +25,10 @@ The LLaMA replay schedule is: 50-step warmup, 1e-4 through 3k, 5e-5 through 7k, 
 
 Historical X6 trajectories include continuation branches, optimizer resets and a local-MPO branch starting from a recovered MixT checkpoint. Their records are in `source_data/X6/loss_fig_s2/source_snapshot.json`. Fresh baseline YAMLs are controlled rerun recipes, not aliases for those branches. Captured configurations are in `reproduction/historical/experiment_records.json`.
 
+## Original main-text scans
+
+The author confirmed that the original Qwen3-8B and LLaMA2-7B depth scans used 3,000 recovery updates per compression depth, with the budget fixed across NT/NB. These scans are distinct from the additional 5k/10k/15k/20k controlled comparisons below. This budget confirmation does not reconstruct missing historical checkpoint files.
+
 ## Objectives, precision and budgets
 
 Fixed-step defaults use sequence length 2,048, effective batch 64, microbatch 8, AdamW `(0.9,0.999)`, epsilon `1e-8`, weight decay 0 and gradient clipping at 1.0. Only supervised assistant next-token positions enter the objective; prompt/padding labels are `-100`. Accumulation is weighted by supervised token counts. The 20k input-token budget is 2,621,440,000 for fully packed batches.

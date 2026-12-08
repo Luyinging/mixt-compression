@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering\small
+\caption{Coordinate comparison at 20,000 recovery updates, with seed 42 and $N_T=4$. Task scores are percentages under the protocol of Sec.~\ref{sec:recovered_quality}; NLL uses the common held-out set. The original-ordering controls are the corresponding seed-42 runs in Sec.~\ref{sec:recovery_seed_variability}.}
+\label{tab:x1_recovery}
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Coordinate choice & $N_B$ & NLL & MMLU & GSM8K & BoolQ & HellaSwag \\
+\midrule
+Original ordering & 17 & 0.9950 & 47.02 & 17.97 & 77.34 & 49.02 \\
+Original ordering & 18 & 1.0177 & 35.44 & 17.58 & 71.88 & 45.70 \\
+Noncontiguous supports & 17 & 0.9961 & 47.37 & 18.36 & 75.98 & 49.61 \\
+Noncontiguous supports & 18 & 1.0143 & 35.26 & 17.19 & 74.02 & 46.09 \\
+Random feature permutation & 17 & 0.9935 & 46.14 & 14.65 & 68.55 & 48.63 \\
+Random feature permutation & 18 & 1.0189 & 36.05 & 16.99 & 73.44 & 44.34 \\
+\bottomrule
+\end{tabular}
+\end{table}

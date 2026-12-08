@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering\small
+\caption{Independent recovery runs for LLaMA2-7B with $N_T=4$ and 20,000 updates. Scores are percentages on identical evaluation questions. SD is the sample standard deviation across three recovery seeds; it is distinct from question-sampling uncertainty.}
+\label{tab:x3_seeds}
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}rlrrrr@{}}
+\toprule
+$N_B$ & Recovery seed & MMLU & GSM8K & BoolQ & HellaSwag \\
+\midrule
+17 & 42 & 47.02 & 17.97 & 77.34 & 49.02 \\
+17 & 43 & 46.49 & 17.58 & 76.37 & 48.63 \\
+17 & 44 & 46.84 & 18.16 & 77.93 & 49.41 \\
+17 & Mean $\pm$ SD & $46.78\pm0.27$ & $17.90\pm0.30$ & $77.21\pm0.79$ & $49.02\pm0.39$ \\
+\midrule
+18 & 42 & 35.44 & 17.58 & 71.88 & 45.70 \\
+18 & 43 & 37.54 & 16.60 & 70.90 & 46.29 \\
+18 & 44 & 35.44 & 16.02 & 70.90 & 47.07 \\
+18 & Mean $\pm$ SD & $36.14\pm1.22$ & $16.73\pm0.79$ & $71.22\pm0.56$ & $46.35\pm0.69$ \\
+\bottomrule
+\end{tabular}
+\end{table}

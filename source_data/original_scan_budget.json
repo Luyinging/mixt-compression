@@ -1,0 +1,8 @@
+{
+  "source": "Author confirmation in this conversation on 2026-12-03",
+  "verbatim": "3000steps",
+  "applies_to": "Original main-text Fig.2/3 scans for Qwen3-8B and LLaMA2-7B across NT/NB, as asked explicitly",
+  "recovery_updates": 3000,
+  "new_controlled_runs_max_updates": 20000,
+  "note": "This confirms the recovery budget; it does not recreate historical checkpoint files."
+}

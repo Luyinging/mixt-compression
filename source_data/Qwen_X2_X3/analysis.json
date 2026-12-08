@@ -1,0 +1,103 @@
+{
+  "source_sha256": "1cf5468da97e16600ece75afdcc5482d4ec4403d2e7ea8bc0053eecabbb7ba52",
+  "means": {
+    "11": {
+      "mmlu": {
+        "mean": 77.86549707602339,
+        "sample_sd": 0.4987930441295905
+      },
+      "gsm8k": {
+        "mean": 75.26041666666667,
+        "sample_sd": 0.5966895436140417
+      },
+      "boolq": {
+        "mean": 78.64583333333333,
+        "sample_sd": 0.9634536840461421
+      },
+      "hellaswag": {
+        "mean": 59.830729166666664,
+        "sample_sd": 0.11276372445109878
+      }
+    },
+    "12": {
+      "mmlu": {
+        "mean": 69.53216374269006,
+        "sample_sd": 0.563956184853381
+      },
+      "gsm8k": {
+        "mean": 60.221354166666664,
+        "sample_sd": 0.4915256793796061
+      },
+      "boolq": {
+        "mean": 78.58072916666667,
+        "sample_sd": 2.032876952603645
+      },
+      "hellaswag": {
+        "mean": 58.723958333333336,
+        "sample_sd": 0.7394411908594106
+      }
+    }
+  },
+  "paired_drops_pp": {
+    "42": {
+      "mmlu": 8.596491228070164,
+      "gsm8k": 14.453125,
+      "boolq": -1.5625,
+      "hellaswag": 1.7578125
+    },
+    "43": {
+      "mmlu": 9.122807017543849,
+      "gsm8k": 15.625,
+      "boolq": 1.171875,
+      "hellaswag": 0.1953125
+    },
+    "44": {
+      "mmlu": 7.280701754385973,
+      "gsm8k": 15.0390625,
+      "boolq": 0.5859375,
+      "hellaswag": 1.3671875
+    }
+  },
+  "tolerance": {
+    "0.02": {
+      "threshold_percent": 77.12280701754386,
+      "nb11_retained": [
+        true,
+        true,
+        true
+      ],
+      "nb12_retained": [
+        false,
+        false,
+        false
+      ]
+    },
+    "0.03": {
+      "threshold_percent": 76.12280701754386,
+      "nb11_retained": [
+        true,
+        true,
+        true
+      ],
+      "nb12_retained": [
+        false,
+        false,
+        false
+      ]
+    },
+    "0.05": {
+      "threshold_percent": 74.12280701754386,
+      "nb11_retained": [
+        true,
+        true,
+        true
+      ],
+      "nb12_retained": [
+        false,
+        false,
+        false
+      ]
+    }
+  },
+  "paired_questions_prompts_targets_verified": true
+}
