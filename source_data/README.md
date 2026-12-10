@@ -2,20 +2,20 @@
 
 `manifest.json` fingerprints the packaged evidence files and analysis scripts. Values are observed records or explicitly identified manuscript transcriptions; unfinished runs are not filled with estimates. Historical absolute paths in records identify the originating experiment and are not required by the offline analyses.
 
-| Figure / analysis | Data | Reproduction |
+| Current figure / table / analysis | Data | Reproduction |
 |---|---|---|
 | Fig. 1(c), historical hybrid recovery | `X8/historical_subset_20261130` | Logged scores, stage names, settings and endpoint uncertainty; weights/paired outputs unavailable |
 | Fig. 2 and Fig. 3 NT4 depth sweeps | `D2/fig3_sweeps.csv` | The shared NT4 records; other original Fig. 2 NT sweeps remain to be linked to raw records |
 | Fig. 3, reference relation and bands | `D2/fig3_reference_and_mixt.csv`, `fig3_fit_statistics.json`, numerical audit and original summaries | `reproduction/figures/fig3.py` |
 | Fig. 4, geometry drift | `D2/fig4_layer_drift.json`, `fig4_drift.csv`, fit statistics | `reproduction/figures/fig4.py` |
-| Fig. S2, recovery losses through 20k | `X6/loss_fig_s2` | `reproduction/figures/fig_s2.py`; no interpolated tails |
-| Main/SM tables at the 2026-12-08 release snapshot | `manuscript_tables.json` | Exact tabular contents, labels, captions and source-TeX hashes; transcriptions are distinct from raw measurements |
-| Coordinate and recovery-seed analyses | `X1_X3` | `python source_data/X1_X3/analyze_results.py`; fitting statistics, validation losses and scores |
-| Qwen final depth and three-seed recovery | `Qwen_X2_X3` | `python source_data/Qwen_X2_X3/analyze_results.py`; 28 checkpoints, dense reference, matching question/prompt signatures |
-| X2/X4 depth × budget and paired uncertainty | `X2_X4/endpoint_records.json`; `X6/revision_20261124/x2_x4_common_budget_scores.csv` | `python source_data/X2_X4/analyze_results.py` |
-| X6 late endpoints, common loss and historical branches | `X6/finalization_20261126`, `X6/revision_20261124`, loss snapshot | Checkpoint/evaluation hashes and matched-protocol checks |
-| X5/X6 native runtime and memory | `engineering`, `X6/revision_20261124/engineering_comparison.json` | Original raw measurement records; portable native code under `reproduction/engineering` |
-| X7 single-block and fitting/function diagnostics | `X7` | Projection errors, activation changes, norm changes and recovery scores |
+| All final main/SM/reply tables, 2026-12-10 | `manuscript_tables.json` | Exact tabular contents, labels, captions, final table numbers and table-content hashes; transcriptions are distinct from raw measurements |
+| SM Tables S19 and S21: seeds and coordinates | `X1_X3` | `python source_data/X1_X3/analyze_results.py`; fitting statistics, validation losses and scores |
+| SM Table S20: Qwen depth and three-seed recovery | `Qwen_X2_X3` | `python source_data/Qwen_X2_X3/analyze_results.py`; 28 checkpoints, dense reference, matching question/prompt signatures |
+| SM Tables S16–S18: depth, budget and tolerance | `X2_X4/endpoint_records.json`; `X6/revision_20261124/x2_x4_common_budget_scores.csv` | `python source_data/X2_X4/analyze_results.py` |
+| SM Table S13 / Reply Table R3: NB=17 recovery | `X6/finalization_20261126`, `X6/revision_20261124`; final table transcription | Checkpoint/evaluation hashes and matched-protocol checks |
+| SM Table S15 / Reply Table R1: MPO depth results | `X6/mpo_depth_20261210` | `python source_data/X6/mpo_depth_20261210/analyze_results.py`; NB=18–24 endpoints, including the completed NB=19 20k checkpoint; NB=17 remains in the earlier records |
+| SM Tables S6–S9 and S14 / Reply Tables R2 and R4: native execution | `engineering`, `X6/revision_20261124/engineering_comparison.json` | Raw timing records and analytic counts; portable native code under `reproduction/engineering` |
+| SM Tables S10–S12: single-block interventions | `X7` | Projection errors and before/after recovery scores and NLL |
 
 ## Statistical definitions
 
@@ -25,7 +25,7 @@ X2/X4 paired bootstrap resamples the same questions across checkpoints, stratify
 
 ## Figure contract
 
-The Python scripts preserve the confirmed manuscript layouts and symbols. Fig. 3 connects depth-dependent output statistics with a dense-model reference relation. Fig. 4 connects layer-pair drift to aggregate slopes. Fig. S2 shows observed recovery trajectories and the local-MPO branch's optimization benefit. Raw training points and the explicitly defined 200-update trailing mean remain available separately. Outputs include vector PDF/SVG and raster previews; no manuscript file is edited by these scripts.
+The Python scripts preserve the confirmed manuscript layouts and symbols. Fig. 3 connects depth-dependent output statistics with a dense-model reference relation. Fig. 4 connects layer-pair drift to aggregate slopes. Outputs include vector PDF/SVG and raster previews; no manuscript file is edited by these scripts. Historical optimization records and scripts remain available for provenance, but are not additional figures or analyses in the final Supplement. The current figure/table mapping is the table above and `manuscript_tables.json`.
 
 ## Outstanding provenance
 

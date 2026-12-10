@@ -1,0 +1,73 @@
+{
+  "model": "LLaMA2-7B",
+  "method": "conventional three-core MPO",
+  "recovery_steps": 20000,
+  "protocol_sha256": "e4049b1ddbbb29487ebd0d868231b90711f738d5f0527d9b01df3ace341fbd69",
+  "nb19_checkpoint_sha256": "42580c755fee15dd271794ff97f2d62e95e26fd94ef2afa50c44c12229db3b3c",
+  "scores_percent": [
+    {
+      "nb": 18,
+      "step": 20000,
+      "mmlu": 44.03508771929825,
+      "gsm8k": 23.4375,
+      "boolq": 76.171875,
+      "hellaswag": 50.9765625
+    },
+    {
+      "nb": 19,
+      "step": 20000,
+      "mmlu": 43.94736842105263,
+      "gsm8k": 22.4609375,
+      "boolq": 71.09375,
+      "hellaswag": 47.4609375
+    },
+    {
+      "nb": 20,
+      "step": 20000,
+      "mmlu": 39.29824561403509,
+      "gsm8k": 16.2109375,
+      "boolq": 68.9453125,
+      "hellaswag": 47.0703125
+    },
+    {
+      "nb": 21,
+      "step": 20000,
+      "mmlu": 39.3859649122807,
+      "gsm8k": 19.3359375,
+      "boolq": 65.4296875,
+      "hellaswag": 44.3359375
+    },
+    {
+      "nb": 22,
+      "step": 20000,
+      "mmlu": 31.31578947368421,
+      "gsm8k": 17.1875,
+      "boolq": 60.15625,
+      "hellaswag": 41.015625
+    },
+    {
+      "nb": 23,
+      "step": 20000,
+      "mmlu": 27.017543859649123,
+      "gsm8k": 12.6953125,
+      "boolq": 63.4765625,
+      "hellaswag": 40.234375
+    },
+    {
+      "nb": 24,
+      "step": 20000,
+      "mmlu": 24.210526315789473,
+      "gsm8k": 7.6171875,
+      "boolq": 59.5703125,
+      "hellaswag": 36.328125
+    }
+  ],
+  "nb19_to20_decline_percentage_points": {
+    "mmlu": 4.649122807017541,
+    "gsm8k": 6.25,
+    "boolq": 2.1484375,
+    "hellaswag": 0.390625
+  },
+  "nb21_to22_mmlu_decline_percentage_points": 8.07017543859649,
+  "checks": "Complete 20k endpoints; identical protocol hashes and question/prompt signatures; summary counts agree with captured per-question count audits."
+}

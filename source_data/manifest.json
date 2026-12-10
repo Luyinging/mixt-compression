@@ -1,5 +1,5 @@
 {
-  "captured": "2026-12-08",
+  "captured": "2026-12-10",
   "files": [
     {
       "path": "source_data/D2/fig3_fit_statistics.json",
@@ -67,7 +67,7 @@
     },
     {
       "path": "source_data/README.md",
-      "sha256": "a98d93037800ca40e3f16dc781653ffe1f04c4e2bc6eb4b559bca00986903f65"
+      "sha256": "3d7b7bafd189ce5da214b96ea8d6cbc3beac1ee9ad578c28322238edc9d9e2d5"
     },
     {
       "path": "source_data/X1_X3/README.md",
@@ -140,6 +140,26 @@
     {
       "path": "source_data/X6/loss_fig_s2/source_snapshot.json",
       "sha256": "1bbc1e1cc9caf4ae4d9c53de62cd055030f7ca019ed9aca7de9d6c59014ef005"
+    },
+    {
+      "path": "source_data/X6/mpo_depth_20261210/README.md",
+      "sha256": "8dd6714bf57a505f9076dd08b598438d7a814bbd56d48aa0284495e765edb339"
+    },
+    {
+      "path": "source_data/X6/mpo_depth_20261210/analysis.json",
+      "sha256": "d8985bb8e802c778254fa5be6cdd992a67c93753f4472c9a036e2471417d06a5"
+    },
+    {
+      "path": "source_data/X6/mpo_depth_20261210/analyze_results.py",
+      "sha256": "8e56dff80646d4746a41ded8aa585bda6657da8fac4f5fcca55f163ec496af12"
+    },
+    {
+      "path": "source_data/X6/mpo_depth_20261210/scores.csv",
+      "sha256": "38a1976a8070e99b5965eff2aa1a6318c525fc597340045a046f04f3e6fdeee5"
+    },
+    {
+      "path": "source_data/X6/mpo_depth_20261210/source_records.json",
+      "sha256": "e0bb22dbc4f7552e1a86080e60881d5f2cc61f355ade7f35ca1e3a198488c20b"
     },
     {
       "path": "source_data/X6/revision_20261124/engineering_comparison.json",
@@ -215,7 +235,7 @@
     },
     {
       "path": "source_data/manuscript_tables.json",
-      "sha256": "e733727388a3f308222dc3a2735e41c9f46cf7133af9f7a238701b5f6550a44f"
+      "sha256": "d57a9d880a0ecc28a9f06a4d7bd4ffaae98ade8494b5837b54cfcd99ae508af3"
     },
     {
       "path": "source_data/original_scan_budget.json",
