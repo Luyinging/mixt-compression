@@ -4,15 +4,13 @@
 
 Matching residuals are unweighted averages of the relative Frobenius norm over 7 projections per replaced block. X3 uses sample standard deviations (`ddof=1`) over recovery seeds 42, 43, and 44. Initialization is deterministic; seed variation concerns recovery data order.
 
-The X1 original-ordering controls are the X3 seed-42 branches. The earlier X6/X4 NB17 branch is not substituted into this comparison. Its existing time trajectory remains unchanged.
+The original-ordering controls in Table S21 use the seed-42 runs in Table S19. At NB=17 this run scores 47.02% on MMLU. A separate seed-42 run supplies the depth and budget trajectory in Tables S16 and S17 (46.32% at 20k). At NB=18 the two analyses use the same seed-42 endpoint.
 
-Recollect the live records, then regenerate the tables:
+From the repository root, reproduce the statistics and compare the NB=17 checkpoint hashes with the following commands.
 
-```sh
-python3 sm/source_data/X1_X3/collect.py
-python3 sm/source_data/X1_X3/render_tables.py
-```
+~~~bash
+python source_data/X1_X3/analyze_results.py
+python source_data/verify_comparisons.py
+~~~
 
-Collection uses read-only SSH to `h200`, without loading model weights or allocating GPU memory. The table generator can also run offline against the saved summary. All reported endpoints are completed 20k evaluations.
-
-All six X1 coordinate endpoints, all six X3 recovery-seed runs, and all initial matching diagnostics are complete. Final records were refreshed on 3 December 2026. The coordinate comparison is discussed in Reply A1; it is not added to the Supplemental Material as a separate empirical conclusion.
+Both commands work offline. The collection script documents the original server environment. The archived results cover all six coordinate endpoints and all six recovery-seed runs, including the two shared controls.

@@ -1,5 +1,7 @@
 import hashlib
 import json
+import subprocess
+import sys
 from pathlib import Path
 
 import yaml
@@ -39,3 +41,11 @@ def test_replay_schedule_matches_archived_landmarks():
         1e-4,
         5e-5,
     ]
+
+
+def test_reviewer_comparisons():
+    subprocess.run(
+        [sys.executable, str(ROOT / "source_data/verify_comparisons.py")],
+        cwd=ROOT,
+        check=True,
+    )

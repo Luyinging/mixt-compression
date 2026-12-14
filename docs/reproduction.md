@@ -27,7 +27,17 @@ Historical X6 trajectories include continuation branches, optimizer resets and a
 
 ## Original main-text scans
 
-The author confirmed that the original Qwen3-8B and LLaMA2-7B depth scans used 3,000 recovery updates per compression depth, with the budget fixed across NT/NB. These scans are distinct from the additional 5k/10k/15k/20k controlled comparisons below. This budget confirmation does not reconstruct missing historical checkpoint files.
+The original scans in Figs. 2–4 use 4,000 recovery updates per compression depth, following 1,000 weight-matching steps per replaced map. The historical outputs for Figs. 3 and 4 identify the compressed checkpoints as `checkpoint-4000`. The Fig. 2 budget follows the authors' specification. Complete original run logs for all local-term counts are unavailable.
+
+| Figure | Measurement | Evidence |
+|---|---|---|
+| 2 | Five-shot MMLU with the Language Model Evaluation Harness. The boundary is the last scanned depth within three percentage points of the dense reference evaluated under that protocol. | Main text, Secs. III and IV, and Supplemental Sec. S2 |
+| 3(a,b) | Separate five-shot evaluation on 14,042 MMLU questions per model. Normalize the four A–D logits. Use the highest-probability answer for accuracy and label frequencies, and the four probabilities for per-question entropy. | [Sweep values](../source_data/D2/fig3_sweeps.csv) |
+| 4 | LLaMA2-7B hidden states at the answer position on 456 fixed prompts, eight per subject with five demonstrations each. Global drift averages 496 layer pairs. | [Drift records](../source_data/D2/fig4_drift.csv) |
+
+The two accuracy protocols give the same boundary depths at NT=4, NB=11 for Qwen3-8B and NB=17 for LLaMA2-7B. Use each protocol's own dense reference when computing its boundary. The native inference benchmarks use separate 3,000-update snapshots. The additional depth and budget study evaluates 5k, 10k, 15k and 20k updates.
+
+At NB=17, the seed-42 depth and budget run reached 528/1,140 on MMLU (46.32%, Tables S16–S17). The seed and coordinate comparisons use a separate seed-42 run with 536/1,140 (47.02%, Tables S19 and S21). Their checkpoint identifiers and results can be checked with `python source_data/verify_comparisons.py`.
 
 ## Objectives, precision and budgets
 

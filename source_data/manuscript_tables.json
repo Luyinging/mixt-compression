@@ -8,10 +8,10 @@
       "\\begin{tabular*}{\\columnwidth}{@{}l@{\\extracolsep{\\fill}}rrrrr@{}}\n\t\t\\toprule\n\t\t\\textbf{Metric} & \\textbf{Dense} & \\multicolumn{2}{c}{\\textbf{MixT} \\((N_T=4)\\)} & \\multicolumn{2}{c}{\\textbf{MixT} \\((N_T=5)\\)} \\\\\n\t\t& & \\textbf{Value} & \\textbf{Change} & \\textbf{Value} & \\textbf{Change} \\\\\n\t\t\\midrule\n\t\tParameters (B) & 6.74 & 3.58 & $46.8\\%$ & 3.39 & $49.7\\%$ \\\\\n\t\t\\midrule\n\t\t\\multicolumn{6}{@{}l}{FLOPs} \\\\\n\t\tInference (GFLOPs) & 847.85 & 699.54 & $17.5\\%$ & 590.02 & $30.4\\%$ \\\\\n\t\tTraining (TFLOPs) & 60.32 & 46.08 & $23.6\\%$ & 35.57 & $41.0\\%$ \\\\\n\t\t\\midrule\n\t\t\\multicolumn{6}{@{}l}{Device memory (GiB)} \\\\\n\t\tPeak inference & 12.61 & 6.79 & $46.2\\%$ & 6.42 & $49.1\\%$ \\\\\n\t\tPeak training & 38.25 & 9.29 & $75.7\\%$ & 8.90 & $76.7\\%$ \\\\\n\t\t\\midrule\n\t\t\\multicolumn{6}{@{}l}{Deploy storage (GiB)} \\\\\n\t\tbf16 & 12.55 & 6.67 & $46.8\\%$ & 6.31 & $49.7\\%$ \\\\\n\t\tint8 & 6.37 & 3.39 & $46.8\\%$ & 3.20 & $49.8\\%$ \\\\\n\t\tint4 & 3.24 & 1.72 & $46.8\\%$ & 1.63 & $49.7\\%$ \\\\\n\t\t\\bottomrule\n\t\\end{tabular*}"
     ],
     "table_latex_sha256": "b1ebde93cc49440edad7a7b632855937981fac572f25a48bd3fbfa1d98fdea94",
-    "origin": "reply_PRX/main_v2/main.tex",
-    "source_sha256_normalized_code_version": "4997b44765391e30826fbe0d012d2983d480a15a86b5bea2368e5eb797e4cc21",
+    "origin": "reply_PRX/main/main.tex",
+    "source_sha256_normalized_code_version": "e371698b28213e386388a5b4dabb1536e7584310a2e256d22628ad6e58c41d20",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -23,10 +23,10 @@
       "\\begin{tabular}{@{}p{0.16\\textwidth}p{0.25\\textwidth}p{0.24\\textwidth}p{0.29\\textwidth}@{}}\n\\toprule\n\\textbf{Method} & \\textbf{Native representation} & \\textbf{Structural control} & \\textbf{Matrix-rank constraint and dense limit} \\\\\n\\midrule\nStand-alone low rank & Matrix factors & Matrix rank & Explicit; dense at full rank \\\\\nTT / MPO layer & Chain contractions or dense reconstruction & Bond dimension and tensorization & None explicit; dense at sufficiently large bond dimension \\\\\nKronecker / SKP & Kronecker factors or sums of products & Term and factor structure & None intrinsic; dense with sufficiently many terms \\\\\nMixT (this work) & Direct sum of local tensor operators & Local support through $N_T$ and replacement depth through $N_B$ & None explicit; dense at $N_T=1$ \\\\\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "aee1182ca0942d0c87d399fff6106a401670fc0b1fb43eebb94b9f15f9b28667",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -38,10 +38,10 @@
       "\\begin{tabular}{@{}lrrrr@{}}\n\\toprule\n\\textbf{Task} & \\textbf{Dense} & \\textbf{$N_B=17$} & \\textbf{Boundary retention} & \\textbf{$N_B=19$} \\\\\n\\midrule\nBoolQ & 79.76 & 73.39 & 92.0\\% & 64.22 \\\\\nPIQA & 77.15 & 77.46 & 100.4\\% & 65.78 \\\\\nWinoGrande & 66.14 & 59.27 & 89.6\\% & 54.93 \\\\\nSocial IQA & 49.18 & 40.58 & 82.5\\% & 39.82 \\\\\nOpenBookQA & 43.80 & 34.80 & 79.5\\% & 31.60 \\\\\nEthics & 57.58 & 57.01 & 99.0\\% & 53.36 \\\\\nMMLU & 46.38 & 43.56 & 93.9\\% & 28.17 \\\\\nGSM8K$^{\\dagger}$ & 23.05 & 22.31 & 96.8\\% & 0.39 \\\\\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "0ab13849d59912e229ce1d47716fe0a784b50df783edca313896e890d2448d9f",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -53,10 +53,10 @@
       "\\begin{tabular}{@{}lrrrr@{}}\n\\toprule\n\\textbf{Task} & \\textbf{Dense} & \\textbf{$N_B=11$} & \\textbf{Boundary retention} & \\textbf{$N_B=13$} \\\\\n\\midrule\nBoolQ & 83.15 & 84.89 & 102.1\\% & 74.15 \\\\\nPIQA & 79.38 & 68.34 & 86.1\\% & 67.30 \\\\\nWinoGrande & 72.30 & 62.04 & 85.8\\% & 60.38 \\\\\nSocial IQA & 54.96 & 43.91 & 79.9\\% & 39.24 \\\\\nOpenBookQA & 41.60 & 32.80 & 78.8\\% & 32.40 \\\\\nEthics & 67.75 & 62.31 & 92.0\\% & 57.75 \\\\\nMMLU & 74.74 & 72.30 & 96.7\\% & 37.03 \\\\\nGSM8K (5-shot) & 85.14 & 67.32 & 79.1\\% & 1.38 \\\\\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "c86e6ee2a437b53deb0e2eee5680c7d0cc082281747881aa594da6961784c9cb",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -68,10 +68,10 @@
       "\\begin{tabular}{@{}lccc@{}}\n\\toprule\n\\textbf{Component} & \\textbf{Dense model} & \\textbf{Hybrid model} & \\textbf{Change} \\\\\n\\midrule\nTotal model & 4.022 B & 2.953 B & $-1.069$ B ($-26.6\\%$) \\\\\nAll FFN parameters & 2.690 B & 1.620 B & $-39.8\\%$ \\\\\nReplaced FFN projections & 1,195,376,640 & 125,829,456 & $-89.47\\%$ \\\\\n\\quad MixT main blocks & -- & 50,331,840 & -- \\\\\n\\quad Residual components & -- & 75,497,616 & -- \\\\\nRetained dense FFN parameters & -- & 1.494 B & -- \\\\\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "f9d166ceeb857974e744487838fe5033ee2fbbd1b8086d14500756ef02ffa1c6",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -83,10 +83,10 @@
       "\\begin{tabular}{@{}lccc@{}}\n\\toprule\n\\textbf{Task} & \\textbf{Dense} & \\textbf{Hybrid MixT} & \\textbf{Retention} \\\\\n\\midrule\nMMLU & 74.91 & 72.46 & 96.7\\% \\\\\nGSM8K (flexible)$^{\\ddagger}$ & 90.00 & 79.00 & 87.8\\% \\\\\nARC-Easy$^{\\dagger}$ & 81.23 & 72.22 & 88.9\\% \\\\\nARC-Challenge$^{\\dagger}$ & 58.53 & 48.55 & 83.0\\% \\\\\nHellaSwag$^{\\dagger}$ & 69.09 & 56.84 & 82.3\\% \\\\\nPIQA$^{\\dagger}$ & 76.12 & 70.57 & 92.7\\% \\\\\nWinoGrande$^{\\dagger}$ & 67.88 & 67.64 & 99.6\\% \\\\\nSocial IQA$^{\\dagger}$ & 50.26 & 47.44 & 94.4\\% \\\\\nBoolQ & 84.59 & 85.81 & 101.4\\% \\\\\nOpenBookQA$^{\\dagger}$ & 40.60 & 36.00 & 88.7\\% \\\\\nTruthfulQA MC2 & 62.55 & 56.21 & 89.9\\% \\\\\nEthics & 70.25 & 69.18 & 98.5\\% \\\\\nIF-Eval$^{\\ddagger}$ & 58.41 & 33.09 & 56.6\\% \\\\\nHumanEval$^{\\ddagger}$ & 74.39 & 67.19 & 90.3\\% \\\\\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "2c4fef01939911d7306483f68da0b63f29ab19d934a3fee455b739ec8fdf5fe0",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -98,10 +98,10 @@
       "\\begin{tabular}{@{}llrr@{}}\n\\toprule\nProjection & Representation & Coefficients (M) & GEMM GFLOPs/row \\\\\n\\midrule\n$Q$ & MixT & 1.049 & 0.0168 \\\\\n$Q$ & Three-core MPO & 16.908 & 8.6570 \\\\\n$Q$ & Local-block MPO & 1.608 & 6.5856 \\\\\nGate / down & MixT & 4.194 & 0.0671 \\\\\nGate / down & Three-core MPO & 67.437 & 34.6617 \\\\\nGate / down & Local-block MPO & 8.965 & 37.2802 \\\\\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "e500c8d0e69c60a918750a533edb6a5221755f04415836983504320834310880",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -113,10 +113,10 @@
       "\\begin{tabular}{@{}lrrrrrr@{}}\n\\toprule\n& & \\multicolumn{3}{c}{Latency (ms)} & \\multicolumn{2}{c}{Peak allocated (MiB)} \\\\\n\\cmidrule(lr){3-5}\\cmidrule(lr){6-7}\nProjection & Rows & MixT reference & MixT optimized & Native MPO & MixT optimized & Native MPO \\\\\n\\midrule\n$Q$ & 1 & 0.0317 & 0.0109 & 0.0358 & 34.3 & 132.3 \\\\\n$Q$ & 128 & 0.2346 & 0.0272 & 2.2545 & 37.0 & 641.3 \\\\\nGate & 1 & 0.0379 & 0.0116 & 0.0768 & 41.0 & 240.6 \\\\\nGate & 128 & 0.9776 & 0.0376 & 8.1133 & 46.0 & 2273.6 \\\\\nDown & 1 & 0.0556 & 0.0128 & 0.1002 & 40.6 & 240.7 \\\\\nDown & 128 & 0.6992 & 0.0858 & 8.8827 & 49.0 & 2280.6 \\\\\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "407517996294020f9d498abe36cf2e3182e257aed8ad95810ae92653fec1f7b6",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -128,10 +128,10 @@
       "\\begin{tabular}{@{}rlrrrrr@{}}\n\\toprule\n$S$ & Execution & TTFT & TPOT & Request (s) & Peak allocated & Weights \\\\\n\\midrule\n128 & MixT (earlier implementation) & 10.97 & 5.84 & 0.1921 & 6.845 & 6.674 \\\\\n128 & Same: three-core MPO & 590.77 & 11.38 & 0.9433 & 16.851 & 14.691 \\\\\n128 & Same: local-block MPO & 1294.99 & 41.01 & 2.5656 & 9.360 & 7.198 \\\\\n128 & Budget: conventional MPO & 68.24 & 7.17 & 0.2908 & 7.183 & 6.673 \\\\\n\\midrule\n2048 & MixT (earlier implementation) & 83.54 & 8.50 & 0.3470 & 8.242 & 6.674 \\\\\n2048 & Same: three-core MPO & 9872.59 & 14.19 & 10.3150 & 48.098 & 14.691 \\\\\n2048 & Same: local-block MPO & 20462.56 & 39.77 & 21.6976 & 40.622 & 7.198 \\\\\n2048 & Budget: conventional MPO & 1039.32 & 9.94 & 1.3474 & 13.432 & 6.673 \\\\\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "1301463fa90ab2427c15ced616344000d2702b79dd052f7a86ffe3bde5068d48",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -143,10 +143,10 @@
       "\\begin{tabular}{@{}lrlrr@{}}\n\\toprule\nMode & Rows & Method & Latency (ms) & Peak allocated (GiB) \\\\\n\\midrule\nInference & 1 & MixT optimized & 0.0294 & 0.057 \\\\\nInference & 1 & Native MPO & 0.0782 & 0.119 \\\\\nInference & 128 & MixT optimized & 0.1587 & 0.069 \\\\\nInference & 128 & Native MPO & 2.4713 & 0.375 \\\\\n\\midrule\nTraining & 2048 & MixT optimized & 4.587 & 0.930 \\\\\nTraining & 2048 & Native MPO & 105.677 & 14.340 \\\\\nTraining & 4096 & MixT optimized & 8.452 & 1.617 \\\\\nTraining & 4096 & Native MPO & 217.438 & 28.437 \\\\\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "bdf68f01eb9604ab215da83c16e1fa64404256ab5ab56eff207bd06df8f0a5d1",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -158,10 +158,10 @@
       "\\begin{tabular}{rrrrrrr}\n\\toprule\n& \\multicolumn{2}{c}{Block residual} & \\multicolumn{2}{c}{BoolQ passage NLL} & \\multicolumn{2}{c}{GSM8K answer NLL} \\\\\n\\cmidrule(lr){2-3}\\cmidrule(lr){4-5}\\cmidrule(lr){6-7}\n$\\ell$ & MixT & MPO & MixT & MPO & MixT & MPO \\\\\n\\midrule\n% BEGIN X7_LAYER_ROWS\n0 & 0.974269 & 0.934916 & 9.1340 & 9.0373 & 7.5741 & 7.6017 \\\\\n1 & 0.974286 & 0.931656 & 9.1464 & 8.5447 & 7.6118 & 7.3052 \\\\\n2 & 0.974283 & 0.943431 & 2.1794 & 2.2139 & 1.4533 & 1.4980 \\\\\n3 & 0.974290 & 0.945120 & 2.0746 & 2.0825 & 1.3654 & 1.4009 \\\\\n4 & 0.974292 & 0.946003 & 2.0328 & 2.0410 & 1.3681 & 1.3682 \\\\\n5 & 0.974285 & 0.946916 & 2.0148 & 2.0244 & 1.4313 & 1.4539 \\\\\n6 & 0.974279 & 0.945584 & 2.0046 & 2.0070 & 1.3467 & 1.3498 \\\\\n7 & 0.974278 & 0.945707 & 2.0033 & 2.0062 & 1.3790 & 1.3709 \\\\\n8 & 0.974266 & 0.945811 & 1.9901 & 1.9951 & 1.3341 & 1.3340 \\\\\n9 & 0.974261 & 0.946202 & 1.9836 & 1.9869 & 1.3228 & 1.3160 \\\\\n10 & 0.974291 & 0.946546 & 1.9858 & 1.9800 & 1.3112 & 1.2986 \\\\\n11 & 0.974268 & 0.944586 & 1.9915 & 1.9902 & 1.3031 & 1.3070 \\\\\n12 & 0.974290 & 0.946195 & 1.9982 & 1.9937 & 1.3304 & 1.3422 \\\\\n13 & 0.974294 & 0.945681 & 1.9857 & 1.9758 & 1.2785 & 1.2753 \\\\\n14 & 0.974307 & 0.946481 & 2.0094 & 2.0157 & 1.3168 & 1.3242 \\\\\n15 & 0.974289 & 0.946506 & 2.0108 & 2.0095 & 1.2829 & 1.2803 \\\\\n16 & 0.974276 & 0.946292 & 2.0633 & 2.0622 & 1.3239 & 1.3144 \\\\\n17 & 0.974271 & 0.946461 & 2.0377 & 2.0347 & 1.2814 & 1.2822 \\\\\n18 & 0.974290 & 0.946789 & 2.0326 & 2.0270 & 1.2752 & 1.2760 \\\\\n19 & 0.974280 & 0.946495 & 2.0358 & 2.0370 & 1.3134 & 1.3120 \\\\\n20 & 0.974263 & 0.947041 & 2.0400 & 2.0402 & 1.2894 & 1.2899 \\\\\n21 & 0.974277 & 0.946323 & 2.0435 & 2.0418 & 1.2849 & 1.2808 \\\\\n22 & 0.974276 & 0.946256 & 2.0109 & 2.0131 & 1.2747 & 1.2764 \\\\\n23 & 0.974274 & 0.946757 & 2.0020 & 2.0011 & 1.2626 & 1.2562 \\\\\n24 & 0.974289 & 0.946468 & 2.0135 & 2.0138 & 1.3055 & 1.2980 \\\\\n25 & 0.974294 & 0.947129 & 2.0053 & 2.0047 & 1.2769 & 1.2738 \\\\\n26 & 0.974278 & 0.946106 & 2.0216 & 2.0170 & 1.2683 & 1.2622 \\\\\n27 & 0.974309 & 0.947252 & 2.0007 & 1.9901 & 1.2819 & 1.2556 \\\\\n28 & 0.974297 & 0.947263 & 2.0272 & 2.0258 & 1.3411 & 1.3372 \\\\\n29 & 0.974275 & 0.946557 & 2.0865 & 2.0867 & 1.3280 & 1.3272 \\\\\n30 & 0.974296 & 0.943899 & 2.0591 & 2.0567 & 1.2351 & 1.2410 \\\\\n31 & 0.974267 & 0.945971 & 2.4579 & 2.4575 & 1.4623 & 1.4628 \\\\\n% END X7_LAYER_ROWS\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "2efb0487c6244e43003c9aecc9a925d19d591753d818bbba283520d7f6dc32f9",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -173,10 +173,10 @@
       "\\begin{tabular}{rlrrr}\n\\toprule\n$\\ell$ & Method & MMLU & GSM8K (flexible) & GSM8K (strict) \\\\\n\\midrule\n\\multicolumn{2}{l}{Dense reference} & 45.96 & 30.47 & 30.47 \\\\\n\\midrule\n% BEGIN X7_RECOVERY_ACCURACY_ROWS\n0 & MixT & $23.33 \\to 43.86$ & $0.00 \\to 25.78$ & $0.00 \\to 0.78$ \\\\\n0 & MPO & $23.86 \\to 45.26$ & $0.00 \\to 31.25$ & $0.00 \\to 0.00$ \\\\\n14 & MixT & $44.74 \\to 44.91$ & $13.28 \\to 18.75$ & $13.28 \\to 18.75$ \\\\\n14 & MPO & $45.61 \\to 43.33$ & $14.06 \\to 32.81$ & $14.06 \\to 32.81$ \\\\\n16 & MixT & $46.49 \\to 47.89$ & $24.22 \\to 26.56$ & $23.44 \\to 26.56$ \\\\\n16 & MPO & $47.19 \\to 45.96$ & $25.78 \\to 25.78$ & $25.78 \\to 25.00$ \\\\\n31 & MixT & $47.37 \\to 46.67$ & $23.44 \\to 22.66$ & $23.44 \\to 21.88$ \\\\\n31 & MPO & $47.19 \\to 45.79$ & $23.44 \\to 27.34$ & $23.44 \\to 27.34$ \\\\\n% END X7_RECOVERY_ACCURACY_ROWS\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "0b638fd4e3ebfb330d3a2645752c599dfeef4edd8b20830a2f94545cab988503",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -188,10 +188,10 @@
       "\\begin{tabular}{rlrr}\n\\toprule\n$\\ell$ & Method & BoolQ passage NLL & GSM8K reference-answer NLL \\\\\n\\midrule\n\\multicolumn{2}{l}{Dense reference} & 1.9524 & 1.2787 \\\\\n\\midrule\n% BEGIN X7_RECOVERY_NLL_ROWS\n0 & MixT & $9.1340 \\to 2.2684$ & $7.5741 \\to 1.0237$ \\\\\n0 & MPO & $9.0373 \\to 2.0556$ & $7.6017 \\to 0.8776$ \\\\\n14 & MixT & $2.0094 \\to 1.8389$ & $1.3168 \\to 0.8017$ \\\\\n14 & MPO & $2.0157 \\to 1.8313$ & $1.3242 \\to 0.7071$ \\\\\n16 & MixT & $2.0633 \\to 1.8639$ & $1.3239 \\to 0.7764$ \\\\\n16 & MPO & $2.0622 \\to 1.8663$ & $1.3144 \\to 0.7184$ \\\\\n31 & MixT & $2.4579 \\to 2.0352$ & $1.4623 \\to 0.8562$ \\\\\n31 & MPO & $2.4575 \\to 1.9292$ & $1.4628 \\to 0.8213$ \\\\\n% END X7_RECOVERY_NLL_ROWS\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "d0bbad0c267b4559ea1ce9bc6d833879148c4cd54f4325990bd089109acda683",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -203,10 +203,10 @@
       "\\begin{tabular}{@{}lrr@{}}\n\\toprule\nMetric & MixT & Three-core MPO \\\\\n\\midrule\nMMLU (\\%) $\\uparrow$ & 46.32 & 44.30 \\\\\nGSM8K (\\%) $\\uparrow$ & 18.55 & 23.05 \\\\\nBoolQ (\\%) $\\uparrow$ & 76.17 & 75.20 \\\\\nHellaSwag (\\%) $\\uparrow$ & 49.22 & 51.95 \\\\\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "131aaf26ec83baccbe6f122f4bfc54d05075e75ef8fad379bc9ebb1720e6ac60",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -219,10 +219,10 @@
       "\\begin{tabular}{@{}lrr@{}}\n\\toprule\nMetric & MixT & MPO \\\\\n\\midrule\nTTFT (ms) $\\downarrow$ & 74.786 & 1039.323 \\\\\nTPOT (ms/token) $\\downarrow$ & 7.196 & 9.944 \\\\\nRequest latency (s) $\\downarrow$ & 0.2978 & 1.3474 \\\\\nPeak memory (GiB) $\\downarrow$ & 8.149 & 13.432 \\\\\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "6115689242f29994023fb1a10a59a9c24bf50a41af69b254b7ae09be75f306b0",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -234,10 +234,10 @@
       "\\begin{tabular}{@{}lrrrrr@{}}\n\\toprule\nMethod & $N_B$ & MMLU & GSM8K & BoolQ & HellaSwag \\\\\n\\midrule\nMixT & 17 & 46.32 & 18.55 & 76.17 & 49.22 \\\\\nMixT & 18 & 35.44 & 17.58 & 71.88 & 45.70 \\\\\nMixT & 19 & 33.77 & 12.11 & 68.55 & 44.14 \\\\\n\\midrule\nMPO & 17 & 44.30 & 23.05 & 75.20 & 51.95 \\\\\nMPO & 18 & 44.04 & 23.44 & 76.17 & 50.98 \\\\\nMPO & 19 & 43.95 & 22.46 & 71.09 & 47.46 \\\\\nMPO & 20 & 39.30 & 16.21 & 68.95 & 47.07 \\\\\nMPO & 21 & 39.39 & 19.34 & 65.43 & 44.34 \\\\\nMPO & 22 & 31.32 & 17.19 & 60.16 & 41.02 \\\\\nMPO & 23 & 27.02 & 12.70 & 63.48 & 40.23 \\\\\nMPO & 24 & 24.21 & 7.62 & 59.57 & 36.33 \\\\\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "37b10768826664dcd245f0784d9fbf430cbcf5a287a0ae8f88b26bb4a5f84321",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -249,10 +249,10 @@
       "\\begin{tabular}{@{}lrrrrr@{}}\n\\toprule\nTask & Dense & $N_B=16$ & $N_B=17$ & $N_B=18$ & $N_B=19$ \\\\\n\\midrule\nMMLU & 47.89 & 48.07 & 46.32 & 35.44 & 33.77 \\\\\nGSM8K & 24.02 & 21.48 & 18.55 & 17.58 & 12.11 \\\\\nBoolQ & 78.12 & 74.41 & 76.17 & 71.88 & 68.55 \\\\\nHellaSwag & 72.66 & 51.76 & 49.22 & 45.70 & 44.14 \\\\\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "5031a9b898aa4f6ebdf19e12cb60552bbe231ee6138d8a8348394d7a94dea18f",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -264,10 +264,10 @@
       "\\begin{tabular}{@{}lrrrrr@{}}\n\\toprule\nTask & Updates & $N_B=16$ & $N_B=17$ & $N_B=18$ & $N_B=19$ \\\\\n\\midrule\nMMLU & 5000 & 45.18 & 46.40 & 26.40 & 28.16 \\\\\n & 10,000 & 45.88 & 47.81 & 30.09 & 31.40 \\\\\n & 15,000 & 47.63 & 46.23 & 34.39 & 32.54 \\\\\n & 20,000 & 48.07 & 46.32 & 35.44 & 33.77 \\\\\n\\midrule\nGSM8K & 5000 & 6.84 & 7.81 & 4.10 & 2.93 \\\\\n & 10,000 & 17.77 & 11.72 & 10.35 & 9.18 \\\\\n & 15,000 & 20.12 & 15.04 & 16.02 & 12.70 \\\\\n & 20,000 & 21.48 & 18.55 & 17.58 & 12.11 \\\\\n\\midrule\nBoolQ & 5000 & 74.41 & 71.48 & 67.97 & 63.48 \\\\\n & 10,000 & 71.88 & 73.44 & 69.53 & 62.89 \\\\\n & 15,000 & 73.83 & 76.76 & 69.92 & 66.60 \\\\\n & 20,000 & 74.41 & 76.17 & 71.88 & 68.55 \\\\\n\\midrule\nHellaSwag & 5000 & 43.55 & 43.36 & 40.43 & 40.23 \\\\\n & 10,000 & 47.85 & 45.70 & 42.97 & 43.16 \\\\\n & 15,000 & 49.80 & 47.27 & 44.53 & 44.53 \\\\\n & 20,000 & 51.76 & 49.22 & 45.70 & 44.14 \\\\\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "11445c87ea32e748d8ea94ec3f2aaa387dbb3d1083a7bcbd2c837a794868b6ff",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -279,10 +279,10 @@
       "\\begin{tabular}{@{}rrrrlr@{}}\n\\toprule\n& \\multicolumn{3}{c}{$\\tilde N_B(T;\\delta)$} & \\multicolumn{2}{c}{Largest adjacent decline} \\\\\n\\cmidrule(lr){2-4}\\cmidrule(lr){5-6}\nUpdates & $\\delta=0.02$ & $0.03$ & $0.05$ & Interval & Drop \\\\\n\\midrule\n5000 & 17 & 17 & 17 & $17\\rightarrow18$ & 20.00 \\\\\n10,000 & 17 & 17 & 17 & $17\\rightarrow18$ & 17.72 \\\\\n15,000 & 17 & 17 & 17 & $17\\rightarrow18$ & 11.84 \\\\\n20,000 & 17 & 17 & 17 & $17\\rightarrow18$ & 10.88 \\\\\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "1455326c729b29a4a4102753a4b17c3ac6e1596e6fb6761d241ba7f23ad0e033",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -294,10 +294,10 @@
       "\\begin{tabular}{@{}rlrrrr@{}}\n\\toprule\n$N_B$ & Recovery seed & MMLU & GSM8K & BoolQ & HellaSwag \\\\\n\\midrule\n17 & 42 & 47.02 & 17.97 & 77.34 & 49.02 \\\\\n17 & 43 & 46.49 & 17.58 & 76.37 & 48.63 \\\\\n17 & 44 & 46.84 & 18.16 & 77.93 & 49.41 \\\\\n17 & Mean $\\pm$ SD & $46.78\\pm0.27$ & $17.90\\pm0.30$ & $77.21\\pm0.79$ & $49.02\\pm0.39$ \\\\\n\\midrule\n18 & 42 & 35.44 & 17.58 & 71.88 & 45.70 \\\\\n18 & 43 & 37.54 & 16.60 & 70.90 & 46.29 \\\\\n18 & 44 & 35.44 & 16.02 & 70.90 & 47.07 \\\\\n18 & Mean $\\pm$ SD & $36.14\\pm1.22$ & $16.73\\pm0.79$ & $71.22\\pm0.56$ & $46.35\\pm0.69$ \\\\\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "0a896bffc6dded745e9d5338a6722a389f1c165a57e865e17d0107ef1fbdb13f",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -309,10 +309,10 @@
       "\\begin{tabular}{@{}rlrrrr@{}}\n\\toprule\n$N_B$ & Recovery seed & MMLU & GSM8K & BoolQ & HellaSwag \\\\\n\\midrule\nDense & --- & 79.12 & 84.18 & 78.52 & 75.00 \\\\\n10 & 42 & 77.54 & 77.34 & 76.95 & 62.70 \\\\\n\\midrule\n11 & 42 & 77.72 & 74.61 & 79.30 & 59.96 \\\\\n11 & 43 & 78.42 & 75.39 & 79.10 & 59.77 \\\\\n11 & 44 & 77.46 & 75.78 & 77.54 & 59.77 \\\\\n11 & Mean $\\pm$ SD & $77.87\\pm0.50$ & $75.26\\pm0.60$ & $78.65\\pm0.96$ & $59.83\\pm0.11$ \\\\\n\\midrule\n12 & 42 & 69.12 & 60.16 & 80.86 & 58.20 \\\\\n12 & 43 & 69.30 & 59.77 & 77.93 & 59.57 \\\\\n12 & 44 & 70.18 & 60.74 & 76.95 & 58.40 \\\\\n12 & Mean $\\pm$ SD & $69.53\\pm0.56$ & $60.22\\pm0.49$ & $78.58\\pm2.03$ & $58.72\\pm0.74$ \\\\\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "6e06a05cefa46f945e7f9158bcd985941c27e93ee100728d2b781929598bd901",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -324,10 +324,10 @@
       "\\begin{tabular}{@{}lrrrr@{}}\n\\toprule\nCoordinate setting & $N_B$ & Fitting error & Validation NLL & MMLU \\\\\n\\midrule\nOriginal contiguous supports & 17 & 0.974284 & 0.9950 & 47.02 \\\\\nOriginal contiguous supports & 18 & 0.974286 & 1.0177 & 35.44 \\\\\nNoncontiguous supports & 17 & 0.973515 & 0.9961 & 47.37 \\\\\nNoncontiguous supports & 18 & 0.973514 & 1.0143 & 35.26 \\\\\nRandom feature permutation & 17 & 0.973713 & 0.9935 & 46.14 \\\\\nRandom feature permutation & 18 & 0.973709 & 1.0189 & 36.05 \\\\\n\\bottomrule\n\\end{tabular}"
     ],
     "table_latex_sha256": "d403b90780490a880f787361313ec77fef843eb98a7d096be0a024e4eaa18b11",
-    "origin": "reply_PRX/sm_v2/supplementary.tex",
-    "source_sha256_normalized_code_version": "d5593b51cf3b8717707efcdf8df7483d35be732aaad88ac4a85d6c8cf61702d4",
+    "origin": "reply_PRX/sm/supplementary.tex",
+    "source_sha256_normalized_code_version": "72d03d5907b9cceede30c9a53d22b04a59b4bd46367915c695e8e615894f9dd9",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -340,9 +340,9 @@
     ],
     "table_latex_sha256": "ecddcffb94827679502f53e3152aaa14b891e9c4673d9270733849c5795b23a2",
     "origin": "reply_PRX/reply/reply.tex",
-    "source_sha256_normalized_code_version": "a1b4f223b327db882524a91f1b5e63494404f24a3c26e7fd2727295a41392471",
+    "source_sha256_normalized_code_version": "6af20310805938bec2e35f68d34da5800367eaa8306b880999d51d853c21dc68",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -351,13 +351,13 @@
     "label": "tab:reply_same_operator",
     "caption": "Execution of the same $Q$ operator. Timing and peak allocated memory use H200, BF16, CUDA Graphs, and 128 input rows. Both representations execute natively without reconstructing dense weights. FLOPs count projection GEMMs per input row; all ratios refer to this operator and the specified contraction path.",
     "tabular_latex": [
-      "\\begin{tabular}{@{}lrrr@{}}\n\\toprule\nMetric & MixT & MPO & MPO/MixT \\\\\n\\midrule\nStored coefficients (M) & 1.049 & 16.908 & 16.1 \\\\\nGEMM GFLOPs/input row & 0.01678 & 8.65704 & 516.0 \\\\\nLatency (ms) & 0.0272 & 2.2545 & 82.9 \\\\\nPeak allocated memory (MiB) & 37.0 & 641.3 & 17.3 \\\\\n\\bottomrule\n\\end{tabular}"
+      "\\begin{tabular}{@{}lrrr@{}}\n\\toprule\nMetric & MixT & MPO & MPO/MixT \\\\\n\\midrule\nStored coefficients (M) & 1.049 & 16.908 & 16.1 \\\\\nGEMM GFLOPs/input row & 0.01678 & 8.65704 & 516.0 \\\\\nLatency (ms) & 0.0272 & 2.2545 & 82.8 \\\\\nPeak allocated memory (MiB) & 37.0 & 641.3 & 17.3 \\\\\n\\bottomrule\n\\end{tabular}"
     ],
-    "table_latex_sha256": "f015809a75942b6d98db5b13531a2ea29703ce0dfb1e3787c7f36479635b9f07",
+    "table_latex_sha256": "44fde68ce40886342755a6aff9a30b408c4fdbb84e877c3c3587dc83451a1c47",
     "origin": "reply_PRX/reply/reply.tex",
-    "source_sha256_normalized_code_version": "a1b4f223b327db882524a91f1b5e63494404f24a3c26e7fd2727295a41392471",
+    "source_sha256_normalized_code_version": "6af20310805938bec2e35f68d34da5800367eaa8306b880999d51d853c21dc68",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -370,9 +370,9 @@
     ],
     "table_latex_sha256": "ec8aa62aaeee5541d7a93d1c9f725fdc89a84c1428115f410f29a5b61c0b4172",
     "origin": "reply_PRX/reply/reply.tex",
-    "source_sha256_normalized_code_version": "a1b4f223b327db882524a91f1b5e63494404f24a3c26e7fd2727295a41392471",
+    "source_sha256_normalized_code_version": "6af20310805938bec2e35f68d34da5800367eaa8306b880999d51d853c21dc68",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   },
   {
@@ -386,9 +386,9 @@
     ],
     "table_latex_sha256": "9c1c10821dfd1aa18b837f2a88f0a1e8e95ee993837569e551cbadb3ccc66af4",
     "origin": "reply_PRX/reply/reply.tex",
-    "source_sha256_normalized_code_version": "a1b4f223b327db882524a91f1b5e63494404f24a3c26e7fd2727295a41392471",
+    "source_sha256_normalized_code_version": "6af20310805938bec2e35f68d34da5800367eaa8306b880999d51d853c21dc68",
     "source_hash_normalization": "Only the 40-character repository commit in the URL and its 7-character printed identifier are replaced with CODE_VERSION.",
-    "source_snapshot_date": "2026-12-10",
+    "source_snapshot_date": "2026-12-14",
     "status": "Verbatim final-table transcription; measurement provenance is indexed separately."
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "captured": "2026-12-10",
+  "captured": "2026-12-14",
   "files": [
     {
       "path": "source_data/D2/fig3_fit_statistics.json",
@@ -67,11 +67,11 @@
     },
     {
       "path": "source_data/README.md",
-      "sha256": "3d7b7bafd189ce5da214b96ea8d6cbc3beac1ee9ad578c28322238edc9d9e2d5"
+      "sha256": "280c48a4936fa107117f50a27882110f7aac56312f44117c18578b6b346c88eb"
     },
     {
       "path": "source_data/X1_X3/README.md",
-      "sha256": "99f8240a5fe856c9cd5efe3789b4dc8446ddfb0aca35813e8d259a275dd4b40b"
+      "sha256": "ec3be27b28bb2947d2a71e6b2a386a20e386e312b90ef0aa207342a7501b63a6"
     },
     {
       "path": "source_data/X1_X3/analysis.json",
@@ -194,6 +194,10 @@
       "sha256": "f73ea784b9a7bba005718bf9e039cbd80b40c37fdbd25aa43a6a14b9b86dfc60"
     },
     {
+      "path": "source_data/X7/block14_mmlu.csv",
+      "sha256": "990a7bbed7faf3c927c7b86e7fabfbb4398701470816bda8d8af2399cdb6feed"
+    },
+    {
       "path": "source_data/X7/initial_projection_frobenius.csv",
       "sha256": "044301d1fe3e2604cbdae46cf6cae995c3a7579feafbee3005844576ea497ef2"
     },
@@ -226,6 +230,10 @@
       "sha256": "e360844ff126e329b02c437d2116a98c62d06c9b6697b882104f1425262d05e1"
     },
     {
+      "path": "source_data/engineering/projection_timings.csv",
+      "sha256": "9e6b27bc747b36c754c4ff6d4e2778870ffe08312077317c6cf5d82ebff5cf77"
+    },
+    {
       "path": "source_data/engineering/two_core_full_model_20261124/latest_summary.json",
       "sha256": "252a2fb47668706e206c449da6f12f2c2e7764936a849890fda97ab0e7012d69"
     },
@@ -235,11 +243,15 @@
     },
     {
       "path": "source_data/manuscript_tables.json",
-      "sha256": "d57a9d880a0ecc28a9f06a4d7bd4ffaae98ade8494b5837b54cfcd99ae508af3"
+      "sha256": "a1678dca3333ecb862090772a0a1623abc48cac652d58d00fee81381dfc31037"
     },
     {
       "path": "source_data/original_scan_budget.json",
       "sha256": "99b65a3a883e5c2418526b20c4a6b6296cc5dfdb37cee327ab4689d1e6e67210"
+    },
+    {
+      "path": "source_data/verify_comparisons.py",
+      "sha256": "7b40671d84760285e5d0f8443106b485822bb7139d57096262dc6f8730c7da57"
     }
   ]
 }
