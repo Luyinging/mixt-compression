@@ -91,7 +91,7 @@ def check_timing():
             )
             if (name, size) == ("q", 128):
                 assert round(mpo / opt, 1) == 82.8 and round(mpo / ref, 1) == 9.6
-                print(f"R2 MPO / optimized  {mpo / opt:.6f}x  MPO / reference  {mpo / ref:.6f}x")
+                print(f"R1 MPO / optimized  {mpo / opt:.6f}x  MPO / reference  {mpo / ref:.6f}x")
 
 
 if __name__ == "__main__":

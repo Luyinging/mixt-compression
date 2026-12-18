@@ -36,7 +36,7 @@ The CPU conversion constructs coarse three-core and local-block MPOs from all 11
 
 Analytic FLOPs and measured latency are separate quantities. Published timings are archived in `source_data/X6/revision_20261124/engineering_comparison.json`; measurements were collected in separate batches. The portable code has CPU/import checks; this release audit does not claim new GPU timings.
 
-## Projection timings in Tables S7 and R2
+## Projection timings in Tables S7 and R1
 
 [Projection measurements](../source_data/engineering/projection_timings.csv) include 15 CUDA-event samples in milliseconds for each of three processes per configuration. Each sample is the average per call over the indicated iterations. For each method take the median within each process, then the median across processes. Peak allocated memory takes the maximum over the three processes. The native MPO column uses the fastest tested MPO method for that projection and input size.
 

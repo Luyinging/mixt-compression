@@ -4,7 +4,7 @@ Code and numerical evidence for **[A Hamiltonian-Inspired Local-Operator Ansatz 
 
 MixT represents a linear map as a sum of overlapping local operators. This repository provides native execution, Frobenius weight matching, recovery training, and comparisons with conventional MPOs and local-MPO optimization of MixT.
 
-The `prx-revision-2026-12-14` release documents the original evaluation protocols and includes the matched 570-question comparison, per-process projection timings, and the current 26 tables. The [source-data index](source_data/README.md) maps the records to the current figures and tables.
+The `prx-revision-2026-12-18` release documents the original evaluation protocols and includes the matched 570-question comparison, per-process projection timings, and all 23 tables (Table I, Tables S1–S21, and Table R1). The [source-data index](source_data/README.md) maps the records to the current figures and tables.
 
 ## Start here
 
@@ -28,7 +28,7 @@ Use Python 3.10 or 3.11. Install the PyTorch build appropriate for your machine 
 ```bash
 git clone https://github.com/Luyinging/mixt-compression.git
 cd mixt-compression
-git checkout prx-revision-2026-12-14
+git checkout prx-revision-2026-12-18
 pip install -e '.[dev,eval,plots]' 'transformers==4.51.0'
 pytest -q
 ```

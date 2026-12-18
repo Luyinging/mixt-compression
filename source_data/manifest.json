@@ -1,5 +1,5 @@
 {
-  "captured": "2026-12-14",
+  "captured": "2026-12-18",
   "files": [
     {
       "path": "source_data/D2/fig3_fit_statistics.json",
@@ -67,7 +67,7 @@
     },
     {
       "path": "source_data/README.md",
-      "sha256": "280c48a4936fa107117f50a27882110f7aac56312f44117c18578b6b346c88eb"
+      "sha256": "7cdbfc50b73f7ddb290b233b1a47285cac2c2c88f996f336ed56fb859c0fe931"
     },
     {
       "path": "source_data/X1_X3/README.md",
@@ -143,7 +143,7 @@
     },
     {
       "path": "source_data/X6/mpo_depth_20261210/README.md",
-      "sha256": "8dd6714bf57a505f9076dd08b598438d7a814bbd56d48aa0284495e765edb339"
+      "sha256": "9cc6c5d6d09752dc954ba8258c6b512958ab97dd40b51deed20071a53735a5e5"
     },
     {
       "path": "source_data/X6/mpo_depth_20261210/analysis.json",
@@ -243,15 +243,15 @@
     },
     {
       "path": "source_data/manuscript_tables.json",
-      "sha256": "a1678dca3333ecb862090772a0a1623abc48cac652d58d00fee81381dfc31037"
+      "sha256": "ffb4e1906fa8aa8d8fa642d02e6139b83abb1ecb711c5a2f7c046d9b13738cad"
     },
     {
       "path": "source_data/original_scan_budget.json",
-      "sha256": "99b65a3a883e5c2418526b20c4a6b6296cc5dfdb37cee327ab4689d1e6e67210"
+      "sha256": "6a722e3c6f9c3211327658b751f1aeaef8544d8125300e0d25fa56553bcdcd3e"
     },
     {
       "path": "source_data/verify_comparisons.py",
-      "sha256": "7b40671d84760285e5d0f8443106b485822bb7139d57096262dc6f8730c7da57"
+      "sha256": "f982b48274727e6252e43260329906354d4ab60d3bcd9d7e53c912f8f44013f3"
     }
   ]
 }

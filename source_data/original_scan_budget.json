@@ -1,8 +1,9 @@
 {
-  "source": "Author confirmation in this conversation on 2026-12-03",
-  "verbatim": "3000steps",
-  "applies_to": "Original main-text Fig.2/3 scans for Qwen3-8B and LLaMA2-7B across NT/NB, as asked explicitly",
-  "recovery_updates": 3000,
+  "source": "Revised manuscript Sec. III.A and Supplemental Sec. S2. See docs/reproduction.md#original-main-text-scans.",
+  "applies_to": "Original scans in Figs. 2-4, per compression depth across the tested local-term counts for Qwen3-8B and LLaMA2-7B.",
+  "recovery_updates": 4000,
+  "weight_matching_steps_per_projection": 1000,
   "new_controlled_runs_max_updates": 20000,
-  "note": "This confirms the recovery budget; it does not recreate historical checkpoint files."
+  "engineering_snapshot_updates": 3000,
+  "note": "The authors specified the Fig. 2 budget. Complete historical logs for Fig. 2 are unavailable. Archived paths for Figs. 3 and 4 identify checkpoint-4000. The 3,000-update snapshots were used separately for inference benchmarking."
 }
