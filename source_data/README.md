@@ -8,7 +8,7 @@
 | Fig. 3(a,b) NT4 depth sweeps | `D2/fig3_sweeps.csv` | [Scoring protocols for Figs. 2–4](../docs/reproduction.md#original-main-text-scans). The Fig. 2 harness scores and Fig. 3 answer-token scores use separate evaluations. |
 | Fig. 3, reference relation and bands | `D2/fig3_reference_and_mixt.csv`, `fig3_fit_statistics.json`, numerical audit and original summaries | `reproduction/figures/fig3.py` |
 | Fig. 4, geometry drift | `D2/fig4_layer_drift.json`, `fig4_drift.csv`, fit statistics | `reproduction/figures/fig4.py` |
-| Full table snapshot, 2026-12-18 | `manuscript_tables.json` | Archived transcriptions of Table I, Tables S1–S21 and Table R1. Includes the full benchmark lists for S2, S3 and S5 before selection for display. |
+| Table I updated 2026-12-23, other tables archived 2026-12-18 | `manuscript_tables.json` | Table I counts training FLOPs for a batch of 4 sequences of 512 tokens each (Supplemental Sec. S3). Tables S1–S21 and R1 retain their archived values. Includes the full benchmark lists for S2, S3 and S5 before selection for display. |
 | SM Tables S19 and S21: seeds and coordinates | `X1_X3` | `python source_data/X1_X3/analyze_results.py`; fitting statistics, validation losses and scores |
 | SM Table S20: Qwen depth and three-seed recovery | `Qwen_X2_X3` | `python source_data/Qwen_X2_X3/analyze_results.py`; 28 checkpoints, dense reference, matching question/prompt signatures |
 | SM Tables S16–S18: depth, budget and tolerance | `X2_X4/endpoint_records.json`; `X6/revision_20261124/x2_x4_common_budget_scores.csv` | `python source_data/X2_X4/analyze_results.py` |

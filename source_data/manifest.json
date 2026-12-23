@@ -67,7 +67,7 @@
     },
     {
       "path": "source_data/README.md",
-      "sha256": "f0e2061e9ad8b7fccf91bbb6aeb294a23175b90a06b416a3eae78ddeba12a94c"
+      "sha256": "c9b5b3937dabe79cfa8a2be66bfffdefa0df076da638b4e7407f5f1c25b13d64"
     },
     {
       "path": "source_data/X1_X3/README.md",
@@ -243,7 +243,7 @@
     },
     {
       "path": "source_data/manuscript_tables.json",
-      "sha256": "ffb4e1906fa8aa8d8fa642d02e6139b83abb1ecb711c5a2f7c046d9b13738cad"
+      "sha256": "48ecde372f55594994cb35e4a3dce5c64870be1dfdd903b0898f82da07984874"
     },
     {
       "path": "source_data/original_scan_budget.json",
