@@ -11,7 +11,6 @@ Set `MIXT_MODEL` to local uncompressed LLaMA2-7B weights. The whole-model protoc
 ```bash
 export MIXT_CHECKPOINT=/work/mixt/weights_step03000.pt
 export MPO_CHECKPOINT=/work/mpo3/weights_step03000.pt
-export MPO2_CHECKPOINT=/work/mpo2/weights_step03000.pt
 export CUDA_VISIBLE_DEVICES=0
 python reproduction/engineering/benchmark.py --method mixt_optimized \
   --assets /work/same_operator_assets --batch 1 --input-length 128 \
@@ -19,7 +18,7 @@ python reproduction/engineering/benchmark.py --method mixt_optimized \
   --output outputs/timing/mixt_s128_r0.json
 ```
 
-Run a separate process per method, prompt length (128/2048), mode and round. Other methods include `mpo_budget`, `two_core_left` and `two_core_auto`. Repeat at least three rounds. `--assets` is only read for same-operator conversion methods. The worker rejects measurements with another process on the GPU; it never terminates other processes.
+Run a separate process per method, prompt length (128/2048), mode and round. For Table S14, compare `mixt_optimized` with `mpo_budget` (three-core MPO). Repeat at least three rounds. `--assets` is only read for same-operator conversion methods. The worker rejects measurements with another process on the GPU; it never terminates other processes.
 
 Checks cover native projections, graph/eager logits, repeatable greedy sequences and KV-cache behavior. Host TTFT includes first-token availability; TPOT covers the remaining 31 steps. Loading, compilation, graph capture and cache preparation are outside timing. Peak allocated/reserved memory includes weights, KV and workspace, including the graph-capture peak. Raw samples, checkpoint hashes and software/GPU metadata are saved. A different checkpoint produces a new measurement record.
 

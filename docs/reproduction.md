@@ -17,7 +17,7 @@ Coordinate interventions are `interleaved` (fixed non-contiguous site order) and
 | `llama_nb17/18_random/interleaved.yaml` | Coordinate intervention with that replay schedule |
 | `qwen8b_nb10/11/12_seed*.yaml` | Warmup 200, hold 1e-4 through 15k, cosine to 5e-5 at 20k |
 | `llama_nb17…24_mpo3.yaml` | Conventional budget-matched three-core MPO |
-| `llama_nb17_mpo2.yaml` | Two-core MPO baseline |
+| `llama_nb17_mpo2.yaml` | Optional two-core configuration for local experiments |
 | `llama_nb17/18/19_local_mpo.yaml` | Exact local-MPO optimization of MixT |
 | `llama_nb17_dense_random.yaml` | Reinitialized corresponding dense projections |
 

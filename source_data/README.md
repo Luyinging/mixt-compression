@@ -8,7 +8,7 @@
 | Fig. 3(a,b) NT4 depth sweeps | `D2/fig3_sweeps.csv` | [Scoring protocols for Figs. 2–4](../docs/reproduction.md#original-main-text-scans). The Fig. 2 harness scores and Fig. 3 answer-token scores use separate evaluations. |
 | Fig. 3, reference relation and bands | `D2/fig3_reference_and_mixt.csv`, `fig3_fit_statistics.json`, numerical audit and original summaries | `reproduction/figures/fig3.py` |
 | Fig. 4, geometry drift | `D2/fig4_layer_drift.json`, `fig4_drift.csv`, fit statistics | `reproduction/figures/fig4.py` |
-| All final main/SM/reply tables, 2026-12-18 | `manuscript_tables.json` | Exact tabular contents, labels, captions, final table numbers and table-content hashes; transcriptions are distinct from raw measurements |
+| Full table snapshot, 2026-12-18 | `manuscript_tables.json` | Archived transcriptions of Table I, Tables S1–S21 and Table R1. Includes the full benchmark lists for S2, S3 and S5 before selection for display. |
 | SM Tables S19 and S21: seeds and coordinates | `X1_X3` | `python source_data/X1_X3/analyze_results.py`; fitting statistics, validation losses and scores |
 | SM Table S20: Qwen depth and three-seed recovery | `Qwen_X2_X3` | `python source_data/Qwen_X2_X3/analyze_results.py`; 28 checkpoints, dense reference, matching question/prompt signatures |
 | SM Tables S16–S18: depth, budget and tolerance | `X2_X4/endpoint_records.json`; `X6/revision_20261124/x2_x4_common_budget_scores.csv` | `python source_data/X2_X4/analyze_results.py` |
@@ -16,6 +16,12 @@
 | SM Table S15: MPO depth results | `X6/mpo_depth_20261210` | `python source_data/X6/mpo_depth_20261210/analyze_results.py`; NB=18–24 endpoints, including the completed NB=19 20k checkpoint; NB=17 remains in the earlier records |
 | SM Tables S6–S9 and S14 / Reply Table R1: native execution | `engineering`, `X6/revision_20261124/engineering_comparison.json` | Raw timing records and analytic counts; portable native code under `reproduction/engineering` |
 | SM Tables S10–S12: single-block interventions | `X7` | Projection errors and before/after recovery scores and NLL |
+
+## Whole-model timings
+
+[Table S14](X6/revision_20261124/engineering_comparison.json) compares the [optimized MixT graph runs](engineering/mixt_full_model_20261124/latest_summary.json) with the [three-core MPO runs](engineering/full_model_native_v1/summary.json) at the same prompt lengths. The MPO method is `mpo_budget`. The two exact MPO representations in Table S8 serve a separate comparison of equivalent operators.
+
+[Earlier MixT runs](engineering/mixt_full_model_20261124/measurements.json) retain the original timing samples and validation checks. Shared runner metadata uses filenames and excludes unused implementation dependencies. File digests in the records identify the original runs. The manifest gives digests for the released files.
 
 ## Recheck the paired comparisons
 
